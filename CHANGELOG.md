@@ -1,0 +1,10 @@
+# Changelog — Wishsmith Pantry
+
+## v1.0.1 (2026-12-05)
+- Added automated Colab GPU Forge drop ingestor (`scripts/ingest_forge_drops.mjs`) for MIT `TRELLIS.2` + `UniRig` `.glb` drops.
+- Added GitHub Actions CI workflow (`.github/workflows/ci.yml`), `CONTRIBUTING.md`, and `SECURITY.md`.
+
+## v1.0.0 (2026-12-05)
+- **306 / 306 Verified CC0-1.0 `.glb` Assets** passing `wishsmith pantry-check` (0 Draco, 0 Quantization, embedded WebP, grounded `y = 0`, `<= 2,500` tris, 306 studio 256×256 PNG thumbnails).
+- 4-tool zero-dependency stdio MCP server (`bin/pantry-mcp.mjs`).
+- Live searchable GitHub Pages catalog (`https://wishsmithai.github.io/wishsmith-pantry/`).
