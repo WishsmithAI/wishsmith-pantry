@@ -1,9 +1,9 @@
 {
   "schema": "wishsmith.pantry_catalog/1",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "policy": "strict-CC0-1.0-or-MIT; zero-draco; zero-quantization; <=2500-tris; grounded-y0",
   "max_triangles_webgl2": 2500,
-  "total_assets": 156,
+  "total_assets": 206,
   "assets": [
     {
       "id": "animal_cow",
@@ -5508,6 +5508,1491 @@
       "license": "CC0-1.0",
       "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
       "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_archeryrange_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "archeryrange",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_archeryrange_yellow.glb",
+      "file": "assets/architecture/medieval_archeryrange_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_archeryrange_yellow.png",
+      "bbox_m": [
+        1.671,
+        1.792,
+        1.551
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2292,
+      "bytes": 136092,
+      "sha256": "db23cb264f55d48f9695e505dafa47a2f00c43639578725d9085a63e64e42091",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_barracks_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "barracks",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_barracks_yellow.glb",
+      "file": "assets/architecture/medieval_barracks_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_barracks_yellow.png",
+      "bbox_m": [
+        1.444,
+        1.64,
+        1.566
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 147588,
+      "sha256": "30306bed8eee032f364e56e33536ff1fced58ca7018fa25383601b27d9c9b5b6",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_blacksmith_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "blacksmith",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_blacksmith_yellow.glb",
+      "file": "assets/architecture/medieval_blacksmith_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_blacksmith_yellow.png",
+      "bbox_m": [
+        1.288,
+        0.985,
+        1.245
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2410,
+      "bytes": 124712,
+      "sha256": "81f51ae00040059081c64cec44ede3721fb2d95a2c250a4837f4014f15c8cfd1",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_castle_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "castle",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_castle_yellow.glb",
+      "file": "assets/architecture/medieval_castle_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_castle_yellow.png",
+      "bbox_m": [
+        1.979,
+        3.98,
+        2.256
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 152608,
+      "sha256": "a3de9a42c966db8669afb972e75028a11d85ba6b3edfb1278e6c1f2c88ae16f7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_church_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "church",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_church_yellow.glb",
+      "file": "assets/architecture/medieval_church_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_church_yellow.png",
+      "bbox_m": [
+        1.029,
+        1.645,
+        1.155
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1601,
+      "bytes": 91304,
+      "sha256": "fc85c08b73727e3b4fc835b84f889cf155cfdd0ca24004b8ffcb378fb005ac8e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_home_a_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "home_a",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_home_a_yellow.glb",
+      "file": "assets/architecture/medieval_home_a_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_home_a_yellow.png",
+      "bbox_m": [
+        0.792,
+        0.93,
+        0.854
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1011,
+      "bytes": 56500,
+      "sha256": "24a5b10f20c9680ce7785daae9d6cce655824be953c3b17b059bba57a728da4f",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_home_b_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "home_b",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_home_b_yellow.glb",
+      "file": "assets/architecture/medieval_home_b_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_home_b_yellow.png",
+      "bbox_m": [
+        0.875,
+        1.28,
+        1.099
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1393,
+      "bytes": 83624,
+      "sha256": "4e5d0fbf9c36308e8d79e24a111c8ddf4b8966a88523d512c26ca7623a5bb370",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_lumbermill_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "lumbermill",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_lumbermill_yellow.glb",
+      "file": "assets/architecture/medieval_lumbermill_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_lumbermill_yellow.png",
+      "bbox_m": [
+        1.367,
+        1.708,
+        1.189
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2297,
+      "bytes": 133996,
+      "sha256": "f66265a2cdcd4f59af562b8ca9fb7d676f8533f07703f4914303a1dc54eedf3d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_market_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "market",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_market_yellow.glb",
+      "file": "assets/architecture/medieval_market_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_market_yellow.png",
+      "bbox_m": [
+        1.799,
+        0.982,
+        1.316
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 120744,
+      "sha256": "ce334a20b485cf0d6851eadd991ca6522000cb4d95ac3ad902d27ea021f0fa7f",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_mine_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "mine",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_mine_yellow.glb",
+      "file": "assets/architecture/medieval_mine_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_mine_yellow.png",
+      "bbox_m": [
+        1.606,
+        1.137,
+        1.92
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1126,
+      "bytes": 67392,
+      "sha256": "2e5eb7b673eb6d9b66bff13347e47d5d584d1907dcf7afa68945fc44f996a22e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tavern_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "tavern",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tavern_yellow.glb",
+      "file": "assets/architecture/medieval_tavern_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_tavern_yellow.png",
+      "bbox_m": [
+        1.172,
+        1.397,
+        1.332
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 134540,
+      "sha256": "3e7ceee286e9d338a07b54e896dc643d3667d31d2f5e57904fa6700591b1834c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_a_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "tower_a",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tower_a_yellow.glb",
+      "file": "assets/architecture/medieval_tower_a_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_a_yellow.png",
+      "bbox_m": [
+        0.993,
+        2.192,
+        1.153
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2138,
+      "bytes": 115092,
+      "sha256": "82668f669f67a6857ff37f66f55a3161514cf57e61d99abc8de05d98a77d3c98",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_b_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "tower_b",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tower_b_yellow.glb",
+      "file": "assets/architecture/medieval_tower_b_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_b_yellow.png",
+      "bbox_m": [
+        1.197,
+        2.485,
+        1.383
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2418,
+      "bytes": 133000,
+      "sha256": "70e644580eeea24bea4e88738d31d4d3cd2fa0219bf0094675f0efa15cc69eaa",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_base_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "tower_base",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tower_base_yellow.glb",
+      "file": "assets/architecture/medieval_tower_base_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_base_yellow.png",
+      "bbox_m": [
+        0.93,
+        1.5,
+        1.111
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1538,
+      "bytes": 83092,
+      "sha256": "08c425de2ec0ced510c57fc56f96eec2333dcd5b63c174b0a77116eff448d3b6",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_catapult_yellow",
+      "category": "props",
+      "tags": [
+        "medieval",
+        "tower_catapult",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/medieval_tower_catapult_yellow.glb",
+      "file": "assets/props/medieval_tower_catapult_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_catapult_yellow.png",
+      "bbox_m": [
+        0.93,
+        1.964,
+        1.303
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2297,
+      "bytes": 123548,
+      "sha256": "5dd5f9c5953a64b0cd08322d508e0ca759eaa5f88debdbb23dcb037b9bf16861",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_watermill_yellow",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "watermill",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_watermill_yellow.glb",
+      "file": "assets/architecture/medieval_watermill_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_watermill_yellow.png",
+      "bbox_m": [
+        1.05,
+        1.568,
+        1.236
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1921,
+      "bytes": 113648,
+      "sha256": "3d46a0df4963f4a88831e0531f40c7bd68da7da6f34aa27f782b2d1472961671",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_well_yellow",
+      "category": "props",
+      "tags": [
+        "medieval",
+        "well",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/medieval_well_yellow.glb",
+      "file": "assets/props/medieval_well_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_well_yellow.png",
+      "bbox_m": [
+        0.652,
+        0.826,
+        0.751
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 726,
+      "bytes": 43716,
+      "sha256": "583f648432bb2dc4c692f7b7f632747f8f9b8601d74f49c8c08d07aecc5024b9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_windmill_yellow",
+      "category": "props",
+      "tags": [
+        "medieval",
+        "windmill",
+        "yellow",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/medieval_windmill_yellow.glb",
+      "file": "assets/props/medieval_windmill_yellow.glb",
+      "thumbnail_path": "thumbnails/medieval_windmill_yellow.png",
+      "bbox_m": [
+        1.126,
+        1.458,
+        0.815
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 127584,
+      "sha256": "cfd4e1945b8cddae6c06f96d39354c30046651b878e85ba75589371b97cabf31",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_cloud_big",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "cloud",
+        "sky",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_cloud_big.glb",
+      "file": "assets/nature/env_hex_cloud_big.glb",
+      "thumbnail_path": "thumbnails/env_hex_cloud_big.png",
+      "bbox_m": [
+        3.607,
+        1.946,
+        2.242
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": true,
+      "triangles": 672,
+      "bytes": 16192,
+      "sha256": "cd7a83904ab55ae6e475efb485228935bbddd19b34df1ccbfc2acc246f71129a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_cloud_small",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "cloud",
+        "sky",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_cloud_small.glb",
+      "file": "assets/nature/env_hex_cloud_small.glb",
+      "thumbnail_path": "thumbnails/env_hex_cloud_small.png",
+      "bbox_m": [
+        2.338,
+        1.84,
+        1.792
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": true,
+      "triangles": 366,
+      "bytes": 9460,
+      "sha256": "59bca77ecc3d4598482326df68282525de15ea745537474daaeccb1aae8fdf82",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_hill_a",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "hill",
+        "terrain",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_hill_a.glb",
+      "file": "assets/nature/env_hex_hill_a.glb",
+      "thumbnail_path": "thumbnails/env_hex_hill_a.png",
+      "bbox_m": [
+        1.11,
+        0.307,
+        0.809
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 60,
+      "bytes": 4552,
+      "sha256": "301aba054d85e1a60da272322a54e70d85c6b6b9c2f86e9b34dda6054db90022",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_hill_b",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "hill",
+        "terrain",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_hill_b.glb",
+      "file": "assets/nature/env_hex_hill_b.glb",
+      "thumbnail_path": "thumbnails/env_hex_hill_b.png",
+      "bbox_m": [
+        0.995,
+        0.419,
+        1.36
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 60,
+      "bytes": 4616,
+      "sha256": "1a85da50b1aec7877ce2255aa92a245ba429feec5a11b60191fe0724b5738804",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_hill_c",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "hill",
+        "terrain",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_hill_c.glb",
+      "file": "assets/nature/env_hex_hill_c.glb",
+      "thumbnail_path": "thumbnails/env_hex_hill_c.png",
+      "bbox_m": [
+        1.024,
+        0.589,
+        1.325
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 60,
+      "bytes": 4648,
+      "sha256": "36d5ad177092084e155cae0a0620048e51d99b941d04f03132d9726b12d1197a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_hills_a",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "hills",
+        "terrain",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_hills_a.glb",
+      "file": "assets/nature/env_hex_hills_a.glb",
+      "thumbnail_path": "thumbnails/env_hex_hills_a.png",
+      "bbox_m": [
+        1.755,
+        0.794,
+        1.737
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 383,
+      "bytes": 23416,
+      "sha256": "e92cd937f427eda8d2925b207bd18e21658c3dc346e046020db5512e52d37c3a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_hills_a_trees",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "hills",
+        "trees",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_hills_a_trees.glb",
+      "file": "assets/nature/env_hex_hills_a_trees.glb",
+      "thumbnail_path": "thumbnails/env_hex_hills_a_trees.png",
+      "bbox_m": [
+        1.755,
+        1.332,
+        1.737
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 518,
+      "bytes": 32396,
+      "sha256": "e056295914ae785d1fbbd117b58b6d3b74902bc50e3059f2c27cc96ffcdf3660",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_hills_b",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "hills",
+        "terrain",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_hills_b.glb",
+      "file": "assets/nature/env_hex_hills_b.glb",
+      "thumbnail_path": "thumbnails/env_hex_hills_b.png",
+      "bbox_m": [
+        1.474,
+        0.366,
+        1.624
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 226,
+      "bytes": 14600,
+      "sha256": "70d4fc309402eb58c05e5b3daaab936660192245ef21853b3a7142e882e34ab6",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_hills_b_trees",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "hills",
+        "trees",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_hills_b_trees.glb",
+      "file": "assets/nature/env_hex_hills_b_trees.glb",
+      "thumbnail_path": "thumbnails/env_hex_hills_b_trees.png",
+      "bbox_m": [
+        1.474,
+        1.369,
+        1.624
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 406,
+      "bytes": 26572,
+      "sha256": "4693c16fe123f95a8a1571af5ebf4e8d145008699da7de450c81431a33b6aa3d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_hills_c",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "hills",
+        "terrain",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_hills_c.glb",
+      "file": "assets/nature/env_hex_hills_c.glb",
+      "thumbnail_path": "thumbnails/env_hex_hills_c.png",
+      "bbox_m": [
+        1.527,
+        0.555,
+        1.474
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 238,
+      "bytes": 15724,
+      "sha256": "9b8339e338e4ce520c4402ebdfd87b87dfbc4b7e714688d26cf3a115e41e6bdf",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_hills_c_trees",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "hills",
+        "trees",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_hills_c_trees.glb",
+      "file": "assets/nature/env_hex_hills_c_trees.glb",
+      "thumbnail_path": "thumbnails/env_hex_hills_c_trees.png",
+      "bbox_m": [
+        1.696,
+        1.295,
+        1.899
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 616,
+      "bytes": 40736,
+      "sha256": "e57808ccf77a7e58e1e5c9c7b48382d1d73cd3503d088cc81a8e132a3afcc074",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_mountain_a",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "mountain",
+        "alpine",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_mountain_a.glb",
+      "file": "assets/nature/env_hex_mountain_a.glb",
+      "thumbnail_path": "thumbnails/env_hex_mountain_a.png",
+      "bbox_m": [
+        1.801,
+        1.425,
+        1.876
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 120,
+      "bytes": 8972,
+      "sha256": "45af08be965c20d771c66a194904752a4fd561da2ef2027292d897ea05597058",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_mountain_a_grass",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "mountain",
+        "grass",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_mountain_a_grass.glb",
+      "file": "assets/nature/env_hex_mountain_a_grass.glb",
+      "thumbnail_path": "thumbnails/env_hex_mountain_a_grass.png",
+      "bbox_m": [
+        1.801,
+        1.501,
+        1.876
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 288,
+      "bytes": 16716,
+      "sha256": "8e99656d30924304034b70561b7fb5f1c42bb21bcbd2e351fe64c1a922eb2faa",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_mountain_a_trees",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "mountain",
+        "trees",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_mountain_a_trees.glb",
+      "file": "assets/nature/env_hex_mountain_a_trees.glb",
+      "thumbnail_path": "thumbnails/env_hex_mountain_a_trees.png",
+      "bbox_m": [
+        1.855,
+        2.176,
+        1.876
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 468,
+      "bytes": 28688,
+      "sha256": "ab01a2ace25e604bf3206dca9df1aead86ae76a7db6e9622806fbc359e20921d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_mountain_b",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "mountain",
+        "alpine",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_mountain_b.glb",
+      "file": "assets/nature/env_hex_mountain_b.glb",
+      "thumbnail_path": "thumbnails/env_hex_mountain_b.png",
+      "bbox_m": [
+        1.801,
+        1.77,
+        1.876
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 120,
+      "bytes": 8972,
+      "sha256": "3bbed78bcb45a3f7eeb0aa8dce21ed3975b17212fc1c6113e848d80e783ae661",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_mountain_b_grass",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "mountain",
+        "grass",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_mountain_b_grass.glb",
+      "file": "assets/nature/env_hex_mountain_b_grass.glb",
+      "thumbnail_path": "thumbnails/env_hex_mountain_b_grass.png",
+      "bbox_m": [
+        1.801,
+        1.836,
+        1.876
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 288,
+      "bytes": 16588,
+      "sha256": "911c80b9c80643e9f3676e5c85cda499da525512c727dd5f07f8fc1a79001c7c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_mountain_b_trees",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "mountain",
+        "trees",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_mountain_b_trees.glb",
+      "file": "assets/nature/env_hex_mountain_b_trees.glb",
+      "thumbnail_path": "thumbnails/env_hex_mountain_b_trees.png",
+      "bbox_m": [
+        1.801,
+        2.505,
+        1.876
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 558,
+      "bytes": 34544,
+      "sha256": "26a56b0c6a67f67ba351a5022a1308079b523c4c42345d6387902c529a335394",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_mountain_c",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "mountain",
+        "alpine",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_mountain_c.glb",
+      "file": "assets/nature/env_hex_mountain_c.glb",
+      "thumbnail_path": "thumbnails/env_hex_mountain_c.png",
+      "bbox_m": [
+        1.759,
+        1.508,
+        2.023
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 200,
+      "bytes": 14060,
+      "sha256": "752ab88f483ec9f903cafdee95dbb395a4f177fbb6c225a6e5a097437a90d49e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_archeryrange_green",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "archeryrange",
+        "green",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_archeryrange_green.glb",
+      "file": "assets/architecture/medieval_archeryrange_green.glb",
+      "thumbnail_path": "thumbnails/medieval_archeryrange_green.png",
+      "bbox_m": [
+        1.671,
+        1.792,
+        1.551
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2292,
+      "bytes": 136092,
+      "sha256": "01a13f99c5f09ad95ac56cc2fd738535d054333386d61ce911908dad0db85785",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_barracks_green",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "barracks",
+        "green",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_barracks_green.glb",
+      "file": "assets/architecture/medieval_barracks_green.glb",
+      "thumbnail_path": "thumbnails/medieval_barracks_green.png",
+      "bbox_m": [
+        1.444,
+        1.64,
+        1.566
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 147584,
+      "sha256": "5cdcd7998d330959571e88fd0301cf0905e4e43267521d8e76cefca90fe585a3",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_church_green",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "church",
+        "green",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_church_green.glb",
+      "file": "assets/architecture/medieval_church_green.glb",
+      "thumbnail_path": "thumbnails/medieval_church_green.png",
+      "bbox_m": [
+        1.029,
+        1.645,
+        1.155
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1601,
+      "bytes": 91304,
+      "sha256": "18916099c59f90aba0bd766991652b55ca0ae1e5cbc0f9aaa8da9b94524161dd",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_home_b_green",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "home_b",
+        "green",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_home_b_green.glb",
+      "file": "assets/architecture/medieval_home_b_green.glb",
+      "thumbnail_path": "thumbnails/medieval_home_b_green.png",
+      "bbox_m": [
+        0.875,
+        1.28,
+        1.099
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1393,
+      "bytes": 83624,
+      "sha256": "4cba8b9a391f4baab31e001dff70ad8a8b7eadaf0ac991d2fc85beb4be1383c0",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_lumbermill_green",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "lumbermill",
+        "green",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_lumbermill_green.glb",
+      "file": "assets/architecture/medieval_lumbermill_green.glb",
+      "thumbnail_path": "thumbnails/medieval_lumbermill_green.png",
+      "bbox_m": [
+        1.367,
+        1.708,
+        1.189
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2297,
+      "bytes": 133544,
+      "sha256": "79d76637f9aa0e20850b3ddb7af6da4dc19605700d4ae7e668892aee1fecc0dc",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_mine_green",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "mine",
+        "green",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_mine_green.glb",
+      "file": "assets/architecture/medieval_mine_green.glb",
+      "thumbnail_path": "thumbnails/medieval_mine_green.png",
+      "bbox_m": [
+        1.606,
+        1.137,
+        1.92
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1126,
+      "bytes": 67388,
+      "sha256": "53dd67d999bb7fe7190834480b740f4ceed572826656ca6e4c7642ea35c32431",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_b_green",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "tower_b",
+        "green",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tower_b_green.glb",
+      "file": "assets/architecture/medieval_tower_b_green.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_b_green.png",
+      "bbox_m": [
+        1.197,
+        2.485,
+        1.383
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2418,
+      "bytes": 132996,
+      "sha256": "c9dd98e73abf892f7962ee69bc0ff6f68eac653dff265c48a1dd80d61261305f",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_blacksmith_red",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "blacksmith",
+        "red",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_blacksmith_red.glb",
+      "file": "assets/architecture/medieval_blacksmith_red.glb",
+      "thumbnail_path": "thumbnails/medieval_blacksmith_red.png",
+      "bbox_m": [
+        1.288,
+        0.985,
+        1.245
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2410,
+      "bytes": 124704,
+      "sha256": "6523180518395eb56dff9ca9064feb3b0a68f86ab586ecc5b0b77ab2f81bd432",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_church_red",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "church",
+        "red",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_church_red.glb",
+      "file": "assets/architecture/medieval_church_red.glb",
+      "thumbnail_path": "thumbnails/medieval_church_red.png",
+      "bbox_m": [
+        1.029,
+        1.645,
+        1.155
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1601,
+      "bytes": 91300,
+      "sha256": "7230a47015356477281c650d90f98961839b52d47d0df133c78926dbdb1bd303",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_home_b_red",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "home_b",
+        "red",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_home_b_red.glb",
+      "file": "assets/architecture/medieval_home_b_red.glb",
+      "thumbnail_path": "thumbnails/medieval_home_b_red.png",
+      "bbox_m": [
+        0.875,
+        1.28,
+        1.099
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1393,
+      "bytes": 83620,
+      "sha256": "718fccb4246b067c3b5374a186e3a786fc7c5a1838bf9a68724381fd7b693b94",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_lumbermill_red",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "lumbermill",
+        "red",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_lumbermill_red.glb",
+      "file": "assets/architecture/medieval_lumbermill_red.glb",
+      "thumbnail_path": "thumbnails/medieval_lumbermill_red.png",
+      "bbox_m": [
+        1.367,
+        1.708,
+        1.189
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2297,
+      "bytes": 133756,
+      "sha256": "d8ad2473d3846e96ebdf057381537332db51b457f8588bf26cd61aa97f038aae",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_market_red",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "market",
+        "red",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_market_red.glb",
+      "file": "assets/architecture/medieval_market_red.glb",
+      "thumbnail_path": "thumbnails/medieval_market_red.png",
+      "bbox_m": [
+        1.799,
+        0.982,
+        1.316
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 120740,
+      "sha256": "8eac7918a003b4e48ed87aa51f759c7bad4ee06b8131103d6617647c10fc1648",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_b_red",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "tower_b",
+        "red",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tower_b_red.glb",
+      "file": "assets/architecture/medieval_tower_b_red.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_b_red.png",
+      "bbox_m": [
+        1.197,
+        2.485,
+        1.383
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2418,
+      "bytes": 132988,
+      "sha256": "4250326b72d6f28a73102377b20549e5306a26dd635829339fa644114f8753a2",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_watermill_red",
+      "category": "architecture",
+      "tags": [
+        "medieval",
+        "watermill",
+        "red",
+        "village",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_watermill_red.glb",
+      "file": "assets/architecture/medieval_watermill_red.glb",
+      "thumbnail_path": "thumbnails/medieval_watermill_red.png",
+      "bbox_m": [
+        1.05,
+        1.568,
+        1.236
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1921,
+      "bytes": 113636,
+      "sha256": "74f7e534dafcca372755c44c6fe2fee198437e79b37b173c01aa59a2b4cede7d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
       "pantry_check_ok": true
     }
   ]
