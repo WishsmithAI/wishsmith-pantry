@@ -1,9 +1,9 @@
 {
   "schema": "wishsmith.pantry_catalog/1",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "policy": "strict-CC0-1.0-or-MIT; zero-draco; zero-quantization; <=2500-tris; grounded-y0",
   "max_triangles_webgl2": 2500,
-  "total_assets": 106,
+  "total_assets": 156,
   "assets": [
     {
       "id": "animal_cow",
@@ -3997,6 +3997,1517 @@
       "license": "CC0-1.0",
       "source": "KayKit City Builder Bits 1.0 (CC0-1.0)",
       "source_url": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_castle_blue",
+      "category": "architecture",
+      "tags": [
+        "castle",
+        "keep",
+        "fortress",
+        "tower_defense",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_castle_blue.glb",
+      "file": "assets/architecture/medieval_castle_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_castle_blue.png",
+      "bbox_m": [
+        1.979,
+        3.98,
+        2.256
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 152604,
+      "sha256": "ad5070d7b937d439e23b2fbf793245b882759d4202576743537f09983a002db3",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_windmill_blue",
+      "category": "props",
+      "tags": [
+        "windmill",
+        "mini_golf",
+        "farm",
+        "medieval",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/medieval_windmill_blue.glb",
+      "file": "assets/props/medieval_windmill_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_windmill_blue.png",
+      "bbox_m": [
+        1.126,
+        1.458,
+        0.815
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 127572,
+      "sha256": "7d7ebd2d26386a0b7712e88daee84abe1bde6f978261abd8bfe26635b9def765",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_watermill_blue",
+      "category": "architecture",
+      "tags": [
+        "watermill",
+        "river",
+        "farm",
+        "medieval",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_watermill_blue.glb",
+      "file": "assets/architecture/medieval_watermill_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_watermill_blue.png",
+      "bbox_m": [
+        1.05,
+        1.568,
+        1.236
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1921,
+      "bytes": 113640,
+      "sha256": "8f5bbc7c026558362fd5f140ebe338c05d5d1e3c4cf41110396ba6133259d05a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tavern_blue",
+      "category": "architecture",
+      "tags": [
+        "tavern",
+        "inn",
+        "cozy",
+        "village",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tavern_blue.glb",
+      "file": "assets/architecture/medieval_tavern_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_tavern_blue.png",
+      "bbox_m": [
+        1.172,
+        1.397,
+        1.332
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 134536,
+      "sha256": "00f32e5445d0032e3f5b1cc328f485b1b09c1b6b6e5e709dc6d324f12b9d6f4c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_market_blue",
+      "category": "architecture",
+      "tags": [
+        "market",
+        "shop",
+        "village",
+        "medieval",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_market_blue.glb",
+      "file": "assets/architecture/medieval_market_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_market_blue.png",
+      "bbox_m": [
+        1.799,
+        0.982,
+        1.316
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 120740,
+      "sha256": "be3574c328d0daaf550a10d5ca3c22e54c2d97424ae7c081e5d03131728b5a73",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_blacksmith_blue",
+      "category": "architecture",
+      "tags": [
+        "blacksmith",
+        "forge",
+        "village",
+        "medieval",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_blacksmith_blue.glb",
+      "file": "assets/architecture/medieval_blacksmith_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_blacksmith_blue.png",
+      "bbox_m": [
+        1.288,
+        0.985,
+        1.245
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2410,
+      "bytes": 124708,
+      "sha256": "3dc2bfed5829dbb46f550b7c4c29ff6d2751af8a8a63ebfaf5e0af52de2325d8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_archeryrange_blue",
+      "category": "architecture",
+      "tags": [
+        "archery",
+        "tower_defense",
+        "medieval",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_archeryrange_blue.glb",
+      "file": "assets/architecture/medieval_archeryrange_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_archeryrange_blue.png",
+      "bbox_m": [
+        1.671,
+        1.792,
+        1.551
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2292,
+      "bytes": 136088,
+      "sha256": "fda9d2fc92da91aac1e155cb2747d9ce931d777adf3d876e44db634b7c7f2a27",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_barracks_blue",
+      "category": "architecture",
+      "tags": [
+        "barracks",
+        "castle",
+        "medieval",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_barracks_blue.glb",
+      "file": "assets/architecture/medieval_barracks_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_barracks_blue.png",
+      "bbox_m": [
+        1.444,
+        1.64,
+        1.566
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 147584,
+      "sha256": "98b23f37d66e66bd859bff288f2e02e28ab1936413d5513530ae08038a2f90a8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_home_a_blue",
+      "category": "architecture",
+      "tags": [
+        "cottage",
+        "house",
+        "village",
+        "cozy",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_home_a_blue.glb",
+      "file": "assets/architecture/medieval_home_a_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_home_a_blue.png",
+      "bbox_m": [
+        0.792,
+        0.93,
+        0.854
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1011,
+      "bytes": 56496,
+      "sha256": "de6d02fe397ef49e5d44b8b6dda6e58ed5cfdd7c75760f5cddcbd15a5ba918c4",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_home_b_blue",
+      "category": "architecture",
+      "tags": [
+        "cottage",
+        "house",
+        "village",
+        "cozy",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_home_b_blue.glb",
+      "file": "assets/architecture/medieval_home_b_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_home_b_blue.png",
+      "bbox_m": [
+        0.875,
+        1.28,
+        1.099
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1393,
+      "bytes": 83620,
+      "sha256": "33f29ae22ddb634534fd3fff0c9bdb37716f6161bb0dbef2706e11d32275349f",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_lumbermill_blue",
+      "category": "architecture",
+      "tags": [
+        "lumbermill",
+        "wood",
+        "village",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_lumbermill_blue.glb",
+      "file": "assets/architecture/medieval_lumbermill_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_lumbermill_blue.png",
+      "bbox_m": [
+        1.367,
+        1.708,
+        1.189
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2297,
+      "bytes": 133888,
+      "sha256": "fed95e4fa7266705eb95bef8fb06239fc983d130fed15dfc89627e0d398280cd",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_mine_blue",
+      "category": "architecture",
+      "tags": [
+        "mine",
+        "quarry",
+        "math",
+        "medieval",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_mine_blue.glb",
+      "file": "assets/architecture/medieval_mine_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_mine_blue.png",
+      "bbox_m": [
+        1.606,
+        1.137,
+        1.92
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1126,
+      "bytes": 67388,
+      "sha256": "a3891aa689630b7e15121c8740b0de181fa113bbaa7980d096565f310659cb5d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_a_blue",
+      "category": "architecture",
+      "tags": [
+        "tower",
+        "guard",
+        "tower_defense",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tower_a_blue.glb",
+      "file": "assets/architecture/medieval_tower_a_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_a_blue.png",
+      "bbox_m": [
+        0.993,
+        2.192,
+        1.153
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2138,
+      "bytes": 115084,
+      "sha256": "84e45c812e68b21c0e27d0b04fa8dd21e30d8935a72547643e663abf21f1c8f3",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_b_blue",
+      "category": "architecture",
+      "tags": [
+        "tower",
+        "guard",
+        "tower_defense",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tower_b_blue.glb",
+      "file": "assets/architecture/medieval_tower_b_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_b_blue.png",
+      "bbox_m": [
+        1.197,
+        2.485,
+        1.383
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2418,
+      "bytes": 132992,
+      "sha256": "5094e9a0f1dd6aa0a1bc56bc39dc02722158e022df8ec5dd51a27688da075cf0",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_catapult_blue",
+      "category": "props",
+      "tags": [
+        "catapult",
+        "tower",
+        "tower_defense",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/medieval_tower_catapult_blue.glb",
+      "file": "assets/props/medieval_tower_catapult_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_catapult_blue.png",
+      "bbox_m": [
+        0.93,
+        1.964,
+        1.303
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2297,
+      "bytes": 123632,
+      "sha256": "837f861f56a180c941620edc090aaeca4d6f93f1f2e3f609e3796b29349d2540",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_well_blue",
+      "category": "props",
+      "tags": [
+        "well",
+        "water",
+        "village",
+        "cozy",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/medieval_well_blue.glb",
+      "file": "assets/props/medieval_well_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_well_blue.png",
+      "bbox_m": [
+        0.652,
+        0.826,
+        0.751
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 726,
+      "bytes": 43712,
+      "sha256": "98d40f657089b2059b0d5d6ae3d619c1831ad02ab8ff674344af471405d9fa90",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_church_blue",
+      "category": "architecture",
+      "tags": [
+        "chapel",
+        "village",
+        "medieval",
+        "blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_church_blue.glb",
+      "file": "assets/architecture/medieval_church_blue.glb",
+      "thumbnail_path": "thumbnails/medieval_church_blue.png",
+      "bbox_m": [
+        1.029,
+        1.645,
+        1.155
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1601,
+      "bytes": 91300,
+      "sha256": "66ba0b829f57345766c523f1a6d97d96f0b506d3f384c878b7254bdaf0325141",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_castle_red",
+      "category": "architecture",
+      "tags": [
+        "castle",
+        "keep",
+        "fortress",
+        "tower_defense",
+        "red",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_castle_red.glb",
+      "file": "assets/architecture/medieval_castle_red.glb",
+      "thumbnail_path": "thumbnails/medieval_castle_red.png",
+      "bbox_m": [
+        1.979,
+        3.98,
+        2.256
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 152600,
+      "sha256": "308986b50e30b3c4cd6e3ee40320b4fcb89b73d2bc5b0c9015526fca53f500ec",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_windmill_red",
+      "category": "props",
+      "tags": [
+        "windmill",
+        "mini_golf",
+        "farm",
+        "medieval",
+        "red",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/medieval_windmill_red.glb",
+      "file": "assets/props/medieval_windmill_red.glb",
+      "thumbnail_path": "thumbnails/medieval_windmill_red.png",
+      "bbox_m": [
+        1.126,
+        1.458,
+        0.815
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 127564,
+      "sha256": "5eaf5e88f61fd7c8033f9fffbd7275fcaea0731defd6bb516901d3c557746af8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tavern_red",
+      "category": "architecture",
+      "tags": [
+        "tavern",
+        "inn",
+        "cozy",
+        "village",
+        "red",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tavern_red.glb",
+      "file": "assets/architecture/medieval_tavern_red.glb",
+      "thumbnail_path": "thumbnails/medieval_tavern_red.png",
+      "bbox_m": [
+        1.172,
+        1.397,
+        1.332
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 134536,
+      "sha256": "cf416895572e28070b4691bcdcb89d4d96e6209e019cf9b93f60bb4f8cbee5e3",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_archeryrange_red",
+      "category": "architecture",
+      "tags": [
+        "archery",
+        "tower_defense",
+        "medieval",
+        "red",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_archeryrange_red.glb",
+      "file": "assets/architecture/medieval_archeryrange_red.glb",
+      "thumbnail_path": "thumbnails/medieval_archeryrange_red.png",
+      "bbox_m": [
+        1.671,
+        1.792,
+        1.551
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2292,
+      "bytes": 136088,
+      "sha256": "335050661a57b11d3326d79c328f1fb84b089bea557490f5b89d6a8cac733a3a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_barracks_red",
+      "category": "architecture",
+      "tags": [
+        "barracks",
+        "castle",
+        "medieval",
+        "red",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_barracks_red.glb",
+      "file": "assets/architecture/medieval_barracks_red.glb",
+      "thumbnail_path": "thumbnails/medieval_barracks_red.png",
+      "bbox_m": [
+        1.444,
+        1.64,
+        1.566
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 147580,
+      "sha256": "87d82dfb626c91f5542dc1ed23b46105dafd5b16788e921e72c4a2735cb51681",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_home_a_red",
+      "category": "architecture",
+      "tags": [
+        "cottage",
+        "house",
+        "village",
+        "cozy",
+        "red",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_home_a_red.glb",
+      "file": "assets/architecture/medieval_home_a_red.glb",
+      "thumbnail_path": "thumbnails/medieval_home_a_red.png",
+      "bbox_m": [
+        0.792,
+        0.93,
+        0.854
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1011,
+      "bytes": 56496,
+      "sha256": "69437717405e15140c8eb220458ec68c7e826b30c88265f6a542c5051090152c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_mine_red",
+      "category": "architecture",
+      "tags": [
+        "mine",
+        "quarry",
+        "math",
+        "medieval",
+        "red",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_mine_red.glb",
+      "file": "assets/architecture/medieval_mine_red.glb",
+      "thumbnail_path": "thumbnails/medieval_mine_red.png",
+      "bbox_m": [
+        1.606,
+        1.137,
+        1.92
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1126,
+      "bytes": 67384,
+      "sha256": "eb54919f4dfdcc519c2e2eb49b5df02438727f4d0ea461d48a185859c4a31c62",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_a_red",
+      "category": "architecture",
+      "tags": [
+        "tower",
+        "guard",
+        "tower_defense",
+        "red",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tower_a_red.glb",
+      "file": "assets/architecture/medieval_tower_a_red.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_a_red.png",
+      "bbox_m": [
+        0.993,
+        2.192,
+        1.153
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2138,
+      "bytes": 115080,
+      "sha256": "3f9b20b5b1c0c7918a4eac63fbc4de05ef7bd174fe92bea805a38ecd588181a8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_catapult_red",
+      "category": "props",
+      "tags": [
+        "catapult",
+        "tower",
+        "tower_defense",
+        "red",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/medieval_tower_catapult_red.glb",
+      "file": "assets/props/medieval_tower_catapult_red.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_catapult_red.png",
+      "bbox_m": [
+        0.93,
+        1.964,
+        1.303
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2297,
+      "bytes": 123464,
+      "sha256": "66a68c4fc4a858fb6c5ffe22842168bdd29fdf04710eb285411e58af849d3be7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_well_red",
+      "category": "props",
+      "tags": [
+        "well",
+        "water",
+        "village",
+        "cozy",
+        "red",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/medieval_well_red.glb",
+      "file": "assets/props/medieval_well_red.glb",
+      "thumbnail_path": "thumbnails/medieval_well_red.png",
+      "bbox_m": [
+        0.652,
+        0.826,
+        0.751
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 726,
+      "bytes": 43708,
+      "sha256": "2adce38f4d2114f5c2fb8d4b681bc8550e5644c1fc58f7c8cc6b7f67c5c2295a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_castle_green",
+      "category": "architecture",
+      "tags": [
+        "castle",
+        "keep",
+        "fortress",
+        "tower_defense",
+        "green",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_castle_green.glb",
+      "file": "assets/architecture/medieval_castle_green.glb",
+      "thumbnail_path": "thumbnails/medieval_castle_green.png",
+      "bbox_m": [
+        1.979,
+        3.98,
+        2.256
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 152604,
+      "sha256": "079799de8fb2235f6f1dc85e0d4d11dd660548b74d45de3bd2cf88828403c1cf",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_windmill_green",
+      "category": "props",
+      "tags": [
+        "windmill",
+        "mini_golf",
+        "farm",
+        "medieval",
+        "green",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/medieval_windmill_green.glb",
+      "file": "assets/props/medieval_windmill_green.glb",
+      "thumbnail_path": "thumbnails/medieval_windmill_green.png",
+      "bbox_m": [
+        1.126,
+        1.458,
+        0.815
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 127576,
+      "sha256": "776d430073cd56f5e570155f316af01c9e00eacbbab2753fcfb238bdc34c8a9c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_watermill_green",
+      "category": "architecture",
+      "tags": [
+        "watermill",
+        "river",
+        "farm",
+        "medieval",
+        "green",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_watermill_green.glb",
+      "file": "assets/architecture/medieval_watermill_green.glb",
+      "thumbnail_path": "thumbnails/medieval_watermill_green.png",
+      "bbox_m": [
+        1.05,
+        1.568,
+        1.236
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1921,
+      "bytes": 113644,
+      "sha256": "8001186610f28937934f2ff786320d1d5bd3c3353c21602e0b6417ce29ed838f",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tavern_green",
+      "category": "architecture",
+      "tags": [
+        "tavern",
+        "inn",
+        "cozy",
+        "village",
+        "green",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tavern_green.glb",
+      "file": "assets/architecture/medieval_tavern_green.glb",
+      "thumbnail_path": "thumbnails/medieval_tavern_green.png",
+      "bbox_m": [
+        1.172,
+        1.397,
+        1.332
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 134540,
+      "sha256": "866179700b3a75e707ca26e0170e3d2180fba4b46edd8d14ea19c111c6ea2362",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_market_green",
+      "category": "architecture",
+      "tags": [
+        "market",
+        "shop",
+        "village",
+        "medieval",
+        "green",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_market_green.glb",
+      "file": "assets/architecture/medieval_market_green.glb",
+      "thumbnail_path": "thumbnails/medieval_market_green.png",
+      "bbox_m": [
+        1.799,
+        0.982,
+        1.316
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 120744,
+      "sha256": "f57d41c1b3792f9f3bc2883257e27920f0eb5acaef246f5113c2285885f8d4fb",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_blacksmith_green",
+      "category": "architecture",
+      "tags": [
+        "blacksmith",
+        "forge",
+        "village",
+        "medieval",
+        "green",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_blacksmith_green.glb",
+      "file": "assets/architecture/medieval_blacksmith_green.glb",
+      "thumbnail_path": "thumbnails/medieval_blacksmith_green.png",
+      "bbox_m": [
+        1.288,
+        0.985,
+        1.245
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2410,
+      "bytes": 124708,
+      "sha256": "6b9df4e5c114ab9dfae578dbed01f0b9d5f807bc06905864268d7ac2085dda3e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_home_a_green",
+      "category": "architecture",
+      "tags": [
+        "cottage",
+        "house",
+        "village",
+        "cozy",
+        "green",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_home_a_green.glb",
+      "file": "assets/architecture/medieval_home_a_green.glb",
+      "thumbnail_path": "thumbnails/medieval_home_a_green.png",
+      "bbox_m": [
+        0.792,
+        0.93,
+        0.854
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1011,
+      "bytes": 56500,
+      "sha256": "28bb765eb32ca13a0eae10768271f1726bb81b3ee92301a33ada84e54f145302",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_a_green",
+      "category": "architecture",
+      "tags": [
+        "tower",
+        "guard",
+        "tower_defense",
+        "green",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/medieval_tower_a_green.glb",
+      "file": "assets/architecture/medieval_tower_a_green.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_a_green.png",
+      "bbox_m": [
+        0.993,
+        2.192,
+        1.153
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2138,
+      "bytes": 115088,
+      "sha256": "1d39ac39aadaaef354a8a7caf61af5ccb47b3a548cba7f6140ad4a569a4bd08c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_tower_catapult_green",
+      "category": "props",
+      "tags": [
+        "catapult",
+        "tower",
+        "tower_defense",
+        "green",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/medieval_tower_catapult_green.glb",
+      "file": "assets/props/medieval_tower_catapult_green.glb",
+      "thumbnail_path": "thumbnails/medieval_tower_catapult_green.png",
+      "bbox_m": [
+        0.93,
+        1.964,
+        1.303
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2297,
+      "bytes": 123508,
+      "sha256": "cb0e6c7ea2dd9496e7e48d22e4f7f6a525aaa597124ae59caa8ef9f5ca24d88c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "medieval_well_green",
+      "category": "props",
+      "tags": [
+        "well",
+        "water",
+        "village",
+        "cozy",
+        "green",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/medieval_well_green.glb",
+      "file": "assets/props/medieval_well_green.glb",
+      "thumbnail_path": "thumbnails/medieval_well_green.png",
+      "bbox_m": [
+        0.652,
+        0.826,
+        0.751
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 726,
+      "bytes": 43712,
+      "sha256": "7542c6d153576d9e4bce5420d671698507074136d93b87cdc2f39c5414dd7e38",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_banner_green",
+      "category": "props",
+      "tags": [
+        "banner",
+        "green",
+        "castle",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_banner_green.glb",
+      "file": "assets/props/prop_banner_green.glb",
+      "thumbnail_path": "thumbnails/prop_banner_green.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15848,
+      "sha256": "c223852b309be15e76e3568963c30c3b903081b0e21837e0c658002924f8d91a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_banner_brown",
+      "category": "props",
+      "tags": [
+        "banner",
+        "brown",
+        "castle",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_banner_brown.glb",
+      "file": "assets/props/prop_banner_brown.glb",
+      "thumbnail_path": "thumbnails/prop_banner_brown.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15848,
+      "sha256": "8d19f9862bd5e4127719538ee48063667371d9ea8b8d85b341397a7b03d7e460",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_shield_green",
+      "category": "props",
+      "tags": [
+        "shield",
+        "green",
+        "castle",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_shield_green.glb",
+      "file": "assets/props/prop_shield_green.glb",
+      "thumbnail_path": "thumbnails/prop_shield_green.png",
+      "bbox_m": [
+        2.232,
+        3.196,
+        0.374
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 639,
+      "bytes": 46736,
+      "sha256": "8a6710d4e3e22557e7d017f47384bb9655dace69b78a1d0ba477e2646475b324",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_shield_yellow",
+      "category": "props",
+      "tags": [
+        "shield",
+        "yellow",
+        "castle",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_shield_yellow.glb",
+      "file": "assets/props/prop_shield_yellow.glb",
+      "thumbnail_path": "thumbnails/prop_shield_yellow.png",
+      "bbox_m": [
+        2.232,
+        3.196,
+        0.374
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 639,
+      "bytes": 46736,
+      "sha256": "44bf5a8626dd7fde07c8b1af4b92f3e00d3c6835e2c6ef8bcb5bba10abc36e21",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_bed_frame",
+      "category": "furniture",
+      "tags": [
+        "bed",
+        "furniture",
+        "cozy",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/prop_bed_frame.glb",
+      "file": "assets/furniture/prop_bed_frame.glb",
+      "thumbnail_path": "thumbnails/prop_bed_frame.png",
+      "bbox_m": [
+        1.5,
+        1.063,
+        3
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 304,
+      "bytes": 22172,
+      "sha256": "99a1df1b8f9f2629534555813ccd2aefe615d7a376d0bd9ea607c7ee970d583f",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_bottle_labeled_green",
+      "category": "props",
+      "tags": [
+        "potion",
+        "alchemy",
+        "bottle",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_bottle_labeled_green.glb",
+      "file": "assets/props/prop_bottle_labeled_green.glb",
+      "thumbnail_path": "thumbnails/prop_bottle_labeled_green.png",
+      "bbox_m": [
+        0.368,
+        0.886,
+        0.368
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 144,
+      "bytes": 18028,
+      "sha256": "26dc9195b3ce4bb17d1fd09f686b50b5f170595ccb9ca1ed32425ddded7236b7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_bottle_c_green",
+      "category": "props",
+      "tags": [
+        "potion",
+        "alchemy",
+        "bottle",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_bottle_c_green.glb",
+      "file": "assets/props/prop_bottle_c_green.glb",
+      "thumbnail_path": "thumbnails/prop_bottle_c_green.png",
+      "bbox_m": [
+        0.737,
+        0.906,
+        0.737
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 144,
+      "bytes": 17892,
+      "sha256": "b13fe89577c0efe0cee844d2665ca3ad41abecf68540fbb45fba6937085dd32a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_candle_thin_lit",
+      "category": "props",
+      "tags": [
+        "candle",
+        "light",
+        "cozy",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_candle_thin_lit.glb",
+      "file": "assets/props/prop_candle_thin_lit.glb",
+      "thumbnail_path": "thumbnails/prop_candle_thin_lit.png",
+      "bbox_m": [
+        0.193,
+        1.051,
+        0.19
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 120,
+      "bytes": 14200,
+      "sha256": "3e7f53c838e6b9837f63cbc9ccae6bdb6361ef7397f676a3c67a27db52de82a0",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_coin_stack_small",
+      "category": "props",
+      "tags": [
+        "coin",
+        "gold",
+        "treasure",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_coin_stack_small.glb",
+      "file": "assets/props/prop_coin_stack_small.glb",
+      "thumbnail_path": "thumbnails/prop_coin_stack_small.png",
+      "bbox_m": [
+        0.959,
+        0.478,
+        0.896
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 416,
+      "bytes": 29836,
+      "sha256": "64bd759712d59f2afb2c3e9eccf8bdb27b35408fdb3970d6a6292298ea9a2153",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_chair_dungeon",
+      "category": "furniture",
+      "tags": [
+        "chair",
+        "wood",
+        "tavern",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/prop_chair_dungeon.glb",
+      "file": "assets/furniture/prop_chair_dungeon.glb",
+      "thumbnail_path": "thumbnails/prop_chair_dungeon.png",
+      "bbox_m": [
+        0.75,
+        1.227,
+        0.75
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 294,
+      "bytes": 27744,
+      "sha256": "eadcb671db78816cec4b6876a71ed15e560330b79ddf0815a8a03df35ee7ebc0",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_table_medium",
+      "category": "furniture",
+      "tags": [
+        "table",
+        "wood",
+        "tavern",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/prop_table_medium.glb",
+      "file": "assets/furniture/prop_table_medium.glb",
+      "thumbnail_path": "thumbnails/prop_table_medium.png",
+      "bbox_m": [
+        2,
+        1,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 256,
+      "bytes": 25284,
+      "sha256": "42527a1f631a3782d1d3c87b625a99966714900c89e5a71a28265d6c22299556",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_stool_dungeon",
+      "category": "furniture",
+      "tags": [
+        "stool",
+        "wood",
+        "tavern",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/prop_stool_dungeon.glb",
+      "file": "assets/furniture/prop_stool_dungeon.glb",
+      "thumbnail_path": "thumbnails/prop_stool_dungeon.png",
+      "bbox_m": [
+        0.75,
+        0.5,
+        0.75
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 172,
+      "bytes": 19972,
+      "sha256": "1fd2622bcb7a2cd9f21b8cf37bd30e36dba41ff5015153a6261ffef601b9917d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_torch_mounted",
+      "category": "props",
+      "tags": [
+        "torch",
+        "fire",
+        "dungeon",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_torch_mounted.glb",
+      "file": "assets/props/prop_torch_mounted.glb",
+      "thumbnail_path": "thumbnails/prop_torch_mounted.png",
+      "bbox_m": [
+        0.55,
+        1.062,
+        0.616
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 278,
+      "bytes": 24652,
+      "sha256": "57f0f81897e812d00c70ade1384ac11cb7005f5ffe933ce98155a357793068cb",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
       "pantry_check_ok": true
     }
   ]
