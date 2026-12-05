@@ -1,5 +1,9 @@
 # Changelog — Wishsmith Pantry
 
+## v1.2.0 (2026-12-05)
+- **500+ Milestone Surpassed: 503 / 503 Verified CC0-1.0 `.glb` Assets** (`PANTRY_CHECK ok assets=503 total_tris=461041`, 0 findings).
+- Added **126 CC0-1.0 models**: Quaternius Street Pack (24), Quaternius Stylized Nature Megakit (60 — Cherry Blossoms, Giant Pines, Mushrooms, Clovers, Ferns, Wheat, Flowers), and KayKit Dungeon Walls/Doorways/Arches/Weapons (42).
+
 ## v1.1.0 (2026-12-05)
 - Expanded to **377 / 377 Verified CC0-1.0 `.glb` Assets** (`PANTRY_CHECK ok assets=377 total_tris=335548`, 0 findings).
 - Added **71 Quaternius CC0-1.0 models**: Ultimate Space Kit (spaceships, rovers, geodesic dome, planets), Stylized Nature Pack (birch trees, flower bushes, grass), and Furniture Pack (sofas, bookcases, beds, lamps, tables, plants).

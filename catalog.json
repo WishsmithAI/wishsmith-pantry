@@ -1,9 +1,9 @@
 {
   "schema": "wishsmith.pantry_catalog/1",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "policy": "strict-CC0-1.0-or-MIT; zero-draco; zero-quantization; <=2500-tris; grounded-y0",
   "max_triangles_webgl2": 2500,
-  "total_assets": 377,
+  "total_assets": 503,
   "assets": [
     {
       "id": "animal_cow",
@@ -12030,6 +12030,3768 @@
       "license": "CC0-1.0",
       "source": "Quaternius Furniture Pack (CC0-1.0)",
       "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_sign_noparking",
+      "category": "props",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "sign_noparking",
+        "quaternius"
+      ],
+      "glb_path": "assets/props/street_sign_noparking.glb",
+      "file": "assets/props/street_sign_noparking.glb",
+      "thumbnail_path": "thumbnails/street_sign_noparking.png",
+      "bbox_m": [
+        0.027,
+        0.539,
+        0.139
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 244,
+      "bytes": 13712,
+      "sha256": "bbe01fd66920fd5e70c593b0249972c2559634c96191976e4be6ea3814e5ec2a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_sign_stop",
+      "category": "props",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "sign_stop",
+        "quaternius"
+      ],
+      "glb_path": "assets/props/street_sign_stop.glb",
+      "file": "assets/props/street_sign_stop.glb",
+      "thumbnail_path": "thumbnails/street_sign_stop.png",
+      "bbox_m": [
+        0.023,
+        0.538,
+        0.138
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 300,
+      "bytes": 16000,
+      "sha256": "9ccc7abf7b3826339516ffd84b17353c0e3192e081393afec45984f98efec497",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_sign_triangle",
+      "category": "props",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "sign_triangle",
+        "quaternius"
+      ],
+      "glb_path": "assets/props/street_sign_triangle.glb",
+      "file": "assets/props/street_sign_triangle.glb",
+      "thumbnail_path": "thumbnails/street_sign_triangle.png",
+      "bbox_m": [
+        0.035,
+        0.534,
+        0.155
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 60,
+      "bytes": 5496,
+      "sha256": "8325a487fae0d371e9366e9f1cb279819968bd27c4e927599c37f59c5342d304",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_3way",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_3way",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_3way.glb",
+      "file": "assets/tracks/street_street_3way.glb",
+      "thumbnail_path": "thumbnails/street_street_3way.png",
+      "bbox_m": [
+        2,
+        0.25,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 672,
+      "bytes": 29812,
+      "sha256": "fed97cc4cdd92b91fb5d36443a83ae3bd183af145d40653898abde99b40cb872",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_3way_2",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_3way_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_3way_2.glb",
+      "file": "assets/tracks/street_street_3way_2.glb",
+      "thumbnail_path": "thumbnails/street_street_3way_2.png",
+      "bbox_m": [
+        2,
+        0.25,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 188,
+      "bytes": 9564,
+      "sha256": "941a052f054edbf82feecafa04c6b296d0746d113f5686b2ad3c47967304e036",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_4way",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_4way",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_4way.glb",
+      "file": "assets/tracks/street_street_4way.glb",
+      "thumbnail_path": "thumbnails/street_street_4way.png",
+      "bbox_m": [
+        2,
+        0.25,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 896,
+      "bytes": 38764,
+      "sha256": "da6e56b65ab6d6306f7c10b9fb5b5cad97125ac1ed6ad6b609b520d3e3d237fe",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_4way_2",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_4way_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_4way_2.glb",
+      "file": "assets/tracks/street_street_4way_2.glb",
+      "thumbnail_path": "thumbnails/street_street_4way_2.png",
+      "bbox_m": [
+        2,
+        0.25,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 232,
+      "bytes": 11252,
+      "sha256": "d60e52ad6e1d8fc5cbc08c1deb2eda236a7f8138713c121d49fbfaa638a381e8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_bridge",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_bridge",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_bridge.glb",
+      "file": "assets/tracks/street_street_bridge.glb",
+      "thumbnail_path": "thumbnails/street_street_bridge.png",
+      "bbox_m": [
+        2,
+        0.766,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1412,
+      "bytes": 44992,
+      "sha256": "d8deee7e4785de16685a7bb2b6dd5cb0ba6576e9f63bf7165511a0994a3f42fc",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_bridge_ramp",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_bridge_ramp",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_bridge_ramp.glb",
+      "file": "assets/tracks/street_street_bridge_ramp.glb",
+      "thumbnail_path": "thumbnails/street_street_bridge_ramp.png",
+      "bbox_m": [
+        2,
+        0.764,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1618,
+      "bytes": 51148,
+      "sha256": "f4981459adbc8c822e2f839f3eafebcdb2ada308023ce2c8028dc8051ebc9e0c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_bridge_underpass",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_bridge_underpass",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_bridge_underpass.glb",
+      "file": "assets/tracks/street_street_bridge_underpass.glb",
+      "thumbnail_path": "thumbnails/street_street_bridge_underpass.png",
+      "bbox_m": [
+        2,
+        0.766,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1084,
+      "bytes": 36504,
+      "sha256": "41a111dd6bae10887c399a4b35a7051bd55e6eff76c901fa689431b39374c5a3",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_bridge_water",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_bridge_water",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_bridge_water.glb",
+      "file": "assets/tracks/street_street_bridge_water.glb",
+      "thumbnail_path": "thumbnails/street_street_bridge_water.png",
+      "bbox_m": [
+        2,
+        0.766,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1412,
+      "bytes": 45804,
+      "sha256": "53fedb88d5a42075a05385d1511a5dbce454a7e5e8cb666094eab8c69271f2df",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_bridge_waterramp",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_bridge_waterramp",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_bridge_waterramp.glb",
+      "file": "assets/tracks/street_street_bridge_waterramp.glb",
+      "thumbnail_path": "thumbnails/street_street_bridge_waterramp.png",
+      "bbox_m": [
+        2,
+        0.764,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1104,
+      "bytes": 40568,
+      "sha256": "1652f784477751a6bdf16810ba1163ec58917fe6e0134666903615324c1d37c3",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_curve",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_curve",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_curve.glb",
+      "file": "assets/tracks/street_street_curve.glb",
+      "thumbnail_path": "thumbnails/street_street_curve.png",
+      "bbox_m": [
+        2,
+        0.25,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 290,
+      "bytes": 14632,
+      "sha256": "5130628273e950e5cf8ce62d735b4ddb302d94db382f18813cbc794e43133fb8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_deadend",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_deadend",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_deadend.glb",
+      "file": "assets/tracks/street_street_deadend.glb",
+      "thumbnail_path": "thumbnails/street_street_deadend.png",
+      "bbox_m": [
+        2,
+        0.25,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 308,
+      "bytes": 11904,
+      "sha256": "b1d55f68500a48077e7e12896db5329ef5e0cd05520a6fdc133feee959175cad",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_elevated",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_elevated",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_elevated.glb",
+      "file": "assets/tracks/street_street_elevated.glb",
+      "thumbnail_path": "thumbnails/street_street_elevated.png",
+      "bbox_m": [
+        2,
+        0.58,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 394,
+      "bytes": 14672,
+      "sha256": "3614d12499a9299ed29e436704c3fa16ba6c81e97b5930566113df7eb8d6d388",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_elevated_ramp",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_elevated_ramp",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_elevated_ramp.glb",
+      "file": "assets/tracks/street_street_elevated_ramp.glb",
+      "thumbnail_path": "thumbnails/street_street_elevated_ramp.png",
+      "bbox_m": [
+        2,
+        0.582,
+        2.001
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 364,
+      "bytes": 15112,
+      "sha256": "145e711dd3e8d022f7ff47579c09f811296afb6e81b49fc672ce717c4b90dc88",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_empty",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_empty",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_empty.glb",
+      "file": "assets/tracks/street_street_empty.glb",
+      "thumbnail_path": "thumbnails/street_street_empty.png",
+      "bbox_m": [
+        2,
+        0.25,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 12,
+      "bytes": 1660,
+      "sha256": "a7889e16fca7a9ca7a81d409ffce05b915fa4f9f66a1fcb7b722b41f99e57564",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_empty_water",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_empty_water",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_empty_water.glb",
+      "file": "assets/tracks/street_street_empty_water.glb",
+      "thumbnail_path": "thumbnails/street_street_empty_water.png",
+      "bbox_m": [
+        2,
+        0.121,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 44,
+      "bytes": 2748,
+      "sha256": "912b11a9f8fc428ca56d760b10c090ad1794d1826293dcc88aa61e9206beb85a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_street_straight",
+      "category": "tracks",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "street_straight",
+        "quaternius"
+      ],
+      "glb_path": "assets/tracks/street_street_straight.glb",
+      "file": "assets/tracks/street_street_straight.glb",
+      "thumbnail_path": "thumbnails/street_street_straight.png",
+      "bbox_m": [
+        2,
+        0.25,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 356,
+      "bytes": 13892,
+      "sha256": "01e15f6a89055c9a629ff9dae2c55bc74cbfe44ff4ba4502003697c516b1aea6",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_streetlight_double",
+      "category": "props",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "streetlight_double",
+        "quaternius"
+      ],
+      "glb_path": "assets/props/street_streetlight_double.glb",
+      "file": "assets/props/street_streetlight_double.glb",
+      "thumbnail_path": "thumbnails/street_streetlight_double.png",
+      "bbox_m": [
+        0.132,
+        1.1,
+        0.316
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2486,
+      "bytes": 124504,
+      "sha256": "4a4fd5a8020c9cfbee4f8433d62e8b25df33a8d2b2015e216752a6c9a1295661",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_streetlight_single",
+      "category": "props",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "streetlight_single",
+        "quaternius"
+      ],
+      "glb_path": "assets/props/street_streetlight_single.glb",
+      "file": "assets/props/street_streetlight_single.glb",
+      "thumbnail_path": "thumbnails/street_streetlight_single.png",
+      "bbox_m": [
+        0.132,
+        1.09,
+        0.132
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1028,
+      "bytes": 54784,
+      "sha256": "37ff49f2dc3258fd34fd96984c88ecb19d02162ecc549b96ff282b332e330897",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_streetlight_triple",
+      "category": "props",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "streetlight_triple",
+        "quaternius"
+      ],
+      "glb_path": "assets/props/street_streetlight_triple.glb",
+      "file": "assets/props/street_streetlight_triple.glb",
+      "thumbnail_path": "thumbnails/street_streetlight_triple.png",
+      "bbox_m": [
+        0.132,
+        1.09,
+        0.316
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 104312,
+      "sha256": "2c9e0ffe568a2ab2e5c8a00919403764d1be6ad95eb807f4b24d44d77c0868e9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_trafficlight",
+      "category": "props",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "trafficlight",
+        "quaternius"
+      ],
+      "glb_path": "assets/props/street_trafficlight.glb",
+      "file": "assets/props/street_trafficlight.glb",
+      "thumbnail_path": "thumbnails/street_trafficlight.png",
+      "bbox_m": [
+        0.123,
+        0.871,
+        0.09
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 352,
+      "bytes": 24824,
+      "sha256": "2e20d98788fd59bd1da109a38d0579d62b70a82b2edc7b037b496804f6d31e18",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "street_trafficlight_2",
+      "category": "props",
+      "tags": [
+        "street",
+        "road",
+        "racing",
+        "city",
+        "trafficlight_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/props/street_trafficlight_2.glb",
+      "file": "assets/props/street_trafficlight_2.glb",
+      "thumbnail_path": "thumbnails/street_trafficlight_2.png",
+      "bbox_m": [
+        0.123,
+        1.134,
+        0.671
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 398,
+      "bytes": 26920,
+      "sha256": "ca6e881a4821d7dcb896c57c6a172d22bf7f6af65ef21440ab2c64821620152e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Street Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_birch_1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "birch_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_birch_1.glb",
+      "file": "assets/nature/mega_birch_1.glb",
+      "thumbnail_path": "thumbnails/mega_birch_1.png",
+      "bbox_m": [
+        6.433,
+        13.722,
+        6.542
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 188580,
+      "sha256": "ca897f8f1a21cffc77ce300f9ae113d1025d8389c90ce2b8ffe019b91b955ca2",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_birch_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "birch_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_birch_2.glb",
+      "file": "assets/nature/mega_birch_2.glb",
+      "thumbnail_path": "thumbnails/mega_birch_2.png",
+      "bbox_m": [
+        6.592,
+        13.533,
+        5.157
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.003,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 214100,
+      "sha256": "bce6f57eecf7d648f6420e28ed1ef2a41735ef49823d09a0b6e62bd93fea7b53",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_birch_3",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "birch_3",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_birch_3.glb",
+      "file": "assets/nature/mega_birch_3.glb",
+      "thumbnail_path": "thumbnails/mega_birch_3.png",
+      "bbox_m": [
+        7.972,
+        13.355,
+        6.72
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 184484,
+      "sha256": "b9cb6b4d38c0e38e70740e3a672a63239232d3f75c2f64efb3a1261c7c5f7304",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_birch_4",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "birch_4",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_birch_4.glb",
+      "file": "assets/nature/mega_birch_4.glb",
+      "thumbnail_path": "thumbnails/mega_birch_4.png",
+      "bbox_m": [
+        6.236,
+        11.621,
+        6.642
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 183960,
+      "sha256": "37d277ca8a30ac10c24c6112dc8833b1424083020567c8d1f49fddececaad21c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_birch_5",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "birch_5",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_birch_5.glb",
+      "file": "assets/nature/mega_birch_5.glb",
+      "thumbnail_path": "thumbnails/mega_birch_5.png",
+      "bbox_m": [
+        6.708,
+        13.72,
+        6.318
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0016,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 184928,
+      "sha256": "7a7ff3711039c0a0b07032c0d0e48cce50b5e7bee7499262f45367d1507729f5",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_bush_common",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "bush_common",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_bush_common.glb",
+      "file": "assets/nature/mega_bush_common.glb",
+      "thumbnail_path": "thumbnails/mega_bush_common.png",
+      "bbox_m": [
+        1.915,
+        1.582,
+        1.965
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 900,
+      "bytes": 86460,
+      "sha256": "edd32b54a6dc0cdb9043a49023d663729b98245da2fc80a8137c61392cd470c8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_bush_common_flowers",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "bush_common_flowers",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_bush_common_flowers.glb",
+      "file": "assets/nature/mega_bush_common_flowers.glb",
+      "thumbnail_path": "thumbnails/mega_bush_common_flowers.png",
+      "bbox_m": [
+        1.915,
+        1.582,
+        1.965
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1368,
+      "bytes": 112704,
+      "sha256": "c92eeef062cf07b1d5d25d7b434453524307a92b82fb7852d92400cd24b10ca8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_bush_large",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "bush_large",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_bush_large.glb",
+      "file": "assets/nature/mega_bush_large.glb",
+      "thumbnail_path": "thumbnails/mega_bush_large.png",
+      "bbox_m": [
+        3.595,
+        3.252,
+        3.666
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 864,
+      "bytes": 83076,
+      "sha256": "c77e67af2d7744805564f52a9d06594eb2352e1a489f6bd9349f19013562ccf9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_bush_large_flowers",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "bush_large_flowers",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_bush_large_flowers.glb",
+      "file": "assets/nature/mega_bush_large_flowers.glb",
+      "thumbnail_path": "thumbnails/mega_bush_large_flowers.png",
+      "bbox_m": [
+        3.802,
+        3.256,
+        3.666
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1209,
+      "bytes": 102592,
+      "sha256": "9a4d9c943aac66d0751616edb841a9a7f8d9bf66d2df25c90f01eb9d2238520d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_bush_long_1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "bush_long_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_bush_long_1.glb",
+      "file": "assets/nature/mega_bush_long_1.glb",
+      "thumbnail_path": "thumbnails/mega_bush_long_1.png",
+      "bbox_m": [
+        1.677,
+        2.368,
+        1.643
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 522,
+      "bytes": 50924,
+      "sha256": "ae4cb0490e83345689171c2c01f73389214485f0b477ea3d43a0174406168b0a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_bush_long_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "bush_long_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_bush_long_2.glb",
+      "file": "assets/nature/mega_bush_long_2.glb",
+      "thumbnail_path": "thumbnails/mega_bush_long_2.png",
+      "bbox_m": [
+        1.606,
+        2.763,
+        1.561
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 165132,
+      "sha256": "45a4ce5e01b4b3971a8dd136d75e5395f6f4f7dce305a54f6f881e2dd476704b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_cherryblossom_1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "cherryblossom_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_cherryblossom_1.glb",
+      "file": "assets/nature/mega_cherryblossom_1.glb",
+      "thumbnail_path": "thumbnails/mega_cherryblossom_1.png",
+      "bbox_m": [
+        11.949,
+        13.461,
+        14.669
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0824,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 240024,
+      "sha256": "28a54f0458c8901b5519b4067cb1f313730f85fb7664ff116ced6f020df4305e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_cherryblossom_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "cherryblossom_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_cherryblossom_2.glb",
+      "file": "assets/nature/mega_cherryblossom_2.glb",
+      "thumbnail_path": "thumbnails/mega_cherryblossom_2.png",
+      "bbox_m": [
+        12.181,
+        11.628,
+        12.092
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0686,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 237120,
+      "sha256": "d324465be427dc81f829eb98595194f2f887efb2e8f2d449b5aa5458368e9f3d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_cherryblossom_3",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "cherryblossom_3",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_cherryblossom_3.glb",
+      "file": "assets/nature/mega_cherryblossom_3.glb",
+      "thumbnail_path": "thumbnails/mega_cherryblossom_3.png",
+      "bbox_m": [
+        16.382,
+        14.543,
+        12.987
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0549,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 246276,
+      "sha256": "3c30bc61c7df17c15e8cf5bd12e4652a30190984f83b750199b266b035174712",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_cherryblossom_4",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "cherryblossom_4",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_cherryblossom_4.glb",
+      "file": "assets/nature/mega_cherryblossom_4.glb",
+      "thumbnail_path": "thumbnails/mega_cherryblossom_4.png",
+      "bbox_m": [
+        12.688,
+        13.368,
+        12.116
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 229756,
+      "sha256": "4c8672b1fc81cc96dbf5b0811523c641d0973fc11243eb4798ac687fdfd16c9a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_cherryblossom_5",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "cherryblossom_5",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_cherryblossom_5.glb",
+      "file": "assets/nature/mega_cherryblossom_5.glb",
+      "thumbnail_path": "thumbnails/mega_cherryblossom_5.png",
+      "bbox_m": [
+        12.428,
+        13.435,
+        11.95
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0547,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 232236,
+      "sha256": "f9f96e5e7110a4af7f226cb2a46207b447c5d3823b178e37ca6c88cb1ef55fde",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_clover_1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "clover_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_clover_1.glb",
+      "file": "assets/nature/mega_clover_1.glb",
+      "thumbnail_path": "thumbnails/mega_clover_1.png",
+      "bbox_m": [
+        0.796,
+        1.145,
+        0.764
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 379,
+      "bytes": 15864,
+      "sha256": "6344558ef38e929be70970bf3f9d8c816659df3797dde92fc2efa2789a3233fd",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_clover_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "clover_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_clover_2.glb",
+      "file": "assets/nature/mega_clover_2.glb",
+      "thumbnail_path": "thumbnails/mega_clover_2.png",
+      "bbox_m": [
+        0.851,
+        1.264,
+        0.837
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 615,
+      "bytes": 24588,
+      "sha256": "737b39128fe78d0c3eae728435ad15e5d583e71a8ff7e3ef25a8bad7ec1c11d5",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_commontree_1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "commontree_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_commontree_1.glb",
+      "file": "assets/nature/mega_commontree_1.glb",
+      "thumbnail_path": "thumbnails/mega_commontree_1.png",
+      "bbox_m": [
+        4.311,
+        7.275,
+        4.578
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0101,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 201396,
+      "sha256": "312d724669002f3703404e9525ab77db59ea1c5d9483b8b4e81865d24c878148",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_commontree_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "commontree_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_commontree_2.glb",
+      "file": "assets/nature/mega_commontree_2.glb",
+      "thumbnail_path": "thumbnails/mega_commontree_2.png",
+      "bbox_m": [
+        4.464,
+        7.652,
+        4.276
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0095,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 166416,
+      "sha256": "c44f07feb86352615bfa68cd8a566f7f65d125624707d09e07ee8212fd68fc32",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_commontree_3",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "commontree_3",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_commontree_3.glb",
+      "file": "assets/nature/mega_commontree_3.glb",
+      "thumbnail_path": "thumbnails/mega_commontree_3.png",
+      "bbox_m": [
+        4.063,
+        9.436,
+        4.241
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0104,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 192024,
+      "sha256": "014613be4d357ed4bfcb2f01af9905573af41bec90004be6dee4ecbe6e047eb2",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_commontree_4",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "commontree_4",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_commontree_4.glb",
+      "file": "assets/nature/mega_commontree_4.glb",
+      "thumbnail_path": "thumbnails/mega_commontree_4.png",
+      "bbox_m": [
+        3.826,
+        9.439,
+        3.755
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 131924,
+      "sha256": "c774725c74276da51b3d41fd5d6b0ff1d5f99187d7e0f943bb2dbfe4a6990bd3",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_commontree_5",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "commontree_5",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_commontree_5.glb",
+      "file": "assets/nature/mega_commontree_5.glb",
+      "thumbnail_path": "thumbnails/mega_commontree_5.png",
+      "bbox_m": [
+        3.671,
+        7.006,
+        4.22
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 160784,
+      "sha256": "281ee5736f24a30faf0bf2b2e2ee42a5fc8999b492c46414cdc38f0aaf7048a8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_deadtree_1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "deadtree_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_deadtree_1.glb",
+      "file": "assets/nature/mega_deadtree_1.glb",
+      "thumbnail_path": "thumbnails/mega_deadtree_1.png",
+      "bbox_m": [
+        6.116,
+        9.499,
+        5.741
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0039,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 89216,
+      "sha256": "8c7cb80862ec2c76083a7918ce87cc64eb83bfb35593a0cf7152f17cc9db72b7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_deadtree_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "deadtree_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_deadtree_2.glb",
+      "file": "assets/nature/mega_deadtree_2.glb",
+      "thumbnail_path": "thumbnails/mega_deadtree_2.png",
+      "bbox_m": [
+        6.729,
+        11.487,
+        6.369
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0038,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 89704,
+      "sha256": "f543995e18d223e4427f78cebcb0a02ed61b81fc7d270c8d287ef40f0f4fe04d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_deadtree_3",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "deadtree_3",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_deadtree_3.glb",
+      "file": "assets/nature/mega_deadtree_3.glb",
+      "thumbnail_path": "thumbnails/mega_deadtree_3.png",
+      "bbox_m": [
+        6.385,
+        13.283,
+        6.417
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 92256,
+      "sha256": "4a87214fc68520acd7e1a1e818033c84e5c2df9347b567076c639004f5a98848",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_deadtree_4",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "deadtree_4",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_deadtree_4.glb",
+      "file": "assets/nature/mega_deadtree_4.glb",
+      "thumbnail_path": "thumbnails/mega_deadtree_4.png",
+      "bbox_m": [
+        7.946,
+        12.775,
+        7.696
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0021,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 92124,
+      "sha256": "e911b63220b1da6f0c91998367f5aefe0241ea9a4a1e921f62247d2c00250956",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_deadtree_5",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "deadtree_5",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_deadtree_5.glb",
+      "file": "assets/nature/mega_deadtree_5.glb",
+      "thumbnail_path": "thumbnails/mega_deadtree_5.png",
+      "bbox_m": [
+        8.343,
+        16.438,
+        8.415
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 91908,
+      "sha256": "e74da9f7daa87d73d7f113a7de87c04f3f0fb4d0e7532dea6d595f2033339524",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_fern_1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "fern_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_fern_1.glb",
+      "file": "assets/nature/mega_fern_1.glb",
+      "thumbnail_path": "thumbnails/mega_fern_1.png",
+      "bbox_m": [
+        9.046,
+        2.689,
+        8.487
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 288,
+      "bytes": 14248,
+      "sha256": "772d21b3ecc18f73650dc9a1f1b41c73d48d2b2c15895caa15e5238f40da6b71",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_fern_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "fern_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_fern_2.glb",
+      "file": "assets/nature/mega_fern_2.glb",
+      "thumbnail_path": "thumbnails/mega_fern_2.png",
+      "bbox_m": [
+        5.39,
+        2.492,
+        5.718
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 180,
+      "bytes": 9640,
+      "sha256": "3b6abc7088e608986701addd6c7458740bf82a2c9e614f515ed096e9fcd2a5b8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_flower_1_group",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "flower_1_group",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_flower_1_group.glb",
+      "file": "assets/nature/mega_flower_1_group.glb",
+      "thumbnail_path": "thumbnails/mega_flower_1_group.png",
+      "bbox_m": [
+        1.828,
+        1.498,
+        1.724
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1571,
+      "bytes": 45256,
+      "sha256": "8804cc9ca71e4f629120da49936516e7831c2cf624ab9135b540a2f378515a7b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_flower_1_single",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "flower_1_single",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_flower_1_single.glb",
+      "file": "assets/nature/mega_flower_1_single.glb",
+      "thumbnail_path": "thumbnails/mega_flower_1_single.png",
+      "bbox_m": [
+        0.493,
+        1.538,
+        0.553
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 135,
+      "bytes": 6028,
+      "sha256": "80b07387e8cd7a4f874d4fd9a047d8655444ed63198d1eb11360155f2824e4ec",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_flower_2_group",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "flower_2_group",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_flower_2_group.glb",
+      "file": "assets/nature/mega_flower_2_group.glb",
+      "thumbnail_path": "thumbnails/mega_flower_2_group.png",
+      "bbox_m": [
+        1.52,
+        1.575,
+        1.136
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 942,
+      "bytes": 44828,
+      "sha256": "656ccd97d5124e9943738adb6b801d5148773cce7b81c51fb05a537cb19b0fbc",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_flower_2_single",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "flower_2_single",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_flower_2_single.glb",
+      "file": "assets/nature/mega_flower_2_single.glb",
+      "thumbnail_path": "thumbnails/mega_flower_2_single.png",
+      "bbox_m": [
+        0.555,
+        1.692,
+        0.716
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 293,
+      "bytes": 16504,
+      "sha256": "4ecba4639a6679a644d4db6e7c75f9916af7afd7161387a6a584a1a310ef5825",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_flower_3_group",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "flower_3_group",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_flower_3_group.glb",
+      "file": "assets/nature/mega_flower_3_group.glb",
+      "thumbnail_path": "thumbnails/mega_flower_3_group.png",
+      "bbox_m": [
+        1.488,
+        2.055,
+        1.591
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 755,
+      "bytes": 33176,
+      "sha256": "4469219b4b84cf0537d8aa2aa87083024f558244b55f8991d0278430b8415a0e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_flower_3_single",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "flower_3_single",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_flower_3_single.glb",
+      "file": "assets/nature/mega_flower_3_single.glb",
+      "thumbnail_path": "thumbnails/mega_flower_3_single.png",
+      "bbox_m": [
+        0.907,
+        2.068,
+        0.878
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 285,
+      "bytes": 14772,
+      "sha256": "e441b2ae26bed9c2ab9069d0af2ef00dd8081aad3d394c1c68b8937274d86871",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_flower_4_group",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "flower_4_group",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_flower_4_group.glb",
+      "file": "assets/nature/mega_flower_4_group.glb",
+      "thumbnail_path": "thumbnails/mega_flower_4_group.png",
+      "bbox_m": [
+        1.781,
+        2.487,
+        1.368
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1690,
+      "bytes": 70528,
+      "sha256": "4e570867a97f8ef3c1fcdd25436bec5e607be2838ec0616b539b62e4d53e6f6e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_flower_4_single",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "flower_4_single",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_flower_4_single.glb",
+      "file": "assets/nature/mega_flower_4_single.glb",
+      "thumbnail_path": "thumbnails/mega_flower_4_single.png",
+      "bbox_m": [
+        1.072,
+        2.419,
+        0.773
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 642,
+      "bytes": 28884,
+      "sha256": "6e32a547a84ef3efd44efec80889a30986eceee9eecd897c5d524c2437690050",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_flower_6",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "flower_6",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_flower_6.glb",
+      "file": "assets/nature/mega_flower_6.glb",
+      "thumbnail_path": "thumbnails/mega_flower_6.png",
+      "bbox_m": [
+        0.963,
+        0.161,
+        0.891
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 93,
+      "bytes": 8104,
+      "sha256": "de57e8fd4880bc995ac123b05ac48cec4b4340ed9e9f16e6ce33d44aefc7138a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_flower_6_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "flower_6_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_flower_6_2.glb",
+      "file": "assets/nature/mega_flower_6_2.glb",
+      "thumbnail_path": "thumbnails/mega_flower_6_2.png",
+      "bbox_m": [
+        0.953,
+        0.153,
+        0.871
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 109,
+      "bytes": 6928,
+      "sha256": "3eae7faab5d16e11455f3d8b4f016ebe15fd0ad49ed2bd95dd61fda0dc504b11",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_flower_7_group",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "flower_7_group",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_flower_7_group.glb",
+      "file": "assets/nature/mega_flower_7_group.glb",
+      "thumbnail_path": "thumbnails/mega_flower_7_group.png",
+      "bbox_m": [
+        1.839,
+        1.715,
+        1.835
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1078,
+      "bytes": 48156,
+      "sha256": "20bc4a263338032abcf1f208fce3a632508cf2e1d2a7c702d0f3a7ed297996b7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_flower_7_single",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "flower_7_single",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_flower_7_single.glb",
+      "file": "assets/nature/mega_flower_7_single.glb",
+      "thumbnail_path": "thumbnails/mega_flower_7_single.png",
+      "bbox_m": [
+        1.039,
+        1.577,
+        0.914
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 286,
+      "bytes": 15092,
+      "sha256": "eb4b63e5f816edd493796cc8f565ad06092e15750996fe49667d4a8c39f855b3",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_giantpine_1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "giantpine_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_giantpine_1.glb",
+      "file": "assets/nature/mega_giantpine_1.glb",
+      "thumbnail_path": "thumbnails/mega_giantpine_1.png",
+      "bbox_m": [
+        9.185,
+        17.169,
+        9.945
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0039,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 187616,
+      "sha256": "2fff0d505c712b96668ffebe7ed9dba9b5d880edfdaab49bfba0c3bd3cf6bef1",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_giantpine_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "giantpine_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_giantpine_2.glb",
+      "file": "assets/nature/mega_giantpine_2.glb",
+      "thumbnail_path": "thumbnails/mega_giantpine_2.png",
+      "bbox_m": [
+        12.757,
+        16.908,
+        12.447
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0038,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 188184,
+      "sha256": "fe28a66dd84bc790afbe905bbcf5ade0b8812bc73f119539a0a6028feccbd541",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_giantpine_3",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "giantpine_3",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_giantpine_3.glb",
+      "file": "assets/nature/mega_giantpine_3.glb",
+      "thumbnail_path": "thumbnails/mega_giantpine_3.png",
+      "bbox_m": [
+        12.551,
+        13.117,
+        12.287
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0054,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 190296,
+      "sha256": "bfe749776239b80fd4a996df91b87309fb034240b3a8ceb101f30b9d49adeae8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_giantpine_4",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "giantpine_4",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_giantpine_4.glb",
+      "file": "assets/nature/mega_giantpine_4.glb",
+      "thumbnail_path": "thumbnails/mega_giantpine_4.png",
+      "bbox_m": [
+        13.46,
+        16.685,
+        12.31
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0034,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 162664,
+      "sha256": "110a019ba55bf475bc1330dc919a965b8aa3c11adb7f20fd53a7caf74504a9a9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_giantpine_5",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "giantpine_5",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_giantpine_5.glb",
+      "file": "assets/nature/mega_giantpine_5.glb",
+      "thumbnail_path": "thumbnails/mega_giantpine_5.png",
+      "bbox_m": [
+        15.891,
+        15.94,
+        15.666
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0019,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 171416,
+      "sha256": "40f757f4626490d87c7f27aefb4bcbb88890b3a9b3828a09b1ecf184444f87a9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_grass_common_short",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "grass_common_short",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_grass_common_short.glb",
+      "file": "assets/nature/mega_grass_common_short.glb",
+      "thumbnail_path": "thumbnails/mega_grass_common_short.png",
+      "bbox_m": [
+        0.639,
+        1.334,
+        0.737
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 155,
+      "bytes": 9292,
+      "sha256": "45d41079bcef75d73a7c66175c0343cb6e8d10a07903762201957eb3009c3c07",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_grass_common_tall",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "grass_common_tall",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_grass_common_tall.glb",
+      "file": "assets/nature/mega_grass_common_tall.glb",
+      "thumbnail_path": "thumbnails/mega_grass_common_tall.png",
+      "bbox_m": [
+        0.895,
+        1.873,
+        0.993
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 326,
+      "bytes": 16920,
+      "sha256": "59283f2e6b92272788f3d11e18262b5210c484203220141436951ee4cc25e456",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_grass_wheat",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "grass_wheat",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_grass_wheat.glb",
+      "file": "assets/nature/mega_grass_wheat.glb",
+      "thumbnail_path": "thumbnails/mega_grass_wheat.png",
+      "bbox_m": [
+        1.111,
+        1.78,
+        1.012
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1190,
+      "bytes": 54184,
+      "sha256": "55fc43f79a01a94aaa42e23334be392409ea1ccae43bb394ea888b6aa356993e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_grass_wide_short",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "grass_wide_short",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_grass_wide_short.glb",
+      "file": "assets/nature/mega_grass_wide_short.glb",
+      "thumbnail_path": "thumbnails/mega_grass_wide_short.png",
+      "bbox_m": [
+        1.037,
+        1.305,
+        1.072
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 370,
+      "bytes": 17272,
+      "sha256": "d96d10c75379fb2d20ce2ad87208c770d17d30864de5295deeff2e68005e26d8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_grass_wide_tall",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "grass_wide_tall",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_grass_wide_tall.glb",
+      "file": "assets/nature/mega_grass_wide_tall.glb",
+      "thumbnail_path": "thumbnails/mega_grass_wide_tall.png",
+      "bbox_m": [
+        1.152,
+        1.609,
+        1.112
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 506,
+      "bytes": 23020,
+      "sha256": "41f332d29cf6914a3cb8319c8c7e947ab11156342d36246a7cfefcb9f78dc856",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_grass_wispy_short",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "grass_wispy_short",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_grass_wispy_short.glb",
+      "file": "assets/nature/mega_grass_wispy_short.glb",
+      "thumbnail_path": "thumbnails/mega_grass_wispy_short.png",
+      "bbox_m": [
+        1.322,
+        1.072,
+        1.21
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 494,
+      "bytes": 25408,
+      "sha256": "707ca75fb73884c1739dd85ab024e331bb87bd5b1545557da37340738b010472",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_grass_wispy_tall",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "grass_wispy_tall",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_grass_wispy_tall.glb",
+      "file": "assets/nature/mega_grass_wispy_tall.glb",
+      "thumbnail_path": "thumbnails/mega_grass_wispy_tall.png",
+      "bbox_m": [
+        1.54,
+        1.672,
+        1.594
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 622,
+      "bytes": 29348,
+      "sha256": "0cd08983ddd31f641fdad8b42ef0d7986c71a84ac24595655f6fa4f95c8dcf45",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_mushroom_common",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "mushroom_common",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_mushroom_common.glb",
+      "file": "assets/nature/mega_mushroom_common.glb",
+      "thumbnail_path": "thumbnails/mega_mushroom_common.png",
+      "bbox_m": [
+        0.564,
+        0.463,
+        0.779
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 880,
+      "bytes": 24360,
+      "sha256": "b6ff1fd495e2216c52e8510738e1b308a375244ebbd3c3ca6773fadad5bb5e1d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_mushroom_laetiporus",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "mushroom_laetiporus",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_mushroom_laetiporus.glb",
+      "file": "assets/nature/mega_mushroom_laetiporus.glb",
+      "thumbnail_path": "thumbnails/mega_mushroom_laetiporus.png",
+      "bbox_m": [
+        1.366,
+        0.766,
+        1.103
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 58236,
+      "sha256": "5c977af16f77fb42e78e0fec4a08ce5f2d9cddfedbf68851a0b710cc7aff2321",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_mushroom_oyster",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "mushroom_oyster",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_mushroom_oyster.glb",
+      "file": "assets/nature/mega_mushroom_oyster.glb",
+      "thumbnail_path": "thumbnails/mega_mushroom_oyster.png",
+      "bbox_m": [
+        2.394,
+        1.78,
+        1.397
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1640,
+      "bytes": 44668,
+      "sha256": "47c0baaf52c6071a6704e17078565aa5dceb24e812a36a46b3c347649418baed",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_mushroom_redcap",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "mushroom_redcap",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_mushroom_redcap.glb",
+      "file": "assets/nature/mega_mushroom_redcap.glb",
+      "thumbnail_path": "thumbnails/mega_mushroom_redcap.png",
+      "bbox_m": [
+        1.676,
+        0.917,
+        1.714
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 704,
+      "bytes": 20648,
+      "sha256": "38e5dbc4226964725d09708c9470d9c69c33beb928e404b1a245687b751abad9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_pebble_round_1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "pebble_round_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_pebble_round_1.glb",
+      "file": "assets/nature/mega_pebble_round_1.glb",
+      "thumbnail_path": "thumbnails/mega_pebble_round_1.png",
+      "bbox_m": [
+        0.5,
+        0.095,
+        0.367
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 136,
+      "bytes": 11036,
+      "sha256": "590a1571e961e8f418478cb41bdf73c7b972104ae65d43a4c9f020fedd641e29",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "mega_pebble_round_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "biome",
+        "pebble_round_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/mega_pebble_round_2.glb",
+      "file": "assets/nature/mega_pebble_round_2.glb",
+      "thumbnail_path": "thumbnails/mega_pebble_round_2.png",
+      "bbox_m": [
+        0.449,
+        0.094,
+        0.411
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 114,
+      "bytes": 8668,
+      "sha256": "d5c7a13d36c30735f9ea8cbe17e50a42c3aec10a2b8ef29283bdbd1b7e145ffd",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Megakit (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_pillar_deco",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "pillar_deco",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_pillar_deco.glb",
+      "file": "assets/architecture/dng_pillar_deco.glb",
+      "thumbnail_path": "thumbnails/dng_pillar_deco.png",
+      "bbox_m": [
+        2.232,
+        4,
+        1.71
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 761,
+      "bytes": 54072,
+      "sha256": "e60c4ce6f2b744a53158c3ab7d686bb752ede47f6930bdb6f94c3e9799a11133",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_sword_shield",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "sword_shield",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_sword_shield.glb",
+      "file": "assets/props/dng_sword_shield.glb",
+      "thumbnail_path": "thumbnails/dng_sword_shield.png",
+      "bbox_m": [
+        2.232,
+        1.667,
+        0.336
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 542,
+      "bytes": 39196,
+      "sha256": "81881569a1876679310bb39d22226beb02f1d7fb659b6d008872e8205147ab59",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_sword_shield_broken",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "sword_shield_broken",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_sword_shield_broken.glb",
+      "file": "assets/props/dng_sword_shield_broken.glb",
+      "thumbnail_path": "thumbnails/dng_sword_shield_broken.png",
+      "bbox_m": [
+        1.426,
+        1.962,
+        0.336
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 396,
+      "bytes": 31412,
+      "sha256": "fe2c488e909bba7b0d179e02fb2bb566be1f516b61666fe0a4d468563855d496",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_sword_shield_gold",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "sword_shield_gold",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_sword_shield_gold.glb",
+      "file": "assets/props/dng_sword_shield_gold.glb",
+      "thumbnail_path": "thumbnails/dng_sword_shield_gold.png",
+      "bbox_m": [
+        2.232,
+        1.667,
+        0.336
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 542,
+      "bytes": 39204,
+      "sha256": "48300f03335bf5f6df1ad61b054ceaceeb071a8aee19f8029c91e7a32e0bd3dd",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_torch_unlit",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "torch_unlit",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_torch_unlit.glb",
+      "file": "assets/props/dng_torch_unlit.glb",
+      "thumbnail_path": "thumbnails/dng_torch_unlit.png",
+      "bbox_m": [
+        0.55,
+        1.042,
+        0.55
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 216,
+      "bytes": 20816,
+      "sha256": "f941e1554ff4a0dc8f27844dc5699b28d3a8024fa0a8e2d9c2b247f4c53fc321",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_tsplit",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_tsplit",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_tsplit.glb",
+      "file": "assets/architecture/dng_wall_tsplit.glb",
+      "thumbnail_path": "thumbnails/dng_wall_tsplit.png",
+      "bbox_m": [
+        4,
+        4,
+        2.5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 596,
+      "bytes": 51856,
+      "sha256": "c33baf866de87f3ef6f1ac57a0249749d903e189f7233fc3a398e8c463a1b039",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_tsplit_sloped",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_tsplit_sloped",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_tsplit_sloped.glb",
+      "file": "assets/architecture/dng_wall_tsplit_sloped.glb",
+      "thumbnail_path": "thumbnails/dng_wall_tsplit_sloped.png",
+      "bbox_m": [
+        4,
+        4,
+        2.5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 555,
+      "bytes": 48808,
+      "sha256": "7c579393e95072be71502583699665560aa4e0978fa40036ad64b4b9e6be21aa",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_arched",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_arched",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_arched.glb",
+      "file": "assets/architecture/dng_wall_arched.glb",
+      "thumbnail_path": "thumbnails/dng_wall_arched.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 724,
+      "bytes": 60640,
+      "sha256": "dd3e74be07b82f8976c10f171670dde3e87fc489a7e226ea28898d83074c6ce5",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_arched_gated",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_arched_gated",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_arched_gated.glb",
+      "file": "assets/architecture/dng_wall_arched_gated.glb",
+      "thumbnail_path": "thumbnails/dng_wall_arched_gated.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 732,
+      "bytes": 56236,
+      "sha256": "93a8cb56c00685778a9826aca832e66c2725374b1e4b4daa1ff4f2edecb4dd8c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_arched_gated_scaf",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_arched_gated_scaf",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_arched_gated_scaf.glb",
+      "file": "assets/architecture/dng_wall_arched_gated_scaf.glb",
+      "thumbnail_path": "thumbnails/dng_wall_arched_gated_scaf.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 674,
+      "bytes": 52472,
+      "sha256": "673649b8b1748a53a0535a9baafb8e4f8197115b6c03f868fadca45295cb9f8b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_arched_open",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_arched_open",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_arched_open.glb",
+      "file": "assets/architecture/dng_wall_arched_open.glb",
+      "thumbnail_path": "thumbnails/dng_wall_arched_open.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 635,
+      "bytes": 49512,
+      "sha256": "f1b37863fb5f9d55699eb81ccf4a3a299ce17959b1312fdeb2c4ef17802a0024",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_broken",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_broken",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_broken.glb",
+      "file": "assets/architecture/dng_wall_broken.glb",
+      "thumbnail_path": "thumbnails/dng_wall_broken.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 784,
+      "bytes": 60728,
+      "sha256": "d922c410fe3889ec4740256c08005a9b93933f368947a2af2e5f8003fc27d439",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_corner",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_corner",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_corner.glb",
+      "file": "assets/architecture/dng_wall_corner.glb",
+      "thumbnail_path": "thumbnails/dng_wall_corner.png",
+      "bbox_m": [
+        2.5,
+        4,
+        2.5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 443,
+      "bytes": 40892,
+      "sha256": "621fd085c2936142ce014b195f75699a381dc946c06a6b7f00ac50240a23370a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_corner_gated",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_corner_gated",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_corner_gated.glb",
+      "file": "assets/architecture/dng_wall_corner_gated.glb",
+      "thumbnail_path": "thumbnails/dng_wall_corner_gated.png",
+      "bbox_m": [
+        2.5,
+        4,
+        2.5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 557,
+      "bytes": 42796,
+      "sha256": "08f60ae3fa6a769c011b90a04159450895664f6dc489c096d2bbcce0710a3b88",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_corner_scaf",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_corner_scaf",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_corner_scaf.glb",
+      "file": "assets/architecture/dng_wall_corner_scaf.glb",
+      "thumbnail_path": "thumbnails/dng_wall_corner_scaf.png",
+      "bbox_m": [
+        2.5,
+        4,
+        2.5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 515,
+      "bytes": 45784,
+      "sha256": "73723b11625884e7ac7a0f29f56d6703e045071b10761b70ed5f94581e8f3c64",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_corner_small",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_corner_small",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_corner_small.glb",
+      "file": "assets/architecture/dng_wall_corner_small.glb",
+      "thumbnail_path": "thumbnails/dng_wall_corner_small.png",
+      "bbox_m": [
+        1.5,
+        4,
+        1.5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 223,
+      "bytes": 25364,
+      "sha256": "0ec5dd13bf3f0d965815c15212eb4fa1afbf057ff4e462e020ab17e3011ea7e9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_cracked",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_cracked",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_cracked.glb",
+      "file": "assets/architecture/dng_wall_cracked.glb",
+      "thumbnail_path": "thumbnails/dng_wall_cracked.png",
+      "bbox_m": [
+        4,
+        4,
+        1.259
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2010,
+      "bytes": 129880,
+      "sha256": "b1a4aae68b7a5c4f7bd82bdfc545d525d47ead51aa8b706fc13d54e23125c441",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_crossing",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_crossing",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_crossing.glb",
+      "file": "assets/architecture/dng_wall_crossing.glb",
+      "thumbnail_path": "thumbnails/dng_wall_crossing.png",
+      "bbox_m": [
+        4,
+        4,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 698,
+      "bytes": 58580,
+      "sha256": "ac53ddda6a3dc3b539bb4de0725dc110a81a5257bd89fa4a9592deb6570c029e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_doorway",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_doorway",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_doorway.glb",
+      "file": "assets/architecture/dng_wall_doorway.glb",
+      "thumbnail_path": "thumbnails/dng_wall_doorway.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1068,
+      "bytes": 65648,
+      "sha256": "58b3a3cac5053db3181486cd5983a6e78bf839dfae887dcc470e01a11ad3f806",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_doorway_tsplit",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_doorway_tsplit",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_doorway_tsplit.glb",
+      "file": "assets/architecture/dng_wall_doorway_tsplit.glb",
+      "thumbnail_path": "thumbnails/dng_wall_doorway_tsplit.png",
+      "bbox_m": [
+        8,
+        4,
+        2.5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1096,
+      "bytes": 85136,
+      "sha256": "b0b70b69870df61cf55600bb7393f9aa6c263cdb5c20fa37b896e126f4d22685",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_doorway_scaf",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_doorway_scaf",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_doorway_scaf.glb",
+      "file": "assets/architecture/dng_wall_doorway_scaf.glb",
+      "thumbnail_path": "thumbnails/dng_wall_doorway_scaf.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1150,
+      "bytes": 71728,
+      "sha256": "dd5f4edc01fc7fc89873dba5682519c54a67f1a868ff26936304208ec62585e8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_doorway_sides",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_doorway_sides",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_doorway_sides.glb",
+      "file": "assets/architecture/dng_wall_doorway_sides.glb",
+      "thumbnail_path": "thumbnails/dng_wall_doorway_sides.png",
+      "bbox_m": [
+        5,
+        4,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1160,
+      "bytes": 89136,
+      "sha256": "035cda0403737763471f5186d6ae3b11e576ce44cf2607046c1ae7d51eebf085",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_endcap",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_endcap",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_endcap.glb",
+      "file": "assets/architecture/dng_wall_endcap.glb",
+      "thumbnail_path": "thumbnails/dng_wall_endcap.png",
+      "bbox_m": [
+        1.067,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 222,
+      "bytes": 25192,
+      "sha256": "dde93d2f2032c310dc941b3825f144806726814ef69f4168170a3bf78845aa40",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_gated",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_gated",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_gated.glb",
+      "file": "assets/architecture/dng_wall_gated.glb",
+      "thumbnail_path": "thumbnails/dng_wall_gated.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 449,
+      "bytes": 37816,
+      "sha256": "9f9bd1ee7d7fa8fe482778f7427e778fc30a09043dfcca48120254a713e697ac",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_half",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_half",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_half.glb",
+      "file": "assets/architecture/dng_wall_half.glb",
+      "thumbnail_path": "thumbnails/dng_wall_half.png",
+      "bbox_m": [
+        2,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 272,
+      "bytes": 28336,
+      "sha256": "c57c08b2171bda5b98b509cf5be736070fbce45e406f7c140e486538a56b7afc",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_half_endcap",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_half_endcap",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_half_endcap.glb",
+      "file": "assets/architecture/dng_wall_half_endcap.glb",
+      "thumbnail_path": "thumbnails/dng_wall_half_endcap.png",
+      "bbox_m": [
+        2,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 268,
+      "bytes": 28188,
+      "sha256": "a0e34c6bbf2938cdaf68e28c5cc30d73b2953c088915cb099c88a14f6a76bbbc",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_half_sloped",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_half_sloped",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_half_sloped.glb",
+      "file": "assets/architecture/dng_wall_half_sloped.glb",
+      "thumbnail_path": "thumbnails/dng_wall_half_sloped.png",
+      "bbox_m": [
+        2,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 230,
+      "bytes": 24832,
+      "sha256": "14d9f1edab855c7093c6df1e2fd93f4a29411895d78eb6a28f30e5d01be75fb2",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_open_scaf",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_open_scaf",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_open_scaf.glb",
+      "file": "assets/architecture/dng_wall_open_scaf.glb",
+      "thumbnail_path": "thumbnails/dng_wall_open_scaf.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 196,
+      "bytes": 21360,
+      "sha256": "02321d2100b89ca63b03b17a4e10fad7bcacbaf6bcb9b9f3f10d56a4e8fa7738",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_pillar",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_pillar",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_pillar.glb",
+      "file": "assets/architecture/dng_wall_pillar.glb",
+      "thumbnail_path": "thumbnails/dng_wall_pillar.png",
+      "bbox_m": [
+        4,
+        4,
+        1.5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 540,
+      "bytes": 46672,
+      "sha256": "a9f224c8eb76ae2a793da1f095990bfb0f2b2ceb1b4210d87f9c32eec44c80c8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_scaf",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_scaf",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_scaf.glb",
+      "file": "assets/architecture/dng_wall_scaf.glb",
+      "thumbnail_path": "thumbnails/dng_wall_scaf.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 584,
+      "bytes": 50984,
+      "sha256": "41d2aadebf320904f2550eb3bd8f7c7119ab4473d881b9c44f92a34b03d05656",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_shelves",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_shelves",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_shelves.glb",
+      "file": "assets/architecture/dng_wall_shelves.glb",
+      "thumbnail_path": "thumbnails/dng_wall_shelves.png",
+      "bbox_m": [
+        4,
+        4,
+        1.368
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1582,
+      "bytes": 113744,
+      "sha256": "cae3050b26aa3a00e4846f824463953620ceae2e6511d4de2022284ffe03e023",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_sloped",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_sloped",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_sloped.glb",
+      "file": "assets/architecture/dng_wall_sloped.glb",
+      "thumbnail_path": "thumbnails/dng_wall_sloped.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 257,
+      "bytes": 27448,
+      "sha256": "94ff7e107d74840294c666947a7e6ff6e887cc7d6d5e3bc715ef4e93619aa45c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_win_closed",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_win_closed",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_win_closed.glb",
+      "file": "assets/architecture/dng_wall_win_closed.glb",
+      "thumbnail_path": "thumbnails/dng_wall_win_closed.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 664,
+      "bytes": 52976,
+      "sha256": "a3759a02537d025a4e5783ec651463cc4919880beb760022822908bf17d6efb3",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_win_closed_scaf",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_win_closed_scaf",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_win_closed_scaf.glb",
+      "file": "assets/architecture/dng_wall_win_closed_scaf.glb",
+      "thumbnail_path": "thumbnails/dng_wall_win_closed_scaf.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 736,
+      "bytes": 58024,
+      "sha256": "524f3db8283322d0e84425343857797ca040d7a1f55c20e94a96c1850120def4",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_win_open",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_win_open",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_win_open.glb",
+      "file": "assets/architecture/dng_wall_win_open.glb",
+      "thumbnail_path": "thumbnails/dng_wall_win_open.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 604,
+      "bytes": 48772,
+      "sha256": "6ee8ebcde6decdfb12655b70650c823b0b551a29ca3cadb7f7208e25ce83b20c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_wall_win_open_scaf",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "wall_win_open_scaf",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_wall_win_open_scaf.glb",
+      "file": "assets/architecture/dng_wall_win_open_scaf.glb",
+      "thumbnail_path": "thumbnails/dng_wall_win_open_scaf.png",
+      "bbox_m": [
+        4,
+        4,
+        1
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 676,
+      "bytes": 53824,
+      "sha256": "a21e3bd239a1a99ed1a75cb16aa90539ef7ef10fdc8b87793c11c3de0db46893",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_spikes",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_spikes",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_spikes.glb",
+      "file": "assets/architecture/dng_floor_spikes.glb",
+      "thumbnail_path": "thumbnails/dng_floor_spikes.png",
+      "bbox_m": [
+        4,
+        2.1,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 638,
+      "bytes": 51556,
+      "sha256": "889c5919c423816bc015e859d64da419eb8898901db1d6c9f8d9d35cb4fb0826",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_a_brown",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_a_brown",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_a_brown.glb",
+      "file": "assets/props/dng_banner_pat_a_brown.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_a_brown.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 110,
+      "bytes": 16796,
+      "sha256": "dd4c485a2d5fba2657615ea4f98853284383dc66aef3be8ddefbcbd1a3b2b5b5",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_a_white",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_a_white",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_a_white.glb",
+      "file": "assets/props/dng_banner_pat_a_white.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_a_white.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 110,
+      "bytes": 16796,
+      "sha256": "0387ca94bd89dc751b5b51856e7f459be9f467ea560bd2bf90b249dbf13e0ca1",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_b_brown",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_b_brown",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_b_brown.glb",
+      "file": "assets/props/dng_banner_pat_b_brown.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_b_brown.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15856,
+      "sha256": "ee036a44af8e6009facc4c7911a2e2abf64616fc52dcebe949e1f5ff4b1880da",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_b_white",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_b_white",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_b_white.glb",
+      "file": "assets/props/dng_banner_pat_b_white.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_b_white.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15856,
+      "sha256": "afbbaf5fa11b40dbf42f13719d9446fa5ed7975130cf8ce4c2bde70bd2166fb7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_c_white",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_c_white",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_c_white.glb",
+      "file": "assets/props/dng_banner_pat_c_white.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_c_white.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15856,
+      "sha256": "8d0bca401d59a5ef576dd02d322169016ac4f8f1cb6a3288fa487b12de8240ee",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
       "pantry_check_ok": true
     }
   ]
