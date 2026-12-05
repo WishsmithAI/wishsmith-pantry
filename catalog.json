@@ -1,9 +1,9 @@
 {
   "schema": "wishsmith.pantry_catalog/1",
-  "version": "0.4.0",
+  "version": "1.0.0",
   "policy": "strict-CC0-1.0-or-MIT; zero-draco; zero-quantization; <=2500-tris; grounded-y0",
   "max_triangles_webgl2": 2500,
-  "total_assets": 206,
+  "total_assets": 306,
   "assets": [
     {
       "id": "animal_cow",
@@ -6993,6 +6993,2906 @@
       "license": "CC0-1.0",
       "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
       "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_rock_single_a",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "rock",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_rock_single_a.glb",
+      "file": "assets/nature/env_hex_rock_single_a.glb",
+      "thumbnail_path": "thumbnails/env_hex_rock_single_a.png",
+      "bbox_m": [
+        0.298,
+        0.069,
+        0.284
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 18,
+      "bytes": 2572,
+      "sha256": "540322cb05cba2d1dd139dbdc2da89a78803a469d52723cf65a06cce7e7a0f78",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_rock_single_b",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "rock",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_rock_single_b.glb",
+      "file": "assets/nature/env_hex_rock_single_b.glb",
+      "thumbnail_path": "thumbnails/env_hex_rock_single_b.png",
+      "bbox_m": [
+        0.287,
+        0.135,
+        0.25
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 26,
+      "bytes": 2972,
+      "sha256": "1f7fa0022f7f8ecce287cde1a53014119baffa2fcc7f0d508f0f7b8e028e6ce9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_rock_single_c",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "rock",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_rock_single_c.glb",
+      "file": "assets/nature/env_hex_rock_single_c.glb",
+      "thumbnail_path": "thumbnails/env_hex_rock_single_c.png",
+      "bbox_m": [
+        0.344,
+        0.195,
+        0.344
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 40,
+      "bytes": 3532,
+      "sha256": "9b7084abc99c6847c4acb5c57df0770ce4d406ae8593cc247a3e824deaa31eb1",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_rock_single_d",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "rock",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_rock_single_d.glb",
+      "file": "assets/nature/env_hex_rock_single_d.glb",
+      "thumbnail_path": "thumbnails/env_hex_rock_single_d.png",
+      "bbox_m": [
+        0.287,
+        0.163,
+        0.25
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 22,
+      "bytes": 2688,
+      "sha256": "73cf7ac6338840e3e208af15692cad4bcb4062041d5af44cf94256a7f6b3399a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_rock_single_e",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "rock",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_rock_single_e.glb",
+      "file": "assets/nature/env_hex_rock_single_e.glb",
+      "thumbnail_path": "thumbnails/env_hex_rock_single_e.png",
+      "bbox_m": [
+        0.488,
+        0.195,
+        0.348
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 71,
+      "bytes": 5648,
+      "sha256": "406e9b630bc078ca41410815e53d420c85322596440239496559ddbe20cbd837",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_tree_single_a",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "tree",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_tree_single_a.glb",
+      "file": "assets/nature/env_hex_tree_single_a.glb",
+      "thumbnail_path": "thumbnails/env_hex_tree_single_a.png",
+      "bbox_m": [
+        0.574,
+        1.196,
+        0.547
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 50,
+      "bytes": 4684,
+      "sha256": "be03f1a46fd370f7356685533b787582aeb8747858714c2b2d4accfc76bf786c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_tree_single_a_cut",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "tree",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_tree_single_a_cut.glb",
+      "file": "assets/nature/env_hex_tree_single_a_cut.glb",
+      "thumbnail_path": "thumbnails/env_hex_tree_single_a_cut.png",
+      "bbox_m": [
+        0.17,
+        0.33,
+        0.162
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 16,
+      "bytes": 2404,
+      "sha256": "3788fee8fd71cb465364fce402f4bfc28ee24b891da7fb25f547f2259e94eae5",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_tree_single_b",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "tree",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_tree_single_b.glb",
+      "file": "assets/nature/env_hex_tree_single_b.glb",
+      "thumbnail_path": "thumbnails/env_hex_tree_single_b.png",
+      "bbox_m": [
+        0.685,
+        1.213,
+        0.72
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 220,
+      "bytes": 8716,
+      "sha256": "6d1bf63f46628db8e54a6a601f3f84d31bfa9b71c54a7bb25d46b156983618cb",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_tree_single_b_cut",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "tree",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_tree_single_b_cut.glb",
+      "file": "assets/nature/env_hex_tree_single_b_cut.glb",
+      "thumbnail_path": "thumbnails/env_hex_tree_single_b_cut.png",
+      "bbox_m": [
+        0.181,
+        0.237,
+        0.19
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 38,
+      "bytes": 3148,
+      "sha256": "60941283aeb7f9ca4e37630debc480b7cbd6d2cfe5913c35cb011ad7b27ed497",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_trees_a_cut",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "tree",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_trees_a_cut.glb",
+      "file": "assets/nature/env_hex_trees_a_cut.glb",
+      "thumbnail_path": "thumbnails/env_hex_trees_a_cut.png",
+      "bbox_m": [
+        1.664,
+        0.21,
+        1.685
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 288,
+      "bytes": 20356,
+      "sha256": "0f72c40626a3e154324401e18c63bc7e58c58782bc3b7a7234fa2f4728deb69a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_trees_a_large",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "tree",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_trees_a_large.glb",
+      "file": "assets/nature/env_hex_trees_a_large.glb",
+      "thumbnail_path": "thumbnails/env_hex_trees_a_large.png",
+      "bbox_m": [
+        1.945,
+        0.926,
+        1.967
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 864,
+      "bytes": 58384,
+      "sha256": "49e4f213a91c9b84878385ad5e6a87ad2ff3b7a0725a1c034ff1406de725e325",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_trees_a_medium",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "tree",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_trees_a_medium.glb",
+      "file": "assets/nature/env_hex_trees_a_medium.glb",
+      "thumbnail_path": "thumbnails/env_hex_trees_a_medium.png",
+      "bbox_m": [
+        1.751,
+        1.295,
+        1.814
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 480,
+      "bytes": 33036,
+      "sha256": "6d26299f82316677e74e9bde0bb6e65b8bec6874385a64356233327449f4f59d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_trees_a_small",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "tree",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_trees_a_small.glb",
+      "file": "assets/nature/env_hex_trees_a_small.glb",
+      "thumbnail_path": "thumbnails/env_hex_trees_a_small.png",
+      "bbox_m": [
+        1.426,
+        1.109,
+        1.435
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 432,
+      "bytes": 29864,
+      "sha256": "5763941d89bc1b05647ab447392fdc35d495092ed5db93db567afc3537619007",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_trees_b_cut",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "tree",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_trees_b_cut.glb",
+      "file": "assets/nature/env_hex_trees_b_cut.glb",
+      "thumbnail_path": "thumbnails/env_hex_trees_b_cut.png",
+      "bbox_m": [
+        1.402,
+        0.173,
+        1.461
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 266,
+      "bytes": 14080,
+      "sha256": "d643af00332c58a3597f9a1654d12d4634e383ace435794abe2e9bc48733b0db",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_trees_b_large",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "tree",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_trees_b_large.glb",
+      "file": "assets/nature/env_hex_trees_b_large.glb",
+      "thumbnail_path": "thumbnails/env_hex_trees_b_large.png",
+      "bbox_m": [
+        1.849,
+        1.175,
+        1.932
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1540,
+      "bytes": 53320,
+      "sha256": "e5e3d7008cc7bd3f7923d515d4f5dedddcb561809e97346c2c31b1e6c3cf6439",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_trees_b_medium",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "tree",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_trees_b_medium.glb",
+      "file": "assets/nature/env_hex_trees_b_medium.glb",
+      "thumbnail_path": "thumbnails/env_hex_trees_b_medium.png",
+      "bbox_m": [
+        1.864,
+        1.174,
+        1.833
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1100,
+      "bytes": 38452,
+      "sha256": "90627e636cb0670e7469447c358958aeaf2fb6244d54ce950bf9a6cb98a59702",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "env_hex_trees_b_small",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "tree",
+        "forest",
+        "kaykit"
+      ],
+      "glb_path": "assets/nature/env_hex_trees_b_small.glb",
+      "file": "assets/nature/env_hex_trees_b_small.glb",
+      "thumbnail_path": "thumbnails/env_hex_trees_b_small.png",
+      "bbox_m": [
+        1.328,
+        0.922,
+        1.138
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 660,
+      "bytes": 23520,
+      "sha256": "3513544c8ba4d65a4e91321bc682c21ede8ee65a9d67b02f0dda9bf6b867b4db",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_barrel",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "barrel",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_barrel.glb",
+      "file": "assets/props/prop_hex_barrel.glb",
+      "thumbnail_path": "thumbnails/prop_hex_barrel.png",
+      "bbox_m": [
+        0.201,
+        0.212,
+        0.201
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 240,
+      "bytes": 16892,
+      "sha256": "e6b4d92e794d6d4fbe6c6916c10194333f0e8e78f7cf03e2531dbb05a7ee74f0",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_bucket_arrows",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "bucket_arrows",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_bucket_arrows.glb",
+      "file": "assets/props/prop_hex_bucket_arrows.glb",
+      "thumbnail_path": "thumbnails/prop_hex_bucket_arrows.png",
+      "bbox_m": [
+        0.14,
+        0.231,
+        0.142
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 260,
+      "bytes": 17572,
+      "sha256": "c60e8dfb17261df2a6fa14cea2b9a2ad4a99400143d80b6beb6c9c89384574f6",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_bucket_empty",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "bucket_empty",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_bucket_empty.glb",
+      "file": "assets/props/prop_hex_bucket_empty.glb",
+      "thumbnail_path": "thumbnails/prop_hex_bucket_empty.png",
+      "bbox_m": [
+        0.14,
+        0.125,
+        0.14
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 128,
+      "bytes": 8324,
+      "sha256": "4b1c139f4deb1e7070b75e2080f3d000731f8d4db987f47c6c6fb3b294e6a433",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_bucket_water",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "bucket_water",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_bucket_water.glb",
+      "file": "assets/props/prop_hex_bucket_water.glb",
+      "thumbnail_path": "thumbnails/prop_hex_bucket_water.png",
+      "bbox_m": [
+        0.14,
+        0.105,
+        0.14
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 128,
+      "bytes": 8328,
+      "sha256": "04ea28125f11e229a2182eb284fb8dc938a5c7f19baa51e5848c70145e25ab2b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_crate_a_big",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "crate_a_big",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_crate_a_big.glb",
+      "file": "assets/props/prop_hex_crate_a_big.glb",
+      "thumbnail_path": "thumbnails/prop_hex_crate_a_big.png",
+      "bbox_m": [
+        0.21,
+        0.21,
+        0.21
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 132,
+      "bytes": 8348,
+      "sha256": "518a6c668764be17935d8b0eaddb545590454861be4a1371724178a15175e318",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_crate_a_small",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "crate_a_small",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_crate_a_small.glb",
+      "file": "assets/props/prop_hex_crate_a_small.glb",
+      "thumbnail_path": "thumbnails/prop_hex_crate_a_small.png",
+      "bbox_m": [
+        0.14,
+        0.14,
+        0.14
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 132,
+      "bytes": 8352,
+      "sha256": "829ef0f1f9a95f65c80a555a78f8d4beead10c947c94b5bc0f0d74ad4e803a8b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_crate_b_big",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "crate_b_big",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_crate_b_big.glb",
+      "file": "assets/props/prop_hex_crate_b_big.glb",
+      "thumbnail_path": "thumbnails/prop_hex_crate_b_big.png",
+      "bbox_m": [
+        0.21,
+        0.21,
+        0.21
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 132,
+      "bytes": 8348,
+      "sha256": "d63bb8a6f6717ed99c0fabd6dabbcb1de3e34acea6445aabaf7c7c8c80f8a47d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_crate_b_small",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "crate_b_small",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_crate_b_small.glb",
+      "file": "assets/props/prop_hex_crate_b_small.glb",
+      "thumbnail_path": "thumbnails/prop_hex_crate_b_small.png",
+      "bbox_m": [
+        0.14,
+        0.14,
+        0.14
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 132,
+      "bytes": 8352,
+      "sha256": "2456346e122971b7df3268db0eae12e9e3f1a14df30b885d4e8d2de4d7b2682a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_crate_long_a",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "crate_long_a",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_crate_long_a.glb",
+      "file": "assets/props/prop_hex_crate_long_a.glb",
+      "thumbnail_path": "thumbnails/prop_hex_crate_long_a.png",
+      "bbox_m": [
+        0.4,
+        0.15,
+        0.2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 522,
+      "bytes": 15560,
+      "sha256": "ac3b4287e2892b06edf728e447f420648647e8c2268aea001397fcc32271680b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_crate_long_b",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "crate_long_b",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_crate_long_b.glb",
+      "file": "assets/props/prop_hex_crate_long_b.glb",
+      "thumbnail_path": "thumbnails/prop_hex_crate_long_b.png",
+      "bbox_m": [
+        0.4,
+        0.15,
+        0.2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 522,
+      "bytes": 15560,
+      "sha256": "02e34ab97b0ce346f538cef52ed137e4ee750f1125ccdafa522f344ade8e1d2a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_crate_long_c",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "crate_long_c",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_crate_long_c.glb",
+      "file": "assets/props/prop_hex_crate_long_c.glb",
+      "thumbnail_path": "thumbnails/prop_hex_crate_long_c.png",
+      "bbox_m": [
+        0.4,
+        0.199,
+        0.2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 266,
+      "bytes": 11716,
+      "sha256": "1e14eaa8cdcf66ea98f0f6499f00ec164fac8b246db743bc55554df3f1fafe75",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_crate_long_empty",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "crate_long_empty",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_crate_long_empty.glb",
+      "file": "assets/props/prop_hex_crate_long_empty.glb",
+      "thumbnail_path": "thumbnails/prop_hex_crate_long_empty.png",
+      "bbox_m": [
+        0.4,
+        0.15,
+        0.2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 42,
+      "bytes": 4036,
+      "sha256": "2873566a463056f20a4b7c666f22b1ad7bc6bafa9d55ae27a73ee04cfed477e2",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_crate_open",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "crate_open",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_crate_open.glb",
+      "file": "assets/props/prop_hex_crate_open.glb",
+      "thumbnail_path": "thumbnails/prop_hex_crate_open.png",
+      "bbox_m": [
+        0.332,
+        0.206,
+        0.2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 260,
+      "bytes": 13404,
+      "sha256": "9d9b06197b8cdf60f9590a85eff51952aff4c941b87f014de0a471ad4d61f44a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_flag_blue",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "flag_blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_flag_blue.glb",
+      "file": "assets/props/prop_hex_flag_blue.glb",
+      "thumbnail_path": "thumbnails/prop_hex_flag_blue.png",
+      "bbox_m": [
+        0.055,
+        0.277,
+        0.264
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 48,
+      "bytes": 3800,
+      "sha256": "34ef0cb09a13d7e941ee4473821caffd7bd7a6e5a99a5f04822cfdf682e5d987",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_flag_green",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "flag_green",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_flag_green.glb",
+      "file": "assets/props/prop_hex_flag_green.glb",
+      "thumbnail_path": "thumbnails/prop_hex_flag_green.png",
+      "bbox_m": [
+        0.055,
+        0.277,
+        0.264
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 48,
+      "bytes": 3804,
+      "sha256": "cc5ecc73374fbfbc2fa69b9e155abfd283a26ff81e44380f1b7e5c60b7362397",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_flag_red",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "flag_red",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_flag_red.glb",
+      "file": "assets/props/prop_hex_flag_red.glb",
+      "thumbnail_path": "thumbnails/prop_hex_flag_red.png",
+      "bbox_m": [
+        0.055,
+        0.277,
+        0.264
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 48,
+      "bytes": 3800,
+      "sha256": "1181a066ae506d53541fdb17df2b9a0db2fafec06ddf4a695bce83cd971aec8d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_flag_yellow",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "flag_yellow",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_flag_yellow.glb",
+      "file": "assets/props/prop_hex_flag_yellow.glb",
+      "thumbnail_path": "thumbnails/prop_hex_flag_yellow.png",
+      "bbox_m": [
+        0.055,
+        0.277,
+        0.264
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 48,
+      "bytes": 3804,
+      "sha256": "4ecec1aa23fcccfd49e0a9636956438d296d1ea195e9cd4c84e37a3ebdea6b3c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_ladder",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "ladder",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_ladder.glb",
+      "file": "assets/props/prop_hex_ladder.glb",
+      "thumbnail_path": "thumbnails/prop_hex_ladder.png",
+      "bbox_m": [
+        0.253,
+        0.77,
+        0.051
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 84,
+      "bytes": 7216,
+      "sha256": "cacd7ae857c0e5d6d718e489c752418975d25270021efc62f98f9d9172119f8a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_pallet",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "pallet",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_pallet.glb",
+      "file": "assets/props/prop_hex_pallet.glb",
+      "thumbnail_path": "thumbnails/prop_hex_pallet.png",
+      "bbox_m": [
+        0.3,
+        0.08,
+        0.3
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 72,
+      "bytes": 6380,
+      "sha256": "49447a8fad653d78cfddf476c576781b3191d2d40dce849d6692070e528df2e3",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_resource_lumber",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "resource_lumber",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_resource_lumber.glb",
+      "file": "assets/props/prop_hex_resource_lumber.glb",
+      "thumbnail_path": "thumbnails/prop_hex_resource_lumber.png",
+      "bbox_m": [
+        0.686,
+        0.21,
+        0.33
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 220,
+      "bytes": 13228,
+      "sha256": "8d26411e5cc16d12422f33830bc820cb9fffff85a040d6c051aff2899c0cc75f",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_resource_stone",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "resource_stone",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_resource_stone.glb",
+      "file": "assets/props/prop_hex_resource_stone.glb",
+      "thumbnail_path": "thumbnails/prop_hex_resource_stone.png",
+      "bbox_m": [
+        0.421,
+        0.28,
+        0.358
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 220,
+      "bytes": 12912,
+      "sha256": "373eb0fa95f23375a654e2b61526fe28b20c21c309a5ef7b6d104414495ffb64",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_sack",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "sack",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_sack.glb",
+      "file": "assets/props/prop_hex_sack.glb",
+      "thumbnail_path": "thumbnails/prop_hex_sack.png",
+      "bbox_m": [
+        0.107,
+        0.065,
+        0.16
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 92,
+      "bytes": 4572,
+      "sha256": "c767b4ab8dbf6b17dfe422cbece3cec4b8b16b75f47aa1050c392144f7e9424b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "prop_hex_target",
+      "category": "props",
+      "tags": [
+        "prop",
+        "medieval",
+        "target",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/prop_hex_target.glb",
+      "file": "assets/props/prop_hex_target.glb",
+      "thumbnail_path": "thumbnails/prop_hex_target.png",
+      "bbox_m": [
+        0.239,
+        0.302,
+        0.142
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 156,
+      "bytes": 8448,
+      "sha256": "363c95d5409b6b5970522c9375e4eb553f2ca28ace1d0626de8fdceef5aa5bb1",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Medieval Hexagon Pack 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_crates_stacked",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "crates_stacked",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_crates_stacked.glb",
+      "file": "assets/props/dng_crates_stacked.glb",
+      "thumbnail_path": "thumbnails/dng_crates_stacked.png",
+      "bbox_m": [
+        2.089,
+        2.142,
+        2.249
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1331,
+      "bytes": 95140,
+      "sha256": "274458bc91446dff239d344749326fd36692548295822f881f36628023599f95",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_grate_big",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_grate_big",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_grate_big.glb",
+      "file": "assets/architecture/dng_floor_grate_big.glb",
+      "thumbnail_path": "thumbnails/dng_floor_grate_big.png",
+      "bbox_m": [
+        4,
+        1.05,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 292,
+      "bytes": 27744,
+      "sha256": "cf186d8b5d203eb96a89fd4d3e026861594ac6a528cce7b9d86eb0c7cbfa4941",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_grate_big_open",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_grate_big_open",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_grate_big_open.glb",
+      "file": "assets/architecture/dng_floor_grate_big_open.glb",
+      "thumbnail_path": "thumbnails/dng_floor_grate_big_open.png",
+      "bbox_m": [
+        4,
+        1.05,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 284,
+      "bytes": 27188,
+      "sha256": "aa32cca02a674f34efbf5504bf6929483ade018107921d462e43a41e771159fa",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_grate_xl",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_grate_xl",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_grate_xl.glb",
+      "file": "assets/architecture/dng_floor_grate_xl.glb",
+      "thumbnail_path": "thumbnails/dng_floor_grate_xl.png",
+      "bbox_m": [
+        8,
+        1.13,
+        8
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 772,
+      "bytes": 57840,
+      "sha256": "df0eb854f63db3d8106f2d3b2d509cd508adf0168d368010c87798aa78db6d33",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_grate_xl_open",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_grate_xl_open",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_grate_xl_open.glb",
+      "file": "assets/architecture/dng_floor_grate_xl_open.glb",
+      "thumbnail_path": "thumbnails/dng_floor_grate_xl_open.png",
+      "bbox_m": [
+        8,
+        1.13,
+        8
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 764,
+      "bytes": 57284,
+      "sha256": "d4a7270c4d0cb2ae044a57b8e44d21d6e4ec414e2c448440e78b4b0767820d5f",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_grate",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_grate",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_grate.glb",
+      "file": "assets/architecture/dng_floor_grate.glb",
+      "thumbnail_path": "thumbnails/dng_floor_grate.png",
+      "bbox_m": [
+        4,
+        1.03,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 142,
+      "bytes": 18132,
+      "sha256": "1c122cb76dece16a89e39afc639f7a2e105a90fc4b1f31391d425e0b37e46d4e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_grate_open",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_grate_open",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_grate_open.glb",
+      "file": "assets/architecture/dng_floor_grate_open.glb",
+      "thumbnail_path": "thumbnails/dng_floor_grate_open.png",
+      "bbox_m": [
+        4,
+        1.03,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 140,
+      "bytes": 17996,
+      "sha256": "e08988677461c795ae6dc20e2b39898dcdddfd015d4e9f7185fe445fd3a94a42",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_large",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_large",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_large.glb",
+      "file": "assets/architecture/dng_floor_large.glb",
+      "thumbnail_path": "thumbnails/dng_floor_large.png",
+      "bbox_m": [
+        4,
+        0.15,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 188,
+      "bytes": 19532,
+      "sha256": "0ff545174f17a16671fc14d49c8dfc6dad3738321b496ae5802990f630d2ef29",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_large_rocks",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_large_rocks",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_large_rocks.glb",
+      "file": "assets/architecture/dng_floor_large_rocks.glb",
+      "thumbnail_path": "thumbnails/dng_floor_large_rocks.png",
+      "bbox_m": [
+        4,
+        0.636,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 338,
+      "bytes": 29816,
+      "sha256": "31a19888b6c109e5175df9cfc20ad093d3567148af2f3fa46ce4b4d08683711d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_small",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_small",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_small.glb",
+      "file": "assets/architecture/dng_floor_small.glb",
+      "thumbnail_path": "thumbnails/dng_floor_small.png",
+      "bbox_m": [
+        2,
+        0.15,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 66,
+      "bytes": 12172,
+      "sha256": "bb69df61458e9b8061d76bb2ba9e36f348287153fff3973929b461e9659e91b4",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_small_broken_a",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_small_broken_a",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_small_broken_a.glb",
+      "file": "assets/architecture/dng_floor_small_broken_a.glb",
+      "thumbnail_path": "thumbnails/dng_floor_small_broken_a.png",
+      "bbox_m": [
+        2,
+        0.15,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 94,
+      "bytes": 13568,
+      "sha256": "7201c3d6850b60ed1788e4e3590261332e7a7b780d5d011d0c165b0a39a163cb",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_small_broken_b",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_small_broken_b",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_small_broken_b.glb",
+      "file": "assets/architecture/dng_floor_small_broken_b.glb",
+      "thumbnail_path": "thumbnails/dng_floor_small_broken_b.png",
+      "bbox_m": [
+        2,
+        0.15,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 76,
+      "bytes": 13044,
+      "sha256": "fe09ce62b9567b9aa6c7b7b9c447b6a400f3dc5e1b3811f468c115217d9ad8ad",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_small_corner",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_small_corner",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_small_corner.glb",
+      "file": "assets/architecture/dng_floor_small_corner.glb",
+      "thumbnail_path": "thumbnails/dng_floor_small_corner.png",
+      "bbox_m": [
+        2,
+        0.15,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 31,
+      "bytes": 10300,
+      "sha256": "0f8bd220c9e956cadb30e7d4a62210500213db43b00391dca24708e6fbbf02b0",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_small_deco",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_small_deco",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_small_deco.glb",
+      "file": "assets/architecture/dng_floor_small_deco.glb",
+      "thumbnail_path": "thumbnails/dng_floor_small_deco.png",
+      "bbox_m": [
+        2,
+        0.773,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 390,
+      "bytes": 32724,
+      "sha256": "c5d4cb9f41692f96c81fa3bf169a5d25618faf4e1bc99fac9d829d44bcf1318d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_weeds_a",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_weeds_a",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_weeds_a.glb",
+      "file": "assets/architecture/dng_floor_weeds_a.glb",
+      "thumbnail_path": "thumbnails/dng_floor_weeds_a.png",
+      "bbox_m": [
+        2,
+        0.295,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 589,
+      "bytes": 36284,
+      "sha256": "51a883dff98a049cef5cf27021842186609dcc973e5d1734f234863e60165cfb",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_floor_weeds_b",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "floor_weeds_b",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_floor_weeds_b.glb",
+      "file": "assets/architecture/dng_floor_weeds_b.glb",
+      "thumbnail_path": "thumbnails/dng_floor_weeds_b.png",
+      "bbox_m": [
+        2,
+        0.295,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 447,
+      "bytes": 33800,
+      "sha256": "d453c3f405be5251ff395aa03cace6d488ce312f762f9ca56fcdeef851ce2834",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_keg_decorated",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "keg_decorated",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_keg_decorated.glb",
+      "file": "assets/props/dng_keg_decorated.glb",
+      "thumbnail_path": "thumbnails/dng_keg_decorated.png",
+      "bbox_m": [
+        3.519,
+        2.051,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2058,
+      "bytes": 133452,
+      "sha256": "39fcacb23be64bf26d4511ec595712fa026db4d74bad9eaa06c8762ea7e4fb7e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_shelf_large",
+      "category": "furniture",
+      "tags": [
+        "dungeon",
+        "furniture",
+        "shelf_large",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/dng_shelf_large.glb",
+      "file": "assets/furniture/dng_shelf_large.glb",
+      "thumbnail_path": "thumbnails/dng_shelf_large.png",
+      "bbox_m": [
+        2,
+        0.45,
+        0.5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 76,
+      "bytes": 13448,
+      "sha256": "7679e7e8dfef562b3b59dc491dc82e264077be1004d5c6c1cae9d5f65b44b0a8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_shelf_small",
+      "category": "furniture",
+      "tags": [
+        "dungeon",
+        "furniture",
+        "shelf_small",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/dng_shelf_small.glb",
+      "file": "assets/furniture/dng_shelf_small.glb",
+      "thumbnail_path": "thumbnails/dng_shelf_small.png",
+      "bbox_m": [
+        1,
+        0.4,
+        0.5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 60,
+      "bytes": 12332,
+      "sha256": "73a4209b64694ca7d346132af9da87341e37326912efc435724bbb39036776ab",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_shelf_candles",
+      "category": "furniture",
+      "tags": [
+        "dungeon",
+        "furniture",
+        "shelf_candles",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/dng_shelf_candles.glb",
+      "file": "assets/furniture/dng_shelf_candles.glb",
+      "thumbnail_path": "thumbnails/dng_shelf_candles.png",
+      "bbox_m": [
+        1,
+        0.994,
+        0.5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 231,
+      "bytes": 21788,
+      "sha256": "932c6a46cf0dff3256eba7aa2e66e902976c8d51bfcefdba7a650452d114c7fe",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_stairs",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "stairs",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_stairs.glb",
+      "file": "assets/architecture/dng_stairs.glb",
+      "thumbnail_path": "thumbnails/dng_stairs.png",
+      "bbox_m": [
+        5,
+        5.1,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 358,
+      "bytes": 34788,
+      "sha256": "45d548f65b8e4d66554f9d16be3103e17675565ce5d0370e94b8a745cfa060b8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_stairs_narrow",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "stairs_narrow",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_stairs_narrow.glb",
+      "file": "assets/architecture/dng_stairs_narrow.glb",
+      "thumbnail_path": "thumbnails/dng_stairs_narrow.png",
+      "bbox_m": [
+        4,
+        5.1,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 358,
+      "bytes": 34788,
+      "sha256": "f11e1547d2d20d1231f6d7b555f0622f8c20c2b77a25fa257f1878d7b8937a3b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_stairs_wall_left",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "stairs_wall_left",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_stairs_wall_left.glb",
+      "file": "assets/architecture/dng_stairs_wall_left.glb",
+      "thumbnail_path": "thumbnails/dng_stairs_wall_left.png",
+      "bbox_m": [
+        4,
+        5.1,
+        5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 574,
+      "bytes": 49124,
+      "sha256": "57d208e373e9a34ca9dad69edceba4deffc16e2916f02f6a327bd62beac0f7a7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_stairs_wall_right",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "stairs_wall_right",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_stairs_wall_right.glb",
+      "file": "assets/architecture/dng_stairs_wall_right.glb",
+      "thumbnail_path": "thumbnails/dng_stairs_wall_right.png",
+      "bbox_m": [
+        4,
+        5.1,
+        5
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 574,
+      "bytes": 49188,
+      "sha256": "5d7cdc86b7a63c502ee9b3ff819c7d44725b726ab8b546d5acc99a3b3be16b3a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_stairs_walled",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "stairs_walled",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_stairs_walled.glb",
+      "file": "assets/architecture/dng_stairs_walled.glb",
+      "thumbnail_path": "thumbnails/dng_stairs_walled.png",
+      "bbox_m": [
+        5,
+        4,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 790,
+      "bytes": 63552,
+      "sha256": "c255c1708546d21b2c77a74e2395ab3f4b44617b3224f3cc6e76d29fb97a7720",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_stairs_wide",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "stairs_wide",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_stairs_wide.glb",
+      "file": "assets/architecture/dng_stairs_wide.glb",
+      "thumbnail_path": "thumbnails/dng_stairs_wide.png",
+      "bbox_m": [
+        7,
+        5.1,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 358,
+      "bytes": 34792,
+      "sha256": "6008d051f6b7aa390631abe81abf5ef905ef85fc7346187c1326fcca432ee744",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_stairs_wood",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "stairs_wood",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_stairs_wood.glb",
+      "file": "assets/architecture/dng_stairs_wood.glb",
+      "thumbnail_path": "thumbnails/dng_stairs_wood.png",
+      "bbox_m": [
+        3.3,
+        4.05,
+        6
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 296,
+      "bytes": 26320,
+      "sha256": "58816b0c7ecffdecdb185cb45962dbefbe0f7b6965e2b2892e063b6ec0968d8a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_stairs_wood_deco",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "stairs_wood_deco",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_stairs_wood_deco.glb",
+      "file": "assets/architecture/dng_stairs_wood_deco.glb",
+      "thumbnail_path": "thumbnails/dng_stairs_wood_deco.png",
+      "bbox_m": [
+        3.3,
+        4.05,
+        6
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 150844,
+      "sha256": "960fdcb6f8700514040313a9f27b3fd3b24021149492d69c09bfbb520ca26c4b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_table_long_broken",
+      "category": "furniture",
+      "tags": [
+        "dungeon",
+        "furniture",
+        "table_long_broken",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/dng_table_long_broken.glb",
+      "file": "assets/furniture/dng_table_long_broken.glb",
+      "thumbnail_path": "thumbnails/dng_table_long_broken.png",
+      "bbox_m": [
+        2.409,
+        1.266,
+        4.405
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 550,
+      "bytes": 46676,
+      "sha256": "cdbb60d81f5140b14aa09d93dacdfaa1d7c681b18ca09bcc65fcf81e0d5ec6a9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_table_long_deco_a",
+      "category": "furniture",
+      "tags": [
+        "dungeon",
+        "furniture",
+        "table_long_deco_a",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/dng_table_long_deco_a.glb",
+      "file": "assets/furniture/dng_table_long_deco_a.glb",
+      "thumbnail_path": "thumbnails/dng_table_long_deco_a.png",
+      "bbox_m": [
+        2.059,
+        1.886,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1961,
+      "bytes": 112304,
+      "sha256": "7c70ca1b3456c69ad0115444dad9fe9b83218587c19065e005b7014c9f61e84c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_table_long_deco_c",
+      "category": "furniture",
+      "tags": [
+        "dungeon",
+        "furniture",
+        "table_long_deco_c",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/dng_table_long_deco_c.glb",
+      "file": "assets/furniture/dng_table_long_deco_c.glb",
+      "thumbnail_path": "thumbnails/dng_table_long_deco_c.png",
+      "bbox_m": [
+        2.018,
+        2.768,
+        4.025
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 153440,
+      "sha256": "1ff76e98e1945a44e00f1bdda08cd39ec451e647ea3980c85a7063ab892886f9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_table_long_cloth",
+      "category": "furniture",
+      "tags": [
+        "dungeon",
+        "furniture",
+        "table_long_cloth",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/dng_table_long_cloth.glb",
+      "file": "assets/furniture/dng_table_long_cloth.glb",
+      "thumbnail_path": "thumbnails/dng_table_long_cloth.png",
+      "bbox_m": [
+        2,
+        1,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 354,
+      "bytes": 30012,
+      "sha256": "64a51d0576e1eab83fed2d35e8a0650b935bf92aa033e1b41faa84631e1da0c7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_table_med_deco_a",
+      "category": "furniture",
+      "tags": [
+        "dungeon",
+        "furniture",
+        "table_med_deco_a",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/dng_table_med_deco_a.glb",
+      "file": "assets/furniture/dng_table_med_deco_a.glb",
+      "thumbnail_path": "thumbnails/dng_table_med_deco_a.png",
+      "bbox_m": [
+        2,
+        1.886,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1186,
+      "bytes": 74072,
+      "sha256": "c872d856dbfa31e74fde6bbc58113d0c48af4b262d475729a0bf88c7e48e73a0",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_table_med_cloth",
+      "category": "furniture",
+      "tags": [
+        "dungeon",
+        "furniture",
+        "table_med_cloth",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/dng_table_med_cloth.glb",
+      "file": "assets/furniture/dng_table_med_cloth.glb",
+      "thumbnail_path": "thumbnails/dng_table_med_cloth.png",
+      "bbox_m": [
+        2,
+        1,
+        2
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 270,
+      "bytes": 26708,
+      "sha256": "289788a1d8228a10dc7249c9c89b75cc97f8a946d2b88af950ff8c61635f1661",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_a_blue",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_a_blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_a_blue.glb",
+      "file": "assets/props/dng_banner_pat_a_blue.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_a_blue.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 110,
+      "bytes": 16796,
+      "sha256": "7be1ebbdbd8551a280630ad153e9779879b493e40514e767d135001549e6e34f",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_a_green",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_a_green",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_a_green.glb",
+      "file": "assets/props/dng_banner_pat_a_green.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_a_green.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 110,
+      "bytes": 16796,
+      "sha256": "a87abf8e2d6cc7a0e6eeab00422651426f9e6379a40d665c84dcd52eb6d935ec",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_a_red",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_a_red",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_a_red.glb",
+      "file": "assets/props/dng_banner_pat_a_red.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_a_red.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 110,
+      "bytes": 16796,
+      "sha256": "276b00f0c81536623e1835486e5435c22bcf1bc6860c66caa5888a1a057d199b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_a_yellow",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_a_yellow",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_a_yellow.glb",
+      "file": "assets/props/dng_banner_pat_a_yellow.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_a_yellow.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 110,
+      "bytes": 16800,
+      "sha256": "206548b67cac7647cdc678b7bb01c18dd13ad20e8d41a66a0f9d65cd3ebad4f9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_b_blue",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_b_blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_b_blue.glb",
+      "file": "assets/props/dng_banner_pat_b_blue.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_b_blue.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15856,
+      "sha256": "44706455e25139ba1529beec2e1637067340bd1c8fe4aaab60c81ff1c6b43126",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_b_green",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_b_green",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_b_green.glb",
+      "file": "assets/props/dng_banner_pat_b_green.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_b_green.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15856,
+      "sha256": "5d1d96594254103e75669181abb6849235ca27f0b0613dd02498bd18aa3086d6",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_b_red",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_b_red",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_b_red.glb",
+      "file": "assets/props/dng_banner_pat_b_red.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_b_red.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15856,
+      "sha256": "eaac15577a2bea67fdae074d0f232f9b25aac8dca6ebae50b5d41b59c5c3374c",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_b_yellow",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_b_yellow",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_b_yellow.glb",
+      "file": "assets/props/dng_banner_pat_b_yellow.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_b_yellow.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15860,
+      "sha256": "60f6520b45f0108e465f22c82e66d6815a0e84e95578377a2ab906de74822a2b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_c_blue",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_c_blue",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_c_blue.glb",
+      "file": "assets/props/dng_banner_pat_c_blue.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_c_blue.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15856,
+      "sha256": "c4af86a430b6c4147db2da1e3d168d599fc3dae365e218f9196c37e013931d84",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_c_green",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_c_green",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_c_green.glb",
+      "file": "assets/props/dng_banner_pat_c_green.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_c_green.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15856,
+      "sha256": "fc6a975e5fe3f49de4ed7f2d5eb8d318beac5eb86b5619eebab3916c772adc02",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_c_red",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_c_red",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_c_red.glb",
+      "file": "assets/props/dng_banner_pat_c_red.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_c_red.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15856,
+      "sha256": "4940fda1eb876911cb24d1276b2456410ec63f61cd564f578fbff2592a4b5463",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_pat_c_yellow",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_pat_c_yellow",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_pat_c_yellow.glb",
+      "file": "assets/props/dng_banner_pat_c_yellow.glb",
+      "thumbnail_path": "thumbnails/dng_banner_pat_c_yellow.png",
+      "bbox_m": [
+        1.5,
+        3.196,
+        0.312
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 97,
+      "bytes": 15860,
+      "sha256": "ef41aa508949d0fae1cfd24e8a5c6fe579fac777168063f194d32f4c1a67d3c7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_shield_brown",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_shield_brown",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_shield_brown.glb",
+      "file": "assets/props/dng_banner_shield_brown.glb",
+      "thumbnail_path": "thumbnails/dng_banner_shield_brown.png",
+      "bbox_m": [
+        2.232,
+        3.196,
+        0.374
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 639,
+      "bytes": 46736,
+      "sha256": "f88bd604ecf41b87914cba9161369527f1c3915cdcb25ccda1befbec6ed844f3",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_banner_shield_white",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "banner_shield_white",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_banner_shield_white.glb",
+      "file": "assets/props/dng_banner_shield_white.glb",
+      "thumbnail_path": "thumbnails/dng_banner_shield_white.png",
+      "bbox_m": [
+        2.232,
+        3.196,
+        0.374
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 639,
+      "bytes": 46736,
+      "sha256": "b9c1e5e6cf180f5b21c3c8ec397615b584d4f312f49969369cf73bf2570fb3b5",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_barrier_column",
+      "category": "architecture",
+      "tags": [
+        "dungeon",
+        "architecture",
+        "barrier_column",
+        "kaykit"
+      ],
+      "glb_path": "assets/architecture/dng_barrier_column.glb",
+      "file": "assets/architecture/dng_barrier_column.glb",
+      "thumbnail_path": "thumbnails/dng_barrier_column.png",
+      "bbox_m": [
+        4,
+        1.4,
+        0.7
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 110,
+      "bytes": 16308,
+      "sha256": "d7e1e0b54d47ac8a5e799322a8ef0c0fe998311025b8c114272d79bd7aaeff84",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_bed_floor",
+      "category": "furniture",
+      "tags": [
+        "dungeon",
+        "furniture",
+        "bed_floor",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/dng_bed_floor.glb",
+      "file": "assets/furniture/dng_bed_floor.glb",
+      "thumbnail_path": "thumbnails/dng_bed_floor.png",
+      "bbox_m": [
+        1.5,
+        0.563,
+        3
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 232,
+      "bytes": 17076,
+      "sha256": "7808f17c3054fd93cb16d0c736f7ee278722ce45d8357444497e52e89ec5464f",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_bottle_a_brown",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "bottle_a_brown",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_bottle_a_brown.glb",
+      "file": "assets/props/dng_bottle_a_brown.glb",
+      "thumbnail_path": "thumbnails/dng_bottle_a_brown.png",
+      "bbox_m": [
+        0.368,
+        0.886,
+        0.368
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 144,
+      "bytes": 17572,
+      "sha256": "a8e89106c14af5b4b16e7a7703413d70c18e957401a9f2c824bee5ec399a76e9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_bottle_a_lab_brown",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "bottle_a_lab_brown",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_bottle_a_lab_brown.glb",
+      "file": "assets/props/dng_bottle_a_lab_brown.glb",
+      "thumbnail_path": "thumbnails/dng_bottle_a_lab_brown.png",
+      "bbox_m": [
+        0.368,
+        0.886,
+        0.368
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 144,
+      "bytes": 17708,
+      "sha256": "ab7ea12f426a2a597213c903ab0ec4b250c2b26aa35438df62bfd7629077f886",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_bottle_b_green",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "bottle_b_green",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_bottle_b_green.glb",
+      "file": "assets/props/dng_bottle_b_green.glb",
+      "thumbnail_path": "thumbnails/dng_bottle_b_green.png",
+      "bbox_m": [
+        0.553,
+        0.886,
+        0.553
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 144,
+      "bytes": 17892,
+      "sha256": "842b96923f447b991807d5887fa23eebc5fac915f664d2e637b16e62b68cb146",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_bottle_c_brown",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "bottle_c_brown",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_bottle_c_brown.glb",
+      "file": "assets/props/dng_bottle_c_brown.glb",
+      "thumbnail_path": "thumbnails/dng_bottle_c_brown.png",
+      "bbox_m": [
+        0.737,
+        0.906,
+        0.737
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 144,
+      "bytes": 17572,
+      "sha256": "926253dc81d6a11943ab9e34c76d4271e28c979f6bfcd68ae058433354b90ea5",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_candle_plain",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "candle_plain",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_candle_plain.glb",
+      "file": "assets/props/dng_candle_plain.glb",
+      "thumbnail_path": "thumbnails/dng_candle_plain.png",
+      "bbox_m": [
+        0.334,
+        0.873,
+        0.329
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 66,
+      "bytes": 12332,
+      "sha256": "7a81a72ace0b0da851f955421ffd8e724c40dbb849e16d5a65dcf50efae35280",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_candle_melted",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "candle_melted",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_candle_melted.glb",
+      "file": "assets/props/dng_candle_melted.glb",
+      "thumbnail_path": "thumbnails/dng_candle_melted.png",
+      "bbox_m": [
+        0.334,
+        0.702,
+        0.329
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 66,
+      "bytes": 12404,
+      "sha256": "96fc22ac04d7fabac4bb71b76668bb4e531f2d8fac5aa1db7fc05e2327ce0dff",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_candle_thin",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "candle_thin",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_candle_thin.glb",
+      "file": "assets/props/dng_candle_thin.glb",
+      "thumbnail_path": "thumbnails/dng_candle_thin.png",
+      "bbox_m": [
+        0.193,
+        0.873,
+        0.19
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 66,
+      "bytes": 12336,
+      "sha256": "24922a221a42ab338d27533fb25597d2aabc7556bef4a0f83ce6a595e595d35b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_barrel_large_deco",
+      "category": "props",
+      "tags": [
+        "dungeon",
+        "props",
+        "barrel_large_deco",
+        "kaykit"
+      ],
+      "glb_path": "assets/props/dng_barrel_large_deco.glb",
+      "file": "assets/props/dng_barrel_large_deco.glb",
+      "thumbnail_path": "thumbnails/dng_barrel_large_deco.png",
+      "bbox_m": [
+        1.938,
+        2.556,
+        1.855
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1047,
+      "bytes": 65380,
+      "sha256": "3b01c9151593b74cf63eed5246a27471ea40b61ef89559176f3a834cc7e52c0e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_table_med_broken",
+      "category": "furniture",
+      "tags": [
+        "dungeon",
+        "furniture",
+        "table_med_broken",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/dng_table_med_broken.glb",
+      "file": "assets/furniture/dng_table_med_broken.glb",
+      "thumbnail_path": "thumbnails/dng_table_med_broken.png",
+      "bbox_m": [
+        2.277,
+        0.972,
+        2.428
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 247,
+      "bytes": 26616,
+      "sha256": "c3ccdefc48a3c3dc05f059572fa9819adbfc0b3f5aac69f74023eee7e2b11719",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "dng_table_cloth_deco",
+      "category": "furniture",
+      "tags": [
+        "dungeon",
+        "furniture",
+        "table_cloth_deco",
+        "kaykit"
+      ],
+      "glb_path": "assets/furniture/dng_table_cloth_deco.glb",
+      "file": "assets/furniture/dng_table_cloth_deco.glb",
+      "thumbnail_path": "thumbnails/dng_table_cloth_deco.png",
+      "bbox_m": [
+        2.059,
+        1.886,
+        4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2035,
+      "bytes": 115736,
+      "sha256": "33149252b35d069fe11f76b70dc67dafc60e2f0148fa815a26d9663785e92a3b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
+      "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
       "pantry_check_ok": true
     }
   ]

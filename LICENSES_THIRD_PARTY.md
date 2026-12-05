@@ -1,15 +1,12 @@
-# Third-Party 3D Asset Licenses
+# Third-Party 3D Asset Licenses (`v1.0.0` — 306 Assets)
 
-All 3D models distributed in `WishsmithAI/wishsmith-pantry` are strictly verified **CC0-1.0 Universal (Public Domain)** or **MIT**:
+Every 3D model distributed in `WishsmithAI/wishsmith-pantry` is strictly verified **CC0-1.0 Universal (Public Domain)** or **MIT**:
 
-1. **Quaternius — Farm Animals Pack** (`animal_cow`, `animal_horse`, `animal_llama`, `animal_pig`, `animal_pug`, `animal_sheep`, `animal_zebra`)
-   - License: `CC0-1.0` (Public Domain Dedication)
-   - Source: https://quaternius.com/
-2. **KayKit — Adventurers Character Pack 1.0** (`char_barbarian`, `char_knight`, `char_mage`, `char_rogue`, `char_rogue_hooded`)
-   - Author: Kay Lousberg (www.kaylousberg.com)
-   - License: `CC0-1.0` (Public Domain Dedication)
-   - Source: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0
-3. **Kenney — Starter Kits (Racing, 3D Platformer, City Builder, FPS)**
-   - Author: Kenney (www.kenney.nl)
-   - License: `CC0-1.0` (Public Domain Dedication)
-   - Source: https://kenney.nl/assets & https://github.com/KenneyNL/Starter-Kit-Racing
+1. **Quaternius — Farm Animals Pack** (`CC0-1.0`, https://quaternius.com/)
+2. **KayKit — Adventurers Character Pack 1.0** (`CC0-1.0`, https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0)
+3. **KayKit — Skeletons Character Pack 1.0** (`CC0-1.0`, https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0)
+4. **KayKit — Dungeon Remastered 1.0** (`CC0-1.0`, https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0)
+5. **KayKit — Medieval Hexagon Pack 1.0** (`CC0-1.0`, https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0)
+6. **KayKit — Restaurant Bits 1.0** (`CC0-1.0`, https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0)
+7. **KayKit — City Builder Bits 1.0** (`CC0-1.0`, https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0)
+8. **Kenney — Starter Kits (Racing, 3D Platformer, City Builder, FPS)** (`CC0-1.0`, https://kenney.nl/assets)

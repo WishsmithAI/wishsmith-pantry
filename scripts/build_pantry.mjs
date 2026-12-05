@@ -207,7 +207,7 @@ function main() {
 
   const catalog = {
     schema: 'wishsmith.pantry_catalog/1',
-    version: '0.4.0',
+    version: '1.0.0',
     policy: 'strict-CC0-1.0-or-MIT; zero-draco; zero-quantization; <=2500-tris; grounded-y0',
     max_triangles_webgl2: 2500,
     total_assets: catalogAssets.length,
