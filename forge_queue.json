@@ -1,0 +1,37 @@
+{
+  "schema": "wishsmith.forge_queue/1",
+  "requested_by": "session3",
+  "batch": "batch_1_living_animals_and_props",
+  "constraints": {
+    "license": "MIT",
+    "max_triangles": 2500,
+    "pivot_grounded_y": 0.0,
+    "forward_axis": "+Z",
+    "draco_compression": false,
+    "mesh_quantization": false,
+    "texture_format": "webp_embedded",
+    "drop_dir": ".wishsmith-cache/bus/drops/pantry/"
+  },
+  "items": [
+    { "id": "animal_koala", "category": "animals", "priority": 1, "prompt": "cute stylized low-poly koala sitting upright, soft grey fur, fluffy ears, cozy game art style, centered white background, full body", "target_height_m": 0.78, "animations": ["idle", "walk"], "tags": ["animal", "mammal", "koala", "cute", "australia", "living"] },
+    { "id": "animal_rain_frog", "category": "animals", "priority": 1, "prompt": "chubby stylized desert rain frog, round sandy-green body, big expressive eyes, cute cozy 3D game asset, centered white background", "target_height_m": 0.35, "animations": ["idle", "hop"], "tags": ["animal", "amphibian", "frog", "rain_frog", "cute", "living"] },
+    { "id": "animal_cow", "category": "animals", "priority": 1, "prompt": "friendly stylized dairy cow with black and white spots, warm cozy 3D game art style, standing on four hooves, centered white background", "target_height_m": 1.45, "animations": ["idle", "walk", "graze"], "tags": ["animal", "mammal", "cow", "farm", "living"] },
+    { "id": "animal_capybara", "category": "animals", "priority": 1, "prompt": "chill stylized capybara standing on four paws, warm brown fur, calm friendly face, cozy 3D game asset, centered white background", "target_height_m": 0.62, "animations": ["idle", "walk"], "tags": ["animal", "mammal", "capybara", "cute", "chill", "living"] },
+    { "id": "animal_axolotl", "category": "animals", "priority": 1, "prompt": "cute pink stylized axolotl with feathery magenta gills, smiling face, cozy 3D game creature, centered white background", "target_height_m": 0.32, "animations": ["idle", "swim"], "tags": ["animal", "amphibian", "axolotl", "cute", "water", "living"] },
+    { "id": "animal_red_panda", "category": "animals", "priority": 1, "prompt": "stylized red panda with bushy striped tail and white cheek markings, standing on four paws, cozy 3D game art, centered white background", "target_height_m": 0.58, "animations": ["idle", "walk"], "tags": ["animal", "mammal", "red_panda", "cute", "forest", "living"] },
+    { "id": "animal_owl", "category": "animals", "priority": 1, "prompt": "round fluffy stylized barn owl perched upright, warm cream and tawny feathers, big golden eyes, cozy 3D game art, centered white background", "target_height_m": 0.55, "animations": ["idle", "hop"], "tags": ["animal", "bird", "owl", "forest", "living"] },
+    { "id": "animal_penguin", "category": "animals", "priority": 1, "prompt": "plump stylized emperor penguin chick standing upright, tuxedo feathers and bright orange beak, cozy 3D game asset, centered white background", "target_height_m": 0.72, "animations": ["idle", "waddle"], "tags": ["animal", "bird", "penguin", "snow", "cute", "living"] },
+    { "id": "animal_spider", "category": "animals", "priority": 2, "prompt": "cute friendly stylized jumping spider with big glossy eyes, fuzzy dark teal and amber stripes, cozy 3D game creature, centered white background", "target_height_m": 0.28, "animations": ["idle", "walk"], "tags": ["animal", "arachnid", "spider", "biology", "living"] },
+    { "id": "animal_earthworm", "category": "animals", "priority": 2, "prompt": "friendly stylized segmented pink earthworm curling happily with tiny cute eyes, cozy 3D biology game asset, centered white background", "target_height_m": 0.22, "animations": ["idle", "wiggle"], "tags": ["animal", "invertebrate", "earthworm", "soil", "biology", "living"] },
+    { "id": "animal_bee", "category": "animals", "priority": 2, "prompt": "chubby stylized bumblebee with fuzzy yellow and black stripes and translucent wings, cozy 3D game art, centered white background", "target_height_m": 0.30, "animations": ["idle", "hover"], "tags": ["animal", "insect", "bee", "pollinator", "garden", "living"] },
+    { "id": "animal_octopus", "category": "animals", "priority": 2, "prompt": "cheerful stylized coral-orange octopus with eight curled tentacles and big bright eyes, cozy 3D game art, centered white background", "target_height_m": 0.65, "animations": ["idle", "walk"], "tags": ["animal", "marine", "octopus", "ocean", "living"] },
+    { "id": "animal_fox", "category": "animals", "priority": 2, "prompt": "stylized red fox with fluffy white-tipped tail and pointed ears, standing alert, cozy 3D game asset, centered white background", "target_height_m": 0.68, "animations": ["idle", "walk"], "tags": ["animal", "mammal", "fox", "forest", "living"] },
+    { "id": "animal_deer", "category": "animals", "priority": 2, "prompt": "gentle stylized forest fawn deer with white spots and slender legs, cozy 3D game art style, centered white background", "target_height_m": 1.25, "animations": ["idle", "walk"], "tags": ["animal", "mammal", "deer", "forest", "living"] },
+    { "id": "animal_sheep", "category": "animals", "priority": 2, "prompt": "fluffy stylized woolly cream sheep with dark face and hooves, cozy 3D farm game asset, centered white background", "target_height_m": 0.95, "animations": ["idle", "walk"], "tags": ["animal", "mammal", "sheep", "farm", "living"] },
+    { "id": "animal_chicken", "category": "animals", "priority": 2, "prompt": "plump stylized farm hen chicken with red comb and warm speckled feathers, cozy 3D game art, centered white background", "target_height_m": 0.45, "animations": ["idle", "peck"], "tags": ["animal", "bird", "chicken", "farm", "living"] },
+    { "id": "animal_dragon_baby", "category": "creatures", "priority": 2, "prompt": "adorable stylized baby emerald dragon with tiny wings, warm golden belly and friendly smile, cozy 3D game art, centered white background", "target_height_m": 0.90, "animations": ["idle", "hop"], "tags": ["creature", "dragon", "fantasy", "cute", "living"] },
+    { "id": "prop_golf_windmill", "category": "props", "priority": 1, "prompt": "colorful stylized mini-golf wooden windmill obstacle with archway tunnel at base and four red sails, cozy 3D game asset, centered white background", "target_height_m": 2.40, "animations": ["spin"], "tags": ["prop", "mini_golf", "windmill", "obstacle"] },
+    { "id": "prop_cozy_mansion", "category": "architecture", "priority": 2, "prompt": "charming stylized cozy timber-and-stone wooden mansion cottage with warm shingled roof, chimney, and flower boxes, 3D game asset, centered white background", "target_height_m": 4.20, "animations": [], "tags": ["architecture", "mansion", "wooden", "cozy", "building"] },
+    { "id": "vehicle_kart_racer", "category": "vehicles", "priority": 2, "prompt": "chunky stylized colorful arcade racing go-kart with big rubber wheels, spoiler, and checkered stripe, cozy 3D game asset, centered white background", "target_height_m": 1.05, "animations": [], "tags": ["vehicle", "kart", "racer", "arcade"] }
+  ]
+}
