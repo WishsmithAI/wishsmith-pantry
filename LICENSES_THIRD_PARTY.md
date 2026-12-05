@@ -1,8 +1,8 @@
-# Third-Party 3D Asset Licenses (`v1.0.0` — 306 Assets)
+# Third-Party 3D Asset Licenses (`v1.1.0` — 377 Assets)
 
 Every 3D model distributed in `WishsmithAI/wishsmith-pantry` is strictly verified **CC0-1.0 Universal (Public Domain)** or **MIT**:
 
-1. **Quaternius — Farm Animals Pack** (`CC0-1.0`, https://quaternius.com/)
+1. **Quaternius — Farm Animals Pack, Ultimate Space Kit, Stylized Nature Pack & Furniture Pack** (`CC0-1.0`, https://quaternius.com/)
 2. **KayKit — Adventurers Character Pack 1.0** (`CC0-1.0`, https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0)
 3. **KayKit — Skeletons Character Pack 1.0** (`CC0-1.0`, https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0)
 4. **KayKit — Dungeon Remastered 1.0** (`CC0-1.0`, https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0)

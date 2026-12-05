@@ -1,9 +1,9 @@
 {
   "schema": "wishsmith.pantry_catalog/1",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "policy": "strict-CC0-1.0-or-MIT; zero-draco; zero-quantization; <=2500-tris; grounded-y0",
   "max_triangles_webgl2": 2500,
-  "total_assets": 306,
+  "total_assets": 377,
   "assets": [
     {
       "id": "animal_cow",
@@ -9893,6 +9893,2143 @@
       "license": "CC0-1.0",
       "source": "KayKit Dungeon Remastered 1.0 (CC0-1.0)",
       "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_rover_1",
+      "category": "vehicles",
+      "tags": [
+        "space",
+        "vehicle",
+        "rover",
+        "scifi",
+        "quaternius"
+      ],
+      "glb_path": "assets/vehicles/space_rover_1.glb",
+      "file": "assets/vehicles/space_rover_1.glb",
+      "thumbnail_path": "thumbnails/space_rover_1.png",
+      "bbox_m": [
+        3.917,
+        1.409,
+        4.241
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0023,
+      "allow_float": false,
+      "triangles": 2293,
+      "bytes": 82748,
+      "sha256": "e4f78b9af8e12fb3d0e15fcd26adfdab8e264a58ba126523bd5177894db0fa02",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_rover_2",
+      "category": "vehicles",
+      "tags": [
+        "space",
+        "vehicle",
+        "rover",
+        "scifi",
+        "quaternius"
+      ],
+      "glb_path": "assets/vehicles/space_rover_2.glb",
+      "file": "assets/vehicles/space_rover_2.glb",
+      "thumbnail_path": "thumbnails/space_rover_2.png",
+      "bbox_m": [
+        3.917,
+        1.412,
+        5.631
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0048,
+      "allow_float": false,
+      "triangles": 2292,
+      "bytes": 79616,
+      "sha256": "8a1b2413dcc4efb24a9e613ead2c133eaf8d842adde7dbdfd4a2cdf680c18f25",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_rover_round",
+      "category": "vehicles",
+      "tags": [
+        "space",
+        "vehicle",
+        "rover",
+        "scifi",
+        "quaternius"
+      ],
+      "glb_path": "assets/vehicles/space_rover_round.glb",
+      "file": "assets/vehicles/space_rover_round.glb",
+      "thumbnail_path": "thumbnails/space_rover_round.png",
+      "bbox_m": [
+        5.105,
+        1.512,
+        2.738
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": -0.0012,
+      "allow_float": false,
+      "triangles": 2297,
+      "bytes": 76596,
+      "sha256": "981c6bdc2fc168bd69ff06382ab0f838d59a9dea77050e25128ecee51c9ad968",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_spaceship_barbarathebee",
+      "category": "vehicles",
+      "tags": [
+        "space",
+        "vehicle",
+        "spaceship",
+        "scifi",
+        "quaternius"
+      ],
+      "glb_path": "assets/vehicles/space_spaceship_barbarathebee.glb",
+      "file": "assets/vehicles/space_spaceship_barbarathebee.glb",
+      "thumbnail_path": "thumbnails/space_spaceship_barbarathebee.png",
+      "bbox_m": [
+        2.062,
+        1.601,
+        1.391
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0022,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 89232,
+      "sha256": "a79e01a95efe0a8ea470623668fa39a145c0c292d2f0698a78c96d8c348d83b7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_spaceship_fernandotheflamingo",
+      "category": "vehicles",
+      "tags": [
+        "space",
+        "vehicle",
+        "spaceship",
+        "scifi",
+        "quaternius"
+      ],
+      "glb_path": "assets/vehicles/space_spaceship_fernandotheflamingo.glb",
+      "file": "assets/vehicles/space_spaceship_fernandotheflamingo.glb",
+      "thumbnail_path": "thumbnails/space_spaceship_fernandotheflamingo.png",
+      "bbox_m": [
+        7.052,
+        1.6,
+        5.481
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 126456,
+      "sha256": "ae4d425e640bb537e6f05c1acda26457e8261b4fa034f6f2f05b2df22d636cb4",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_spaceship_finnthefrog",
+      "category": "vehicles",
+      "tags": [
+        "space",
+        "vehicle",
+        "spaceship",
+        "scifi",
+        "quaternius"
+      ],
+      "glb_path": "assets/vehicles/space_spaceship_finnthefrog.glb",
+      "file": "assets/vehicles/space_spaceship_finnthefrog.glb",
+      "thumbnail_path": "thumbnails/space_spaceship_finnthefrog.png",
+      "bbox_m": [
+        6.084,
+        1.6,
+        2.151
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 131552,
+      "sha256": "de8b99af8c08f0d6f20c55822a109bc93cda2a6fd5eddbe9cef1b9c5c2e898c4",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_spaceship_raetheredpanda",
+      "category": "vehicles",
+      "tags": [
+        "space",
+        "vehicle",
+        "spaceship",
+        "scifi",
+        "quaternius"
+      ],
+      "glb_path": "assets/vehicles/space_spaceship_raetheredpanda.glb",
+      "file": "assets/vehicles/space_spaceship_raetheredpanda.glb",
+      "thumbnail_path": "thumbnails/space_spaceship_raetheredpanda.png",
+      "bbox_m": [
+        6.774,
+        1.6,
+        7.602
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1614,
+      "bytes": 101212,
+      "sha256": "8d48e77848f9aeb48ccdb812a7b95d38a98b8e02d0ba19949944064041dd8bb1",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_base_large",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "base_large",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_base_large.glb",
+      "file": "assets/architecture/space_env_base_large.glb",
+      "thumbnail_path": "thumbnails/space_env_base_large.png",
+      "bbox_m": [
+        8.53,
+        4.971,
+        8.53
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 99384,
+      "sha256": "15c5a163e824da12b4eb461cf11aa66606874fab749d1bae441510c3014cbd87",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_building_l",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "building_l",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_building_l.glb",
+      "file": "assets/architecture/space_env_building_l.glb",
+      "thumbnail_path": "thumbnails/space_env_building_l.png",
+      "bbox_m": [
+        7.8,
+        4.315,
+        7.796
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 82076,
+      "sha256": "0416a2d01e05d4e5f06837022bc736e11c433132e1efebea78d85de15357d9f7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_bush_1",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "bush_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_bush_1.glb",
+      "file": "assets/architecture/space_env_bush_1.glb",
+      "thumbnail_path": "thumbnails/space_env_bush_1.png",
+      "bbox_m": [
+        3.255,
+        2.477,
+        0.979
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2304,
+      "bytes": 76716,
+      "sha256": "3cb439ed47f677af881bdf1a0187bfb499eb8e6eff397e7b1b54e4c4268e8214",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_bush_2",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "bush_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_bush_2.glb",
+      "file": "assets/architecture/space_env_bush_2.glb",
+      "thumbnail_path": "thumbnails/space_env_bush_2.png",
+      "bbox_m": [
+        1.822,
+        1.598,
+        0.621
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1504,
+      "bytes": 52944,
+      "sha256": "a8e002efc7223e38b4ae2a0fa66e08e1d2a3e0b069540e7b1f9ee41cd6288046",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_connector",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "connector",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_connector.glb",
+      "file": "assets/architecture/space_env_connector.glb",
+      "thumbnail_path": "thumbnails/space_env_connector.png",
+      "bbox_m": [
+        3.368,
+        2.213,
+        2.171
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 508,
+      "bytes": 22036,
+      "sha256": "ce55e97d38f5e0d0993dc960499c25c5e7c429c3852a6e1601442e608c19c546",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_geodesicdome",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "geodesicdome",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_geodesicdome.glb",
+      "file": "assets/architecture/space_env_geodesicdome.glb",
+      "thumbnail_path": "thumbnails/space_env_geodesicdome.png",
+      "bbox_m": [
+        8.53,
+        5.281,
+        8.53
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1432,
+      "bytes": 74944,
+      "sha256": "c82c3b52a5b9453854f1499ce104590ce3dba9d280886a5e66464432893c9b5b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_grass_1",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "grass_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_grass_1.glb",
+      "file": "assets/architecture/space_env_grass_1.glb",
+      "thumbnail_path": "thumbnails/space_env_grass_1.png",
+      "bbox_m": [
+        1.27,
+        0.991,
+        0.91
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 246,
+      "bytes": 13996,
+      "sha256": "ad01e1741404e3016ca66fd9a28069d751698ae7183393bda661b7d199438c36",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_grass_2",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "grass_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_grass_2.glb",
+      "file": "assets/architecture/space_env_grass_2.glb",
+      "thumbnail_path": "thumbnails/space_env_grass_2.png",
+      "bbox_m": [
+        1.703,
+        1.403,
+        1.171
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 96,
+      "bytes": 8548,
+      "sha256": "ad8df12be1a43f6611556a2b8c3d18bdac5d0016e742029bcf4f8f7dd9b89443",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_house_cylinder",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "house_cylinder",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_house_cylinder.glb",
+      "file": "assets/architecture/space_env_house_cylinder.glb",
+      "thumbnail_path": "thumbnails/space_env_house_cylinder.png",
+      "bbox_m": [
+        5.609,
+        4.324,
+        5.609
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1166,
+      "bytes": 46728,
+      "sha256": "dda901705b55b3d32743fe613f709e950da6b9c2e9b141863f4981d32bede466",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_house_door",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "house_door",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_house_door.glb",
+      "file": "assets/architecture/space_env_house_door.glb",
+      "thumbnail_path": "thumbnails/space_env_house_door.png",
+      "bbox_m": [
+        2.029,
+        2.03,
+        0.064
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 140,
+      "bytes": 7284,
+      "sha256": "710bc5d11cbf54211e39a2d41c48bc5aa6077cf453ae8a39b0b1885b8b43797a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_house_long",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "house_long",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_house_long.glb",
+      "file": "assets/architecture/space_env_house_long.glb",
+      "thumbnail_path": "thumbnails/space_env_house_long.png",
+      "bbox_m": [
+        3.994,
+        4.306,
+        7.791
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2228,
+      "bytes": 79660,
+      "sha256": "f6a089056e8f1ecdd6ba092acc6b0889a4931df8cf68b2cb7e6c24f5a4a10dec",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_house_open",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "house_open",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_house_open.glb",
+      "file": "assets/architecture/space_env_house_open.glb",
+      "thumbnail_path": "thumbnails/space_env_house_open.png",
+      "bbox_m": [
+        3.994,
+        4,
+        3.615
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1156,
+      "bytes": 40064,
+      "sha256": "f8a524fbd420a7541388a6fb564ced0f140fcb5c313e5b53b0285a997fdbd28b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_house_single",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "house_single",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_house_single.glb",
+      "file": "assets/architecture/space_env_house_single.glb",
+      "thumbnail_path": "thumbnails/space_env_house_single.png",
+      "bbox_m": [
+        3.994,
+        4,
+        3.804
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1080,
+      "bytes": 34688,
+      "sha256": "d3ac87dd7ac2e69342f4d45b9ad5ce4166326b65952233994f4ec83b91c8d0f7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_metalsupport",
+      "category": "architecture",
+      "tags": [
+        "space",
+        "scifi",
+        "metalsupport",
+        "quaternius"
+      ],
+      "glb_path": "assets/architecture/space_env_metalsupport.glb",
+      "file": "assets/architecture/space_env_metalsupport.glb",
+      "thumbnail_path": "thumbnails/space_env_metalsupport.png",
+      "bbox_m": [
+        0.142,
+        1.201,
+        5.955
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 540,
+      "bytes": 23000,
+      "sha256": "90bf7e62c8694c083af67cf7a890723406632ad6a36bb20d013f306794e5026e",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_planet_1",
+      "category": "nature",
+      "tags": [
+        "space",
+        "scifi",
+        "planet_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/space_env_planet_1.glb",
+      "file": "assets/nature/space_env_planet_1.glb",
+      "thumbnail_path": "thumbnails/space_env_planet_1.png",
+      "bbox_m": [
+        3.792,
+        3.934,
+        3.814
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": -0.0025,
+      "allow_float": true,
+      "triangles": 2300,
+      "bytes": 61648,
+      "sha256": "e6bd2f16d6393a955692f63f5b1e8f08cec53543f9035b1313962c1e7656180b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "space_env_planet_10",
+      "category": "nature",
+      "tags": [
+        "space",
+        "scifi",
+        "planet_10",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/space_env_planet_10.glb",
+      "file": "assets/nature/space_env_planet_10.glb",
+      "thumbnail_path": "thumbnails/space_env_planet_10.png",
+      "bbox_m": [
+        5.73,
+        4.686,
+        5.733
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": true,
+      "triangles": 2300,
+      "bytes": 71216,
+      "sha256": "fbfde44bf31c72c6d06cb687782d5ca01fb10416066ca1512022d84ebd302c3a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Space Kit (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/ultimatespacekit.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_birchtree_1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "birchtree_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_birchtree_1.glb",
+      "file": "assets/nature/nat_birchtree_1.glb",
+      "thumbnail_path": "thumbnails/nat_birchtree_1.png",
+      "bbox_m": [
+        2.708,
+        5.453,
+        1.943
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 148696,
+      "sha256": "f0dbc7ee83d2edaeaa1fd96df2f825f5abbcb197930a76ccff4fa2084a603b41",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_birchtree_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "birchtree_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_birchtree_2.glb",
+      "file": "assets/nature/nat_birchtree_2.glb",
+      "thumbnail_path": "thumbnails/nat_birchtree_2.png",
+      "bbox_m": [
+        3.347,
+        7.572,
+        2.813
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0017,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 162896,
+      "sha256": "50bbf774742362f1cdce7f5110b951a364181398ac88204d40cf121da63e8de0",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_birchtree_3",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "birchtree_3",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_birchtree_3.glb",
+      "file": "assets/nature/nat_birchtree_3.glb",
+      "thumbnail_path": "thumbnails/nat_birchtree_3.png",
+      "bbox_m": [
+        3.384,
+        5.764,
+        2.23
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0.0096,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 210424,
+      "sha256": "a4e96c3a826fbdf7bbc4468bae873e6ed166295ee7a309e92406ef1ae143d9eb",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_birchtree_4",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "birchtree_4",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_birchtree_4.glb",
+      "file": "assets/nature/nat_birchtree_4.glb",
+      "thumbnail_path": "thumbnails/nat_birchtree_4.png",
+      "bbox_m": [
+        2.776,
+        4.215,
+        1.839
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 111704,
+      "sha256": "b4d7288da6f75d096cc47b325b723c22dda009de82a6d99fed1ede63312bd279",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_birchtree_5",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "birchtree_5",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_birchtree_5.glb",
+      "file": "assets/nature/nat_birchtree_5.glb",
+      "thumbnail_path": "thumbnails/nat_birchtree_5.png",
+      "bbox_m": [
+        3.582,
+        5.523,
+        3.515
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 129180,
+      "sha256": "0718c805b8b0337464c848df5b5e0f5e7d2cd6b3763a54d5b82f9de5eec89ba9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_bush",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "bush",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_bush.glb",
+      "file": "assets/nature/nat_bush.glb",
+      "thumbnail_path": "thumbnails/nat_bush.png",
+      "bbox_m": [
+        1.094,
+        0.692,
+        1.048
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 400,
+      "bytes": 29344,
+      "sha256": "b0ee274dcced6730cef78e2c7cd3eba18cba90d91ced1a9646e32826c3f4252d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_bush_flowers",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "bush_flowers",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_bush_flowers.glb",
+      "file": "assets/nature/nat_bush_flowers.glb",
+      "thumbnail_path": "thumbnails/nat_bush_flowers.png",
+      "bbox_m": [
+        1.094,
+        0.759,
+        1.111
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 478,
+      "bytes": 33712,
+      "sha256": "d3a7bd96025af36789a0bc6ee5298f123ba38c00133372d5062dfca17ae30d29",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_bush_large",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "bush_large",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_bush_large.glb",
+      "file": "assets/nature/nat_bush_large.glb",
+      "thumbnail_path": "thumbnails/nat_bush_large.png",
+      "bbox_m": [
+        1.903,
+        1.219,
+        0.724
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 276,
+      "bytes": 20648,
+      "sha256": "e2ca9570bb9752a91ca8b4b812254c9219635c557614454e71f85adf21b1b0ee",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_bush_large_flowers",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "bush_large_flowers",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_bush_large_flowers.glb",
+      "file": "assets/nature/nat_bush_large_flowers.glb",
+      "thumbnail_path": "thumbnails/nat_bush_large_flowers.png",
+      "bbox_m": [
+        1.93,
+        1.258,
+        0.762
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 402,
+      "bytes": 27124,
+      "sha256": "d3d6d4ff4ccf3fac75bb6c2094c555a5e9d4c4250c96e171d76c714da53f5cff",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_bush_small",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "bush_small",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_bush_small.glb",
+      "file": "assets/nature/nat_bush_small.glb",
+      "thumbnail_path": "thumbnails/nat_bush_small.png",
+      "bbox_m": [
+        1.903,
+        0.778,
+        0.724
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 190,
+      "bytes": 14648,
+      "sha256": "b880a384a007f667c9e54ff8435ddbf6e6783c67cd38ddf4c7fe54abe9016c02",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_bush_small_flowers",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "bush_small_flowers",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_bush_small_flowers.glb",
+      "file": "assets/nature/nat_bush_small_flowers.glb",
+      "thumbnail_path": "thumbnails/nat_bush_small_flowers.png",
+      "bbox_m": [
+        1.926,
+        0.817,
+        0.762
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 274,
+      "bytes": 19280,
+      "sha256": "1170d30d5a5ea8618710d5fe2d4802576d850e76dffb6be7d34c15a84a407aed",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_deadtree_1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "deadtree_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_deadtree_1.glb",
+      "file": "assets/nature/nat_deadtree_1.glb",
+      "thumbnail_path": "thumbnails/nat_deadtree_1.png",
+      "bbox_m": [
+        3.092,
+        6.196,
+        1.295
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 63656,
+      "sha256": "5c3f103840154ea019acfada866631c079de90e76b35b973ce66f53d4237d559",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_deadtree_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "deadtree_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_deadtree_2.glb",
+      "file": "assets/nature/nat_deadtree_2.glb",
+      "thumbnail_path": "thumbnails/nat_deadtree_2.png",
+      "bbox_m": [
+        3.416,
+        6.196,
+        1.439
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 64328,
+      "sha256": "6cdf2372afefd39652ef73e9adcc786e784c1f32f6582c51b1f044a684ed30e8",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_deadtree_3",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "deadtree_3",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_deadtree_3.glb",
+      "file": "assets/nature/nat_deadtree_3.glb",
+      "thumbnail_path": "thumbnails/nat_deadtree_3.png",
+      "bbox_m": [
+        4.214,
+        4.958,
+        1.697
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2299,
+      "bytes": 63428,
+      "sha256": "3cb8aa9142b93c6d9e5f502d4733f6b1d17cae4458465989bc9ee41a6732cca5",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_deadtree_4",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "deadtree_4",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_deadtree_4.glb",
+      "file": "assets/nature/nat_deadtree_4.glb",
+      "thumbnail_path": "thumbnails/nat_deadtree_4.png",
+      "bbox_m": [
+        4.85,
+        4.61,
+        1.669
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 62020,
+      "sha256": "bb23a12db0e93fbc0e86b1234d961361d6550d43d6f4deb2069fe861fd5dc5ca",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_deadtree_5",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "deadtree_5",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_deadtree_5.glb",
+      "file": "assets/nature/nat_deadtree_5.glb",
+      "thumbnail_path": "thumbnails/nat_deadtree_5.png",
+      "bbox_m": [
+        1.441,
+        2.604,
+        1.534
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1360,
+      "bytes": 35896,
+      "sha256": "3d4e3d29892262e9da5dc7ac8c7c98eb3616f93e4c7121d346149f94bd1baf14",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_flower_1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "flower_1",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_flower_1.glb",
+      "file": "assets/nature/nat_flower_1.glb",
+      "thumbnail_path": "thumbnails/nat_flower_1.png",
+      "bbox_m": [
+        0.268,
+        0.489,
+        0.204
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 162,
+      "bytes": 7448,
+      "sha256": "1b2dc16edb7ebad65c324963ce370f317913d924240eaed73f599085deb7ba0a",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_flower_1_clump",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "flower_1_clump",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_flower_1_clump.glb",
+      "file": "assets/nature/nat_flower_1_clump.glb",
+      "thumbnail_path": "thumbnails/nat_flower_1_clump.png",
+      "bbox_m": [
+        0.471,
+        0.671,
+        0.435
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 620,
+      "bytes": 24704,
+      "sha256": "c0f6151e3291704b781b63b79f02b64836613a2d8994a72c0a0a301a98ee65a2",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_flower_2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "flower_2",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_flower_2.glb",
+      "file": "assets/nature/nat_flower_2.glb",
+      "thumbnail_path": "thumbnails/nat_flower_2.png",
+      "bbox_m": [
+        0.239,
+        0.361,
+        0.247
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 34,
+      "bytes": 2252,
+      "sha256": "89b62bca7d9e454a497bc765bea9b3ff8c395db67c6a1735ef289cd7c4c1ce86",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_flower_2_clump",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "flower_2_clump",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_flower_2_clump.glb",
+      "file": "assets/nature/nat_flower_2_clump.glb",
+      "thumbnail_path": "thumbnails/nat_flower_2_clump.png",
+      "bbox_m": [
+        0.426,
+        0.451,
+        0.373
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 136,
+      "bytes": 5080,
+      "sha256": "b3c7d00a9d59f5655af385ab2ace2729f699f8ead86471d05139918911366fe1",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_flower_3_clump",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "flower_3_clump",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_flower_3_clump.glb",
+      "file": "assets/nature/nat_flower_3_clump.glb",
+      "thumbnail_path": "thumbnails/nat_flower_3_clump.png",
+      "bbox_m": [
+        0.426,
+        0.451,
+        0.373
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 136,
+      "bytes": 5080,
+      "sha256": "c9406489173a4d5626ecb4c139a93f499d2024b1413cfd1717707c3d103d0b21",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_flower_4_clump",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "flower_4_clump",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_flower_4_clump.glb",
+      "file": "assets/nature/nat_flower_4_clump.glb",
+      "thumbnail_path": "thumbnails/nat_flower_4_clump.png",
+      "bbox_m": [
+        0.426,
+        0.451,
+        0.373
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 136,
+      "bytes": 5080,
+      "sha256": "3410f3a876f724752e5eeca3cfe90d20990167f0f66450427521bdee90c26f06",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_flower_5_clump",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "flower_5_clump",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_flower_5_clump.glb",
+      "file": "assets/nature/nat_flower_5_clump.glb",
+      "thumbnail_path": "thumbnails/nat_flower_5_clump.png",
+      "bbox_m": [
+        0.426,
+        0.451,
+        0.373
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 136,
+      "bytes": 5080,
+      "sha256": "c78f30a3ce2141c058ce59be521781706476a18fd47968ea58931fd8d7c7f37d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_grass_large",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "grass_large",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_grass_large.glb",
+      "file": "assets/nature/nat_grass_large.glb",
+      "thumbnail_path": "thumbnails/nat_grass_large.png",
+      "bbox_m": [
+        0.708,
+        0.485,
+        0.498
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 108,
+      "bytes": 5104,
+      "sha256": "6d3fe7543de7e57b91229371a716bb00aeac164a3b2d3824458aff4a72290080",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "nat_grass_large_extruded",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "forest",
+        "garden",
+        "grass_large_extruded",
+        "quaternius"
+      ],
+      "glb_path": "assets/nature/nat_grass_large_extruded.glb",
+      "file": "assets/nature/nat_grass_large_extruded.glb",
+      "thumbnail_path": "thumbnails/nat_grass_large_extruded.png",
+      "bbox_m": [
+        0.745,
+        0.509,
+        0.497
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 516,
+      "bytes": 27856,
+      "sha256": "ee5727628d3c95d22baae0fb0869375ddff3fdaa49a0e6ec9558bc68cf6a6ec4",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Stylized Nature Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/packs/stylizednaturepack.html",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_bed",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "bed",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_bed.glb",
+      "file": "assets/furniture/furn_q_bed.glb",
+      "thumbnail_path": "thumbnails/furn_q_bed.png",
+      "bbox_m": [
+        1.43,
+        0.49,
+        0.89
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 528,
+      "bytes": 28940,
+      "sha256": "676fd4cb812a99a637aa5b4b48bb9cd734e0f8d06722d0358ffacbe437c6b660",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_bedking",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "bedking",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_bedking.glb",
+      "file": "assets/furniture/furn_q_bedking.glb",
+      "thumbnail_path": "thumbnails/furn_q_bedking.png",
+      "bbox_m": [
+        1.43,
+        0.49,
+        1.354
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 700,
+      "bytes": 37004,
+      "sha256": "4060f7a026ff4b41b79b3f6c64810c9b1d9451e86e34e1dfe5e02e04aaa9e5ce",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_bookcase",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "bookcase",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_bookcase.glb",
+      "file": "assets/furniture/furn_q_bookcase.glb",
+      "thumbnail_path": "thumbnails/furn_q_bookcase.png",
+      "bbox_m": [
+        0.452,
+        1.534,
+        0.758
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 280,
+      "bytes": 13644,
+      "sha256": "5396792435b61783f3bdfadfa200eb7cf250e11bf1c44ee0300d4a70e8f154ac",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_bookcasebooks",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "bookcasebooks",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_bookcasebooks.glb",
+      "file": "assets/furniture/furn_q_bookcasebooks.glb",
+      "thumbnail_path": "thumbnails/furn_q_bookcasebooks.png",
+      "bbox_m": [
+        0.452,
+        1.534,
+        0.758
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1456,
+      "bytes": 73424,
+      "sha256": "f449dc9ebf72b47fbe241c2dc1bdad8131d6a232800e8006757e8545fd8a73bc",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_bookcaselarge",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "bookcaselarge",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_bookcaselarge.glb",
+      "file": "assets/furniture/furn_q_bookcaselarge.glb",
+      "thumbnail_path": "thumbnails/furn_q_bookcaselarge.png",
+      "bbox_m": [
+        0.452,
+        1.534,
+        1.571
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 280,
+      "bytes": 13648,
+      "sha256": "a0d822a7af206c33a6aed7451509f7d997472284ee0e5fcc2b85f53a7f6d5fd2",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_bookcaselargebooks",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "bookcaselargebooks",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_bookcaselargebooks.glb",
+      "file": "assets/furniture/furn_q_bookcaselargebooks.glb",
+      "thumbnail_path": "thumbnails/furn_q_bookcaselargebooks.png",
+      "bbox_m": [
+        0.452,
+        1.534,
+        1.571
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2300,
+      "bytes": 112724,
+      "sha256": "996dffc0fd977cd4942c0c72f1bd2c9758f18b60d19fcf951e73460c138be9b7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_chair",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "chair",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_chair.glb",
+      "file": "assets/furniture/furn_q_chair.glb",
+      "thumbnail_path": "thumbnails/furn_q_chair.png",
+      "bbox_m": [
+        0.438,
+        0.991,
+        0.433
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 216,
+      "bytes": 10468,
+      "sha256": "cd103686c7483dee9feeda4ad86e413ecca7442b525fc2f4e7da6a6b88af0e2b",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_chaircushioned",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "chaircushioned",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_chaircushioned.glb",
+      "file": "assets/furniture/furn_q_chaircushioned.glb",
+      "thumbnail_path": "thumbnails/furn_q_chaircushioned.png",
+      "bbox_m": [
+        0.438,
+        1.054,
+        0.433
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 256,
+      "bytes": 12940,
+      "sha256": "454f2ecb43621bb3192e799e93b3ae1b7ccffa4371e015760698a3d421e652a1",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_chairhandle",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "chairhandle",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_chairhandle.glb",
+      "file": "assets/furniture/furn_q_chairhandle.glb",
+      "thumbnail_path": "thumbnails/furn_q_chairhandle.png",
+      "bbox_m": [
+        0.438,
+        0.694,
+        0.433
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 260,
+      "bytes": 12180,
+      "sha256": "1540a90701e4f5410241c26af18356919fae778d8dfa601f95e3c5b8346405a5",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_closet",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "closet",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_closet.glb",
+      "file": "assets/furniture/furn_q_closet.glb",
+      "thumbnail_path": "thumbnails/furn_q_closet.png",
+      "bbox_m": [
+        0.353,
+        1.482,
+        0.66
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 208,
+      "bytes": 11584,
+      "sha256": "bc39897adea4f23632a94b56e6d7082edab3340ff630277e71fec63335e1575f",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_closet2",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "closet2",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_closet2.glb",
+      "file": "assets/furniture/furn_q_closet2.glb",
+      "thumbnail_path": "thumbnails/furn_q_closet2.png",
+      "bbox_m": [
+        0.475,
+        0.996,
+        0.69
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 516,
+      "bytes": 23124,
+      "sha256": "07905c3cb07e978e64238992ff9aeacbe45198f0755171afec2a837c43b40891",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_coffeetable",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "coffeetable",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_coffeetable.glb",
+      "file": "assets/furniture/furn_q_coffeetable.glb",
+      "thumbnail_path": "thumbnails/furn_q_coffeetable.png",
+      "bbox_m": [
+        0.589,
+        0.28,
+        1.016
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 144,
+      "bytes": 8024,
+      "sha256": "51a7c4d5123e17304a7f26f68ec75dac0b479a1ae0fc4e92ce4bb51a4d241dce",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_coffeetable2",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "coffeetable2",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_coffeetable2.glb",
+      "file": "assets/furniture/furn_q_coffeetable2.glb",
+      "thumbnail_path": "thumbnails/furn_q_coffeetable2.png",
+      "bbox_m": [
+        0.589,
+        0.335,
+        1.016
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 192,
+      "bytes": 9752,
+      "sha256": "dbee7365be9011c8627d3def39b4886bf6cac45615a5449b3a0f82484a8e35bd",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_lamp",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "lamp",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_lamp.glb",
+      "file": "assets/furniture/furn_q_lamp.glb",
+      "thumbnail_path": "thumbnails/furn_q_lamp.png",
+      "bbox_m": [
+        0.231,
+        1.038,
+        0.245
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 108,
+      "bytes": 6692,
+      "sha256": "65277c9dbcdaeabc0e185f16acc272f2e3aacdc716d69f40e3dc84faf2aa8d70",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_lamp2",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "lamp2",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_lamp2.glb",
+      "file": "assets/furniture/furn_q_lamp2.glb",
+      "thumbnail_path": "thumbnails/furn_q_lamp2.png",
+      "bbox_m": [
+        0.231,
+        1.038,
+        0.245
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 108,
+      "bytes": 6692,
+      "sha256": "65277c9dbcdaeabc0e185f16acc272f2e3aacdc716d69f40e3dc84faf2aa8d70",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_plant",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "plant",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_plant.glb",
+      "file": "assets/furniture/furn_q_plant.glb",
+      "thumbnail_path": "thumbnails/furn_q_plant.png",
+      "bbox_m": [
+        0.147,
+        0.303,
+        0.347
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 264,
+      "bytes": 15612,
+      "sha256": "536ebbb687e5c39eb143523c760994fc426339e5f7e35e94eb0695077e907648",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_sofa",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "sofa",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_sofa.glb",
+      "file": "assets/furniture/furn_q_sofa.glb",
+      "thumbnail_path": "thumbnails/furn_q_sofa.png",
+      "bbox_m": [
+        0.737,
+        0.628,
+        0.835
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 240,
+      "bytes": 12600,
+      "sha256": "cc30a51dea8a1d0af4aa7f37ea34c70c6b23823421f1e50ed6ad95c6f59f8ae9",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_sofadouble",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "sofadouble",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_sofadouble.glb",
+      "file": "assets/furniture/furn_q_sofadouble.glb",
+      "thumbnail_path": "thumbnails/furn_q_sofadouble.png",
+      "bbox_m": [
+        0.737,
+        0.628,
+        1.364
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 344,
+      "bytes": 18224,
+      "sha256": "94fea442a49637b1bdd6aab0b164c0d147934fd0532f30e7bb45b7dcdcc49b00",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_sofalong",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "sofalong",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_sofalong.glb",
+      "file": "assets/furniture/furn_q_sofalong.glb",
+      "thumbnail_path": "thumbnails/furn_q_sofalong.png",
+      "bbox_m": [
+        1.365,
+        0.628,
+        1.364
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 408,
+      "bytes": 20356,
+      "sha256": "6acf148016a891f28a669a2f2506a861b90f22698285bcbce654ace5f21ce656",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_stool",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "stool",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_stool.glb",
+      "file": "assets/furniture/furn_q_stool.glb",
+      "thumbnail_path": "thumbnails/furn_q_stool.png",
+      "bbox_m": [
+        0.366,
+        0.546,
+        0.361
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 224,
+      "bytes": 11572,
+      "sha256": "d27b6c5cf9048b755fc9258696d00f2387e55033cbad916dcfea9f573162c3b6",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_table",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "table",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_table.glb",
+      "file": "assets/furniture/furn_q_table.glb",
+      "thumbnail_path": "thumbnails/furn_q_table.png",
+      "bbox_m": [
+        1.106,
+        0.623,
+        1.016
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 144,
+      "bytes": 8012,
+      "sha256": "ed07e36d4c6c8bfd05713e164968655b2aa1dc5a42e63972f05ab3b9ef38d40d",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_vase",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "vase",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_vase.glb",
+      "file": "assets/furniture/furn_q_vase.glb",
+      "thumbnail_path": "thumbnails/furn_q_vase.png",
+      "bbox_m": [
+        0.229,
+        0.314,
+        0.229
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 204,
+      "bytes": 11620,
+      "sha256": "d891bcf0f97082443c199e93b92f8577c2244565bd4630cdb062ebcb0a6092e7",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
+      "pantry_check_ok": true
+    },
+    {
+      "id": "furn_q_vase2",
+      "category": "furniture",
+      "tags": [
+        "furniture",
+        "cozy",
+        "indoor",
+        "room",
+        "vase2",
+        "quaternius"
+      ],
+      "glb_path": "assets/furniture/furn_q_vase2.glb",
+      "file": "assets/furniture/furn_q_vase2.glb",
+      "thumbnail_path": "thumbnails/furn_q_vase2.png",
+      "bbox_m": [
+        0.168,
+        0.306,
+        0.168
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 204,
+      "bytes": 11620,
+      "sha256": "9dfcb868ff5a67bbf91a0df347711705c08c7c222fd005fe4204191ad652eb66",
+      "animations": [],
+      "license": "CC0-1.0",
+      "source": "Quaternius Furniture Pack (CC0-1.0)",
+      "source_url": "https://quaternius.com/",
       "pantry_check_ok": true
     }
   ]

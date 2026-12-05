@@ -1,5 +1,9 @@
 # Changelog — Wishsmith Pantry
 
+## v1.1.0 (2026-12-05)
+- Expanded to **377 / 377 Verified CC0-1.0 `.glb` Assets** (`PANTRY_CHECK ok assets=377 total_tris=335548`, 0 findings).
+- Added **71 Quaternius CC0-1.0 models**: Ultimate Space Kit (spaceships, rovers, geodesic dome, planets), Stylized Nature Pack (birch trees, flower bushes, grass), and Furniture Pack (sofas, bookcases, beds, lamps, tables, plants).
+
 ## v1.0.1 (2026-12-05)
 - Added automated Colab GPU Forge drop ingestor (`scripts/ingest_forge_drops.mjs`) for MIT `TRELLIS.2` + `UniRig` `.glb` drops.
 - Added GitHub Actions CI workflow (`.github/workflows/ci.yml`), `CONTRIBUTING.md`, and `SECURITY.md`.
