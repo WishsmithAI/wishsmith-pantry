@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const PANTRY_ROOT = resolve(__dirname, '..');
 const RAW_DIR = join(PANTRY_ROOT, 'raw');
-const DOUBT_KIT_PANTRY = 'C:\\Users\\chand\\.gemini\\antigravity\\worktrees\\bramble_isles\\wishsmith_ai_discovery\\wishsmith-doubt-kit\\assets\\pantry\\models';
+const DOUBT_KIT_PANTRY = process.env.WISHSMITH_STARTER_PANTRY || '';
 
 mkdirSync(RAW_DIR, { recursive: true });
 

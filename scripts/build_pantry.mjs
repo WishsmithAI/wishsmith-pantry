@@ -18,8 +18,8 @@ const ROOT = resolve(__dirname, '..');
 const RAW_DIR = join(ROOT, 'raw');
 const ASSETS_DIR = join(ROOT, 'assets');
 const THUMBS_DIR = join(ROOT, 'thumbnails');
-const BLENDER = process.env.BLENDER_BIN || 'C:\\Program Files\\Blender Foundation\\Blender 5.2\\blender.exe';
-const WISHSMITH_CLI = 'C:\\Users\\chand\\.gemini\\antigravity\\worktrees\\bramble_isles\\wishsmith_ai_discovery\\wishsmith-doubt-kit\\bin\\wishsmith.mjs';
+const BLENDER = process.env.BLENDER_BIN || 'blender';
+const WISHSMITH_CLI = process.env.WISHSMITH_CLI || '';
 
 function inspectGlbDetailed(filePath) {
   const buf = readFileSync(filePath);
@@ -140,9 +140,10 @@ function buildCatalogHtml(catalog) {
 }
 
 function main() {
-  const sourcesPath = join(RAW_DIR, 'batch1_sources.json');
+  const allPath = join(RAW_DIR, 'all_sources.json');
+  const sourcesPath = existsSync(allPath) ? allPath : join(RAW_DIR, 'batch1_sources.json');
   if (!existsSync(sourcesPath)) {
-    throw new Error('Run scripts/fetch_cc0_batch1.mjs first!');
+    throw new Error('Run scripts/fetch_cc0_batch1.mjs or fetch_cc0_batch2.mjs first!');
   }
   const sources = JSON.parse(readFileSync(sourcesPath, 'utf8'));
   const catalogAssets = [];
@@ -206,7 +207,7 @@ function main() {
 
   const catalog = {
     schema: 'wishsmith.pantry_catalog/1',
-    version: '0.1.0',
+    version: '0.2.0',
     policy: 'strict-CC0-1.0-or-MIT; zero-draco; zero-quantization; <=2500-tris; grounded-y0',
     max_triangles_webgl2: 2500,
     total_assets: catalogAssets.length,
@@ -215,12 +216,15 @@ function main() {
 
   writeFileSync(join(ROOT, 'catalog.json'), JSON.stringify(catalog, null, 2));
   writeFileSync(join(ROOT, 'CATALOG.html'), buildCatalogHtml(catalog));
-  console.log(`\nWrote catalog.json & CATALOG.html (${catalogAssets.length} assets). Running wishsmith pantry-check...`);
+  console.log(`\nWrote catalog.json & CATALOG.html (${catalogAssets.length} assets).`);
 
-  const qa = spawnSync('node', [WISHSMITH_CLI, 'pantry-check', ROOT], { encoding: 'utf8' });
-  console.log(qa.stdout || '');
-  if (qa.stderr) console.error(qa.stderr);
-  process.exit(qa.status ?? 0);
+  if (WISHSMITH_CLI && existsSync(WISHSMITH_CLI)) {
+    console.log('Running wishsmith pantry-check...');
+    const qa = spawnSync('node', [WISHSMITH_CLI, 'pantry-check', ROOT], { encoding: 'utf8' });
+    console.log(qa.stdout || '');
+    if (qa.stderr) console.error(qa.stderr);
+    process.exit(qa.status ?? 0);
+  }
 }
 
 main();
