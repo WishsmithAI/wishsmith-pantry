@@ -1,5 +1,9 @@
 # Changelog — Wishsmith Pantry
 
+## v1.3.0 (2026-12-05)
+- **Colab GPU 3D Animal Forge Batch 1 Integrated: 523 / 523 Verified CC0-1.0 & MIT `.glb` Assets** (`PANTRY_CHECK ok assets=523 total_tris=501698`, 0 findings).
+- Added **20 MIT-licensed PBR living animals & hero props** (`animal_koala`, `animal_rain_frog`, `animal_capybara`, `animal_axolotl`, `animal_red_panda`, `animal_owl`, `animal_penguin`, `animal_spider`, `animal_earthworm`, `animal_bee`, `animal_octopus`, `animal_fox`, `animal_deer`, `animal_chicken`, `animal_dragon_baby`, `animal_cow_pbr`, `animal_sheep_pbr`, `prop_golf_windmill`, `prop_cozy_mansion`, `vehicle_kart_racer`) with 512×512 Cycles UV WebP textures & studio PNG thumbnails.
+
 ## v1.2.0 (2026-12-05)
 - **500+ Milestone Surpassed: 503 / 503 Verified CC0-1.0 `.glb` Assets** (`PANTRY_CHECK ok assets=503 total_tris=461041`, 0 findings).
 - Added **126 CC0-1.0 models**: Quaternius Street Pack (24), Quaternius Stylized Nature Megakit (60 — Cherry Blossoms, Giant Pines, Mushrooms, Clovers, Ferns, Wheat, Flowers), and KayKit Dungeon Walls/Doorways/Arches/Weapons (42).
