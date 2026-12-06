@@ -1,10 +1,11 @@
-# Wishsmith Pantry (`WishsmithAI/wishsmith-pantry` `v2.2.0`)
+# Wishsmith Pantry (`WishsmithAI/wishsmith-pantry` `v2.3.0`)
 
 **Open-Source Dual-Physics Smart GLB Asset & Material Library for AI Game Agents, Godot 4.4+, and WebGL2** — **643 Verified `.glb` Models** (`503 CC0-1.0` + `140 MIT Forged PBR` including **20 upright rigged & animated Batch 7 creatures, heroes & interactive props**), **16 CC0-1.0 1K PBR Materials** (Godot 4.4 `.tres` presets), **3 CC0-1.0 1K Sky/Studio HDRIs**, **8 HTTP Range-206 CDN Binary Packs (`pantry_pack_01..08.bin`)**, an **Interactive 360° 3D + Animation Clip Studio**, a **Range-206 CLI Streamer**, and a **Lean 4-Tool Stdio MCP Server**.
 
 **Browse & Inspect All 643 Models in 360° 3D + AR:** https://wishsmithai.github.io/wishsmith-pantry/
 
-## Hard Engineering Guarantees (`v2.2.0` — `PANTRY_CHECK ok assets=643`)
+## Hard Engineering Guarantees (`v2.3.0` — `PANTRY_CHECK ok assets=643`)
+- **Binary-Verified GLB Clip Truth (`scripts/audit_glb_clips.mjs`):** All `643/643` catalog entries are binary-audited directly against embedded glTF `animations[]` & `skins[]` (`37` truly animated models, `36` rigged skeletons, `0` optimistic static clip mismatches).
 - **Dual-Physics Smart GLBs (`wishsmith.smart_glb/1`):** All 643 `.glb`s carry non-required `KHR_physics_rigid_bodies` + `OMI_physics_body` extensions and `asset.extras.wishsmith` metadata (`aabb_m`, `sockets`, `animations`, `rigged`, `juice`, `provenance`).
 - **Batch 7 Living Rigged & Animated Pack (20/20 Godot 4.4.1 & 4.7.2 Verified):** Smooth-skin `Skeleton3D` + baked `AnimationPlayer` clips (`idle`, `walk`, `run`, `jump`, `wave`, `activate`) across 8 animals (`anim_koala_cute`, `anim_dairy_cow`, `anim_rain_frog`, `anim_friendly_spider`, `anim_red_panda`, `anim_baby_trex`, `anim_penguin_waddle`, `anim_earthworm_buddy`), 6 heroes, and 6 animated props.
 - **Zero Draco / Zero Quantization:** 100% natively compatible with **Godot 4.4.1 `GLTFDocument`** (`EXT_texture_webp` `tex.source` compatibility verified across all 643 `.glb`s) and opt-in **Godot 4.7.2**.
@@ -17,6 +18,7 @@
 # Self-test the 4-tool MCP server, Range-206 CLI streamer & provenance gate
 npm run verify
 npm run verify-v220
+npm run audit-clips
 
 # Rebuild CATALOG.html + index.html
 npm run catalog

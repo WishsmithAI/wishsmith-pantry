@@ -1,5 +1,9 @@
 # Changelog — Wishsmith Pantry
 
+## v2.3.0 (2026-12-06)
+- **Embedded GLB Clip Truth Audit (`scripts/audit_glb_clips.mjs`, `clip_audit_report.json`):** Inspected every binary `.glb` JSON chunk across all `643` Pantry assets, synced exact `gltf.animations[].name` lists (`embedded_animations` + `animations`) and `rigged` (`gltf.skins`) ground truth into `catalog.json` (`37` truly animated, `36` rigged, `94` optimistic static-asset clip entries cleared -> `0` mismatches).
+- **Updated Interactive Catalog (`CATALOG.html` / `index.html`):** `Animated Only (Batch 7)` filter and clip switcher now reflect 100% real binary-verified GLB animation clips.
+
 ## v2.2.0 (2026-12-06)
 - **Live 3D Animation & Range-206 Studio (`CATALOG.html` + `index.html`):** Added `Animated Only (Batch 7)` catalog filter, interactive animation clip selector + Play/Pause toggle inside the 3D `<model-viewer>` inspector modal, `KHR + OMI Dual-Physics Smart GLB` + `Range-206 Pack [bytes=...]` badges, and a 1-click `Copy Range-206 Fetch` JS generator across all `643` assets (`packs/pack_manifest.json`).
 - **Range-206 CLI Streamer (`bin/pantry-cli.mjs`):** Added `range <asset_id>` and `stream <asset_id> [out.glb]` commands slicing exact byte offsets from `packs/pantry_pack_01..08.bin` with `glTF` header & SHA-256 validation.
