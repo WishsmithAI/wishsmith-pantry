@@ -1,5 +1,10 @@
 # Changelog — Wishsmith Pantry
 
+## v2.2.0 (2026-12-06)
+- **Live 3D Animation & Range-206 Studio (`CATALOG.html` + `index.html`):** Added `Animated Only (Batch 7)` catalog filter, interactive animation clip selector + Play/Pause toggle inside the 3D `<model-viewer>` inspector modal, `KHR + OMI Dual-Physics Smart GLB` + `Range-206 Pack [bytes=...]` badges, and a 1-click `Copy Range-206 Fetch` JS generator across all `643` assets (`packs/pack_manifest.json`).
+- **Range-206 CLI Streamer (`bin/pantry-cli.mjs`):** Added `range <asset_id>` and `stream <asset_id> [out.glb]` commands slicing exact byte offsets from `packs/pantry_pack_01..08.bin` with `glTF` header & SHA-256 validation.
+- **4-Tool MCP `range_descriptor` Enrichment (`bin/pantry-mcp.mjs`):** Preserved the lean 4-tool MCP budget while enriching `get_asset_spec` with `range_descriptor` (`pack_file`, `byte_start`, `byte_end`, `byte_length`, `range_header`, `sha256`, `raw_url`), verified via `scripts/verify_pantry_v220.mjs`.
+
 ## v2.1.1 (2026-12-06)
 - **Godot 4.4.1 & 4.7.2 `OMI_physics_body` Collider Fix (`643/643`):** Added `collider: { shape: 0 }` inside `OMI_physics_body` across all 643 Smart GLBs so Godot's `GLTFDocument` automatically creates `CollisionShape3D (BoxShape3D)` children inside `StaticBody3D` (`FC-RT-COLLIDER` = 0 errors), and updated `scripts/verify_godot_glbs.mjs` to enforce `collider_errors=0`.
 

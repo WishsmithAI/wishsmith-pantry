@@ -14,11 +14,36 @@ import { fileURLToPath } from 'node:url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 const CATALOG_PATH = join(ROOT, 'catalog.json');
+const PACK_MANIFEST_PATH = join(ROOT, 'packs', 'pack_manifest.json');
 const FORGE_QUEUE_PATH = join(ROOT, 'forge_queue.json');
+const RAW_PACKS_BASE_URL = 'https://raw.githubusercontent.com/WishsmithAI/wishsmith-pantry/main/packs/';
 
 function loadCatalog() {
   if (!existsSync(CATALOG_PATH)) return { schema: 'wishsmith.pantry_catalog/1', version: '0.1.0', assets: [] };
   return JSON.parse(readFileSync(CATALOG_PATH, 'utf8'));
+}
+
+function loadPackManifest() {
+  if (!existsSync(PACK_MANIFEST_PATH)) return { assets: {} };
+  return JSON.parse(readFileSync(PACK_MANIFEST_PATH, 'utf8'));
+}
+
+function buildRangeDescriptor(id, manifest) {
+  const entry = manifest?.assets?.[id];
+  if (!entry || typeof entry.pack !== 'string') return null;
+  const byteStart = Number(entry.byte_offset);
+  const byteLength = Number(entry.byte_length);
+  if (!Number.isFinite(byteStart) || !Number.isFinite(byteLength) || byteLength <= 0) return null;
+  const byteEnd = byteStart + byteLength - 1;
+  return {
+    pack_file: entry.pack,
+    byte_start: byteStart,
+    byte_end: byteEnd,
+    byte_length: byteLength,
+    range_header: `bytes=${byteStart}-${byteEnd}`,
+    sha256: entry.sha256,
+    raw_url: `${RAW_PACKS_BASE_URL}${entry.pack}`,
+  };
 }
 
 const TOOLS = [
@@ -38,7 +63,7 @@ const TOOLS = [
   },
   {
     name: 'get_asset_spec',
-    description: 'Get full wishsmith.pantry_catalog/1 metadata for a specific asset ID, including bbox_m, pivot_grounded_y, animations, glb_path, and sha256.',
+    description: 'Get full wishsmith.pantry_catalog/1 metadata for a specific asset ID, including bbox_m, pivot_grounded_y, animations, glb_path, sha256, and HTTP Range-206 range_descriptor when packed.',
     inputSchema: {
       type: 'object',
       required: ['id'],
@@ -96,7 +121,10 @@ function handleToolCall(name, args = {}) {
   if (name === 'get_asset_spec') {
     const found = assets.find((a) => a.id === args.id);
     if (!found) return { ok: false, error: `Asset '${args.id}' not found in catalog.json` };
-    return { ok: true, asset: found };
+    const rangeDescriptor = buildRangeDescriptor(args.id, loadPackManifest());
+    const out = { ok: true, asset: found };
+    if (rangeDescriptor) out.range_descriptor = rangeDescriptor;
+    return out;
   }
 
   if (name === 'list_categories') {

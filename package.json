@@ -1,7 +1,7 @@
 {
   "name": "@wishsmith/pantry",
-  "version": "2.1.1",
-  "description": "643 verified CC0-1.0 & MIT Dual-Physics Smart GLB 3D game assets, 16 CC0 PBR materials, 3 HDRIs, 8 HTTP Range-206 CDN packs, and 4-tool stdio MCP server.",
+  "version": "2.2.0",
+  "description": "643 verified CC0-1.0 & MIT Dual-Physics Smart GLB 3D game assets, 16 CC0 PBR materials, 3 HDRIs, 8 HTTP Range-206 CDN packs, Live 3D Animation Studio, Range-206 CLI Streamer, and 4-tool stdio MCP server.",
   "license": "MIT",
   "type": "module",
   "bin": {
@@ -14,7 +14,8 @@
     "verify-packs": "node scripts/build_pantry_packs.mjs --verify",
     "provenance": "node scripts/provenance_check.mjs",
     "mcp:test": "node bin/pantry-mcp.mjs --self-test",
-    "verify": "node bin/pantry-mcp.mjs --self-test && node scripts/provenance_check.mjs"
+    "verify-v220": "node scripts/verify_pantry_v220.mjs",
+    "verify": "node bin/pantry-mcp.mjs --self-test && node scripts/verify_pantry_v220.mjs && node scripts/provenance_check.mjs"
   },
   "keywords": [
     "wishsmith",

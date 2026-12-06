@@ -15,6 +15,17 @@ const ROOT = resolve(__dirname, '..');
 const catalog = JSON.parse(readFileSync(join(ROOT, 'catalog.json'), 'utf8'));
 const matPath = join(ROOT, 'materials.json');
 const matData = existsSync(matPath) ? JSON.parse(readFileSync(matPath, 'utf8')) : { materials: [], hdris: [] };
+const packManifestPath = join(ROOT, 'packs', 'pack_manifest.json');
+const packManifest = existsSync(packManifestPath) ? JSON.parse(readFileSync(packManifestPath, 'utf8')) : { assets: {} };
+const rangeMap = {};
+for (const [id, info] of Object.entries(packManifest.assets || {})) {
+  rangeMap[id] = {
+    pack: info.pack,
+    offset: info.byte_offset ?? info.offset,
+    bytes: info.byte_length ?? info.bytes,
+    sha256: info.sha256
+  };
+}
 
 const html = `<!doctype html>
 <html lang="en">
@@ -34,8 +45,11 @@ const html = `<!doctype html>
     .pill { font-size:12px; font-weight:700; padding:6px 12px; border-radius:999px; background:rgba(34,197,94,0.16); color:var(--ok); border:1px solid rgba(34,197,94,0.35); }
     .pill.mit { background:rgba(192,132,252,0.16); color:var(--mit); border-color:rgba(192,132,252,0.35); }
     .controls { max-width:1360px; margin:0 auto 14px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
-    input, select { background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:10px; padding:10px 14px; font-size:14px; }
-    input { flex:1; min-width:260px; }
+    input[type="search"], select { background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:10px; padding:10px 14px; font-size:14px; }
+    input[type="search"] { flex:1; min-width:260px; }
+    .anim-toggle { display:inline-flex; align-items:center; gap:8px; background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:10px; padding:10px 14px; font-size:14px; cursor:pointer; user-select:none; white-space:nowrap; }
+    .anim-toggle:has(input:checked) { border-color:var(--accent); color:var(--accent); background:rgba(56,189,248,0.12); }
+    .anim-toggle input { width:16px; height:16px; accent-color:var(--accent); cursor:pointer; }
     .tabs { max-width:1360px; margin:0 auto 20px; display:flex; flex-wrap:wrap; gap:8px; }
     .tab { background:var(--card); color:var(--muted); border:1px solid var(--border); border-radius:999px; padding:6px 13px; font-size:12px; font-weight:700; cursor:pointer; }
     .tab.active, .tab:hover { background:rgba(56,189,248,0.18); color:var(--accent); border-color:var(--accent); }
@@ -60,6 +74,11 @@ const html = `<!doctype html>
     model-viewer { width:100%; height:100%; min-height:380px; --poster-color:transparent; }
     .info-pane { padding:20px; display:flex; flex-direction:column; gap:12px; }
     .info-pane h2 { font-size:20px; color:var(--gold); word-break:break-all; }
+    .m-badges { display:flex; flex-wrap:wrap; gap:6px; }
+    .m-badge { font-size:11px; font-weight:700; padding:4px 9px; border-radius:999px; background:rgba(56,189,248,0.14); color:var(--accent); border:1px solid rgba(56,189,248,0.35); }
+    .m-badge.range { background:rgba(250,204,21,0.12); color:var(--gold); border-color:rgba(250,204,21,0.35); font-family:ui-monospace,SFMono-Regular,Consolas,monospace; }
+    .anim-bar { display:none; align-items:center; gap:8px; flex-wrap:wrap; background:#0b1220; border:1px solid #1e293b; border-radius:10px; padding:8px 10px; }
+    .anim-bar select { flex:1; min-width:150px; padding:7px 10px; font-size:12px; }
     .kv { font-size:13px; color:#cbd5e1; line-height:1.55; }
     .btn-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
     .btn { background:#1e293b; color:var(--text); border:1px solid #334155; border-radius:8px; padding:8px 12px; font-size:12px; font-weight:700; cursor:pointer; text-decoration:none; }
@@ -89,6 +108,7 @@ const html = `<!doctype html>
       <option value="MIT">MIT Forged PBR Only (${catalog.assets.filter(a => a.license === 'MIT').length})</option>
       <option value="CC0-1.0">CC0-1.0 Curated Only</option>
     </select>
+    <label class="anim-toggle"><input id="anim-only" type="checkbox" /> Animated Only (Batch 7)</label>
   </div>
   <div id="tabs" class="tabs"></div>
   <div id="grid" class="grid"></div>
@@ -106,11 +126,17 @@ const html = `<!doctype html>
       </div>
       <div class="info-pane">
         <h2 id="m-id"></h2>
+        <div id="m-badges" class="m-badges"></div>
         <div id="m-meta" class="kv"></div>
+        <div id="m-anim-wrap" class="anim-bar">
+          <select id="m-anim-sel" aria-label="Animation clip"></select>
+          <button id="m-anim-toggle" class="btn primary" type="button">Pause</button>
+        </div>
         <div class="btn-row">
           <a id="m-dl" class="btn primary" download>Download .GLB</a>
           <button id="m-copy-gd" class="btn">Copy Godot 4 Snippet</button>
           <button id="m-copy-mcp" class="btn">Copy MCP Spec</button>
+          <button id="m-copy-range" class="btn">Copy Range-206 Fetch</button>
         </div>
         <pre id="m-code"></pre>
       </div>
@@ -121,17 +147,25 @@ const html = `<!doctype html>
     const ASSETS = ${JSON.stringify(catalog.assets)};
     const MATERIALS = ${JSON.stringify(matData.materials || [])};
     const HDRIS = ${JSON.stringify(matData.hdris || [])};
+    const RANGE_MAP = ${JSON.stringify(rangeMap)};
     const qEl = document.getElementById('q');
     const licEl = document.getElementById('lic');
+    const animEl = document.getElementById('anim-only');
     const tabsEl = document.getElementById('tabs');
     const grid = document.getElementById('grid');
     const countBadge = document.getElementById('count-badge');
     const modalBg = document.getElementById('modal-bg');
     const mv = document.getElementById('mv');
     const mId = document.getElementById('m-id');
+    const mBadges = document.getElementById('m-badges');
     const mMeta = document.getElementById('m-meta');
+    const mAnimWrap = document.getElementById('m-anim-wrap');
+    const mAnimSel = document.getElementById('m-anim-sel');
+    const mAnimToggle = document.getElementById('m-anim-toggle');
     const mDl = document.getElementById('m-dl');
+    const mCopyRange = document.getElementById('m-copy-range');
     const mCode = document.getElementById('m-code');
+    let isAnimPlaying = false;
 
     let activeCat = '';
     const cats = [...new Set(ASSETS.map(a => a.category))].sort();
@@ -146,27 +180,97 @@ const html = `<!doctype html>
       mv.src = a.glb_path;
       mv.poster = a.thumbnail_path;
       mId.textContent = a.id;
+      const r = RANGE_MAP[a.id];
+      const badges = [];
+      if (a.smart_glb) {
+        badges.push('<span class="m-badge">KHR + OMI Dual-Physics Smart GLB</span>');
+      }
+      if (r) {
+        const endByte = r.offset + r.bytes - 1;
+        badges.push(\`<span class="m-badge range">Range-206 Pack · packs/\${r.pack} [bytes=\${r.offset}-\${endByte}]</span>\`);
+      }
+      mBadges.innerHTML = badges.join('');
       mMeta.innerHTML = \`<b>Category:</b> \${a.category} · <b>License:</b> \${a.license}<br>
         <b>Triangles:</b> \${a.triangles} · <b>Size:</b> \${(a.bytes/1024).toFixed(1)} KB<br>
         <b>BBox (m):</b> [\${a.bbox_m.join(', ')}] · <b>Grounded y:</b> \${a.pivot_grounded_y}<br>
         <b>Source:</b> \${a.source || 'Wishsmith Pantry'}\`;
+      const anims = Array.isArray(a.animations) ? a.animations : [];
+      if (anims.length > 0) {
+        mAnimSel.innerHTML = '';
+        for (const clip of anims) {
+          const opt = document.createElement('option');
+          opt.value = clip;
+          opt.textContent = clip;
+          mAnimSel.appendChild(opt);
+        }
+        mv.setAttribute('autoplay', '');
+        mv.animationName = anims[0];
+        isAnimPlaying = true;
+        mAnimToggle.textContent = 'Pause';
+        mAnimWrap.style.display = 'flex';
+        mv.play();
+      } else {
+        mAnimWrap.style.display = 'none';
+        mAnimSel.innerHTML = '';
+        mv.removeAttribute('autoplay');
+        mv.removeAttribute('animation-name');
+        mv.animationName = undefined;
+        isAnimPlaying = false;
+        mv.pause();
+      }
       mDl.href = a.glb_path;
       const gdSnippet = \`# Godot 4.4 — Spawn grounded \${a.id} (\${a.license})\\nvar scene = load("res://assets/\${a.id}.glb")\\nvar node = scene.instantiate()\\nnode.position = Vector3(0.0, \${a.pivot_y_offset || 0.0}, 0.0)\\nadd_child(node)\`;
       const mcpSnippet = JSON.stringify({ tool: 'get_asset_spec', arguments: { id: a.id } }, null, 2);
       mCode.textContent = gdSnippet;
       document.getElementById('m-copy-gd').onclick = () => { mCode.textContent = gdSnippet; navigator.clipboard?.writeText(gdSnippet); };
       document.getElementById('m-copy-mcp').onclick = () => { mCode.textContent = mcpSnippet; navigator.clipboard?.writeText(mcpSnippet); };
+      if (r) {
+        const endByte = r.offset + r.bytes - 1;
+        const rangeSnippet = [
+          \`// Range-206 Pack Fetch: \${a.id} (\${r.bytes} bytes)\`,
+          \`const res = await fetch('https://raw.githubusercontent.com/WishsmithAI/wishsmith-pantry/main/packs/\${r.pack}', {\`,
+          \`  headers: { Range: 'bytes=\${r.offset}-\${endByte}' }\`,
+          \`});\`,
+          \`const glbBuffer = await res.arrayBuffer();\`
+        ].join('\\n');
+        mCopyRange.style.display = '';
+        mCopyRange.onclick = () => { mCode.textContent = rangeSnippet; navigator.clipboard?.writeText(rangeSnippet); };
+      } else {
+        mCopyRange.style.display = 'none';
+      }
       modalBg.classList.add('open');
     }
-    document.getElementById('close-btn').onclick = () => modalBg.classList.remove('open');
-    modalBg.onclick = (e) => { if (e.target === modalBg) modalBg.classList.remove('open'); };
+    mAnimSel.addEventListener('change', () => {
+      mv.animationName = mAnimSel.value;
+      if (isAnimPlaying) mv.play();
+    });
+    mAnimToggle.addEventListener('click', () => {
+      if (isAnimPlaying) {
+        mv.pause();
+        isAnimPlaying = false;
+        mAnimToggle.textContent = 'Play';
+      } else {
+        mv.play();
+        isAnimPlaying = true;
+        mAnimToggle.textContent = 'Pause';
+      }
+    });
+    function closeModal() {
+      mv.pause();
+      isAnimPlaying = false;
+      modalBg.classList.remove('open');
+    }
+    document.getElementById('close-btn').onclick = closeModal;
+    modalBg.onclick = (e) => { if (e.target === modalBg) closeModal(); };
 
     function render() {
       const q = qEl.value.trim().toLowerCase();
       const lic = licEl.value;
+      const animOnly = animEl.checked;
       const list = ASSETS.filter(a =>
         (!activeCat || a.category === activeCat) &&
         (!lic || a.license === lic) &&
+        (!animOnly || (a.animations && a.animations.length > 0)) &&
         (!q || a.id.toLowerCase().includes(q) || a.category.includes(q) || (a.tags||[]).some(t => t.toLowerCase().includes(q)))
       );
       countBadge.textContent = list.length + ' / ' + ASSETS.length + ' Verified Assets';
@@ -187,6 +291,7 @@ const html = `<!doctype html>
 
     qEl.addEventListener('input', render);
     licEl.addEventListener('change', render);
+    animEl.addEventListener('change', render);
     renderTabs();
     render();
     const matGrid = document.getElementById('mat-grid');
