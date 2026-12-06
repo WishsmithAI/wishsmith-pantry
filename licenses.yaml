@@ -1,0 +1,24 @@
+schema: wishsmith.licenses/1
+package: wishsmith-pantry
+version: "2.1.0"
+code_license: MIT
+allowlist:
+  - MIT
+  - CC0-1.0
+  - Apache-2.0
+denylist_licenses:
+  - GPL-3.0
+  - LGPL-3.0
+  - AGPL-3.0
+  - CC-BY-NC-4.0
+  - qwen-research
+denylist_dependencies:
+  - briaai/RMBG-2.0
+  - espeak-ng
+  - piper
+  - Qwen2.5-Coder-3B
+  - glTF_Physics_Blender_Exporter
+  - mergekit
+clean_room_firewall:
+  no_synthetic_training_jsonl: true
+  no_local_user_paths: true

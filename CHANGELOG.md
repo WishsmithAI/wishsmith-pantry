@@ -1,5 +1,15 @@
 # Changelog — Wishsmith Pantry
 
+## v2.1.0 (2026-12-06)
+- **Batches 5, 6 & 7 Integrated (`583 -> 643` Verified Dual-Physics Smart GLBs):**
+  - **Batch 5 (`20` stylized humans & heroes)**, **Batch 6 (`20` mini-golf, platformer & party props)**, and **Batch 7 (`20` upright rigged & animated creatures, heroes & interactive props)** with live `Skeleton3D` + `AnimationPlayer` clips verified `20/20` in **Godot 4.4.1** and opt-in **Godot 4.7.2**.
+  - Stamped all `643/643` GLBs with `KHR_physics_rigid_bodies` + `OMI_physics_body` + `asset.extras.wishsmith` (`wishsmith.smart_glb/1`) (`PANTRY_CHECK ok assets=643 total_tris=718083`, `0` findings).
+- **Zero-429 Range-Readable CDN Packs (`pantry_pack_01..08.bin`):** Bundled all `643` Smart GLBs into `8` 16-byte-aligned binary packs with `packs/pack_manifest.json` (`RANGE_206_VERIFY ok: 643/643`).
+- **Provenance CI & Packaging:** Added `package.json` (`MIT`), `licenses.yaml`, and `scripts/provenance_check.mjs` wired into `.github/workflows/ci.yml`.
+
+## v2.0.0 (2026-12-06)
+- Ingested Forged MIT PBR Batches 2–4 (`583/583` verified GLBs + 16 CC0 1K PBR Materials + 3 CC0 HDRIs).
+
 ## v1.3.0 (2026-12-05)
 - **Colab GPU 3D Animal Forge Batch 1 Integrated: 523 / 523 Verified CC0-1.0 & MIT `.glb` Assets** (`PANTRY_CHECK ok assets=523 total_tris=501698`, 0 findings).
 - Added **20 MIT-licensed PBR living animals & hero props** (`animal_koala`, `animal_rain_frog`, `animal_capybara`, `animal_axolotl`, `animal_red_panda`, `animal_owl`, `animal_penguin`, `animal_spider`, `animal_earthworm`, `animal_bee`, `animal_octopus`, `animal_fox`, `animal_deer`, `animal_chicken`, `animal_dragon_baby`, `animal_cow_pbr`, `animal_sheep_pbr`, `prop_golf_windmill`, `prop_cozy_mansion`, `vehicle_kart_racer`) with 512×512 Cycles UV WebP textures & studio PNG thumbnails.
