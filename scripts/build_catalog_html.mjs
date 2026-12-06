@@ -77,7 +77,7 @@ const html = `<!doctype html>
     </div>
     <div class="badges">
       <div class="pill" id="count-badge">${catalog.assets.length} Verified Assets</div>
-      <div class="pill mit">20 Forged MIT PBR Animals</div>
+      <div class="pill mit">${catalog.assets.filter(a => a.license === 'MIT').length} Forged MIT PBR Assets</div>
       <div class="pill">${matData.materials.length} CC0 PBR Materials + ${matData.hdris.length} HDRIs</div>
       <div class="pill">4-Tool MCP Ready</div>
     </div>
@@ -86,7 +86,7 @@ const html = `<!doctype html>
     <input id="q" type="search" placeholder="Search koala, rain_frog, cow, castle, windmill, kart, sofa, spaceship..." />
     <select id="lic">
       <option value="">All Licenses (CC0-1.0 + MIT)</option>
-      <option value="MIT">MIT Forged PBR Only (20)</option>
+      <option value="MIT">MIT Forged PBR Only (${catalog.assets.filter(a => a.license === 'MIT').length})</option>
       <option value="CC0-1.0">CC0-1.0 Curated Only</option>
     </select>
   </div>

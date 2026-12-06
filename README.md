@@ -1,25 +1,28 @@
-# Wishsmith Pantry (`WishsmithAI/wishsmith-pantry` `v1.3.0`)
+# Wishsmith Pantry (`WishsmithAI/wishsmith-pantry` `v2.0.0`)
 
-**523 Verified, Grounded, Zero-Draco CC0-1.0 & MIT PBR 3D `.glb` Assets + 4-Tool Stdio MCP Server** for Godot 4.4+, Three.js, WebGL2, and AI Game-Making Agents.
+**Open-Source 3D Game Asset & Material Library for AI Game Agents, Godot 4.4+, and WebGL2** — **583 Verified `.glb` Models** (`503 CC0-1.0` + `80 MIT Forged PBR Living Animals, Dinosaurs, Fantasy Companions, Vehicles & Landmarks`), **16 CC0-1.0 1K PBR Materials** (with Godot 4.4 `.tres` presets), **3 CC0-1.0 1K Sky/Studio HDRIs**, an **Interactive 360° 3D `<model-viewer>` + AR Studio**, and a **Lean 4-Tool Stdio MCP Server**.
 
-**Browse All 523 Assets Online (GitHub Pages):** https://wishsmithai.github.io/wishsmith-pantry/
+**Browse & Inspect All 583 Models in 360° 3D + AR:** https://wishsmithai.github.io/wishsmith-pantry/
 
-## Highlights (`v1.3.0`)
-- **523 / 523 Verified CC0-1.0 & MIT `.glb` Models** (`PANTRY_CHECK ok assets=523 total_tris=501698`, `0` findings):
-  - **Wishsmith Colab GPU 3D Forge — MIT PBR Living Animals & Hero Props (20):** `animal_koala`, `animal_rain_frog`, `animal_capybara`, `animal_axolotl`, `animal_red_panda`, `animal_owl`, `animal_penguin`, `animal_spider`, `animal_earthworm`, `animal_bee`, `animal_octopus`, `animal_fox`, `animal_deer`, `animal_chicken`, `animal_dragon_baby`, `animal_cow_pbr`, `animal_sheep_pbr`, `prop_golf_windmill`, `prop_cozy_mansion`, `vehicle_kart_racer` (512×512 Cycles UV WebP PBR bake!)
-  - **Quaternius (162 CC0-1.0):** Farm Animals (7 animated), Ultimate Space Kit (23), Stylized Nature & Megakit (85), Street Pack (24), Cozy Indoor Furniture (23)
-  - **KayKit (305 CC0-1.0):** Characters (9 rigged Adventurers + Skeletons), Medieval Hexagon Pack (105), Dungeon Remastered (126), Restaurant & City Builder Bits (32)
-  - **Kenney (36 CC0-1.0):** Racing Karts, Motorcycle, Track Pieces, Cottages, Trees, Platforms, Coins & Flags
-- **100% Godot 4.4 Safe:** Normalized via headless Blender 5.2 with **zero Draco compression**, **zero mesh quantization**, embedded WebP textures, feet grounded strictly at `y = 0.0`, `<= 2,500` triangles per model, and 306 rendered 256×256 studio PNG thumbnails.
-- **Machine-Readable Contract (`wishsmith.pantry_catalog/1`):** [`catalog.json`](./catalog.json) exports `bbox_m`, `pivot_grounded_y`, `triangles`, `animations`, `sha256`, and `license` for every asset.
-- **Lean 4-Tool Stdio MCP (`bin/pantry-mcp.mjs`):** Zero npm dependencies (`search_cc0_assets`, `get_asset_spec`, `list_categories`, `request_forge_asset`).
+## Hard Engineering Guarantees (`v2.0.0` — `PANTRY_CHECK ok assets=583`)
+- **Zero Draco / Zero Quantization:** 100% natively compatible with **Godot 4.4.1 `GLTFDocument`** (including automatic `EXT_texture_webp` `tex.source` compatibility patching across all 583 `.glb`s).
+- **Grounded & Normalized:** Every asset is oriented `+Z` forward, scaled to realistic meters (`bbox_m`), grounded at `y = 0.0`, and decimated to `<= 2,500` triangles (`610,676` total triangles across 583 models).
+- **100% Clean Open Licenses:** `503 CC0-1.0` (Quaternius, KayKit, Kenney) + `80 MIT` (Colab GPU 3D Forge Batches 1–4: living animals, dinosaurs, reef creatures, fantasy companions, vehicles & cozy landmarks) + `16 CC0-1.0` Poly Haven 1K PBR Materials + `3 CC0-1.0` HDRIs.
+- **Lean 4-Tool MCP Server (`bin/pantry-mcp.mjs`):** `search_cc0_assets`, `get_asset_spec`, `list_categories`, `request_forge_asset` (zero MCP tool bloat).
 
 ## Quickstart
 ```bash
-# Self-test the 4-tool stdio MCP server
-node ./bin/pantry-mcp.mjs --self-test
+# Run the 4-tool stdio MCP server
+node bin/pantry-mcp.mjs
+
+# Self-test the MCP server & 583-asset catalog
+node bin/pantry-mcp.mjs --self-test
+
+# Search & copy assets into your Godot/Web project via CLI
+node bin/pantry-cli.mjs search koala
+node bin/pantry-cli.mjs info animal_otter
 ```
 
 ## License
-- Repository scripts & MCP server: **MIT License** ([`LICENSE`](./LICENSE)).
-- Curated 3D assets: **CC0-1.0 Universal** ([`LICENSES_THIRD_PARTY.md`](./LICENSES_THIRD_PARTY.md)).
+- Code, scripts, and catalog metadata: **MIT License** ([`LICENSE`](./LICENSE)).
+- Assets: **CC0-1.0** or **MIT** per-asset as recorded in [`catalog.json`](./catalog.json) and [`materials.json`](./materials.json).

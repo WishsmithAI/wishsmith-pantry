@@ -1,9 +1,9 @@
 {
   "schema": "wishsmith.pantry_catalog/1",
-  "version": "1.5.0",
+  "version": "2.0.0",
   "policy": "strict-CC0-1.0-or-MIT; zero-draco; zero-quantization; <=2500-tris; grounded-y0",
   "max_triangles_webgl2": 2500,
-  "total_assets": 523,
+  "total_assets": 583,
   "assets": [
     {
       "id": "animal_cow",
@@ -17036,6 +17036,2241 @@
       "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
       "pantry_check_ok": true,
       "size_bytes": 345892
+    },
+    {
+      "id": "animal_bunny",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "bunny",
+        "rabbit",
+        "farm",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_bunny.glb",
+      "file": "assets/forged/animal_bunny.glb",
+      "thumbnail_path": "thumbnails/animal_bunny.png",
+      "bbox_m": [
+        0.808,
+        0.48,
+        0.605
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1860,
+      "bytes": 319880,
+      "sha256": "2ceebd521d20adc1122d4f182c8df305b6b56cfe0d7432574cdc391db3fe3ebe",
+      "animations": [
+        "idle",
+        "hop"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 319888
+    },
+    {
+      "id": "animal_cat_calico",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "cat",
+        "pet",
+        "cozy",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_cat_calico.glb",
+      "file": "assets/forged/animal_cat_calico.glb",
+      "thumbnail_path": "thumbnails/animal_cat_calico.png",
+      "bbox_m": [
+        0.691,
+        0.52,
+        0.49
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1857,
+      "bytes": 321100,
+      "sha256": "e43ff9015990886a1acfa8a9eb0eb8faae473e1fd58c09371672cc98ad5b2f2d",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 321112
+    },
+    {
+      "id": "animal_corgi",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "dog",
+        "corgi",
+        "pet",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_corgi.glb",
+      "file": "assets/forged/animal_corgi.glb",
+      "thumbnail_path": "thumbnails/animal_corgi.png",
+      "bbox_m": [
+        0.905,
+        0.56,
+        0.634
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1864,
+      "bytes": 318856,
+      "sha256": "38f43d22c2e6d50651c40e2e1f7af10bfd4c38e4a5c6f6fbd0cb427bd005c28d",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 318868
+    },
+    {
+      "id": "animal_duckling",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "bird",
+        "duck",
+        "pond",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_duckling.glb",
+      "file": "assets/forged/animal_duckling.glb",
+      "thumbnail_path": "thumbnails/animal_duckling.png",
+      "bbox_m": [
+        0.484,
+        0.36,
+        0.361
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1845,
+      "bytes": 328204,
+      "sha256": "7eaea7b04d2bc4d222094dff5dfc3ecadb3e5b9b5a7246c2da70673498ee19d6",
+      "animations": [
+        "idle",
+        "waddle"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 328212
+    },
+    {
+      "id": "animal_flamingo",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "bird",
+        "flamingo",
+        "tropical",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_flamingo.glb",
+      "file": "assets/forged/animal_flamingo.glb",
+      "thumbnail_path": "thumbnails/animal_flamingo.png",
+      "bbox_m": [
+        3.035,
+        1.25,
+        1.585
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1858,
+      "bytes": 320688,
+      "sha256": "36e39ffe1dcb51afa549e884a79a4624b9b7ab23d62eb3e0b920dc88ca6714a2",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 320700
+    },
+    {
+      "id": "animal_hedgehog",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "hedgehog",
+        "forest",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_hedgehog.glb",
+      "file": "assets/forged/animal_hedgehog.glb",
+      "thumbnail_path": "thumbnails/animal_hedgehog.png",
+      "bbox_m": [
+        0.465,
+        0.34,
+        0.353
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 2060,
+      "bytes": 362516,
+      "sha256": "9597992261706c9890b2a9642a3af7eaaec27ca4a9161113dd5fcbeaa011da5c",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 362528
+    },
+    {
+      "id": "animal_otter",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "otter",
+        "water",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_otter.glb",
+      "file": "assets/forged/animal_otter.glb",
+      "thumbnail_path": "thumbnails/animal_otter.png",
+      "bbox_m": [
+        1.016,
+        0.65,
+        0.542
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1853,
+      "bytes": 318480,
+      "sha256": "b48b4fbdeee01dd5cadddf219f8258640d7a7f8254fbefcaace999c6f7b119ca",
+      "animations": [
+        "idle",
+        "swim"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 318492
+    },
+    {
+      "id": "animal_panda_giant",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "panda",
+        "bamboo",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_panda_giant.glb",
+      "file": "assets/forged/animal_panda_giant.glb",
+      "thumbnail_path": "thumbnails/animal_panda_giant.png",
+      "bbox_m": [
+        1.673,
+        1.15,
+        1.135
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1796,
+      "bytes": 313716,
+      "sha256": "d098098931f47ac43f0e35e2ec768b7d0253aa99c352bf0ef03e2bedf8fad167",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 313724
+    },
+    {
+      "id": "animal_sloth",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "sloth",
+        "jungle",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_sloth.glb",
+      "file": "assets/forged/animal_sloth.glb",
+      "thumbnail_path": "thumbnails/animal_sloth.png",
+      "bbox_m": [
+        0.835,
+        0.72,
+        0.481
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1835,
+      "bytes": 320144,
+      "sha256": "9ea688c1fa25e80b9cd40312f6dc9d9adaaa543c668d7c816aef23491a29b3b7",
+      "animations": [
+        "idle",
+        "wave"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 320156
+    },
+    {
+      "id": "animal_turtle",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "reptile",
+        "turtle",
+        "pond",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_turtle.glb",
+      "file": "assets/forged/animal_turtle.glb",
+      "thumbnail_path": "thumbnails/animal_turtle.png",
+      "bbox_m": [
+        0.323,
+        0.38,
+        0.356
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1806,
+      "bytes": 310684,
+      "sha256": "e544d84d19758d4b258f7d85a3686a8fe0c7bc88f456ffd4947d9d5e3e60925e",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 310696
+    },
+    {
+      "id": "animal_butterfly",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "insect",
+        "butterfly",
+        "pollinator",
+        "biology",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_butterfly.glb",
+      "file": "assets/forged/animal_butterfly.glb",
+      "thumbnail_path": "thumbnails/animal_butterfly.png",
+      "bbox_m": [
+        0.248,
+        0.35,
+        0.111
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1857,
+      "bytes": 325168,
+      "sha256": "c42f9094f9fde945cb35e85200ba35877abfa1d69be4128ba3781e2353b373a1",
+      "animations": [
+        "idle",
+        "flutter"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 325180
+    },
+    {
+      "id": "animal_dolphin",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "marine",
+        "dolphin",
+        "ocean",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_dolphin.glb",
+      "file": "assets/forged/animal_dolphin.glb",
+      "thumbnail_path": "thumbnails/animal_dolphin.png",
+      "bbox_m": [
+        0.756,
+        0.95,
+        0.917
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1857,
+      "bytes": 308308,
+      "sha256": "d919668906705e8a33502840b2ae01eb8edd56987dcd47d0b21733d93999bf0b",
+      "animations": [
+        "idle",
+        "swim"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 308316
+    },
+    {
+      "id": "animal_ladybug",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "insect",
+        "ladybug",
+        "garden",
+        "biology",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_ladybug.glb",
+      "file": "assets/forged/animal_ladybug.glb",
+      "thumbnail_path": "thumbnails/animal_ladybug.png",
+      "bbox_m": [
+        0.215,
+        0.26,
+        0.225
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1793,
+      "bytes": 317212,
+      "sha256": "54126f5f6716eb98788847665470050feb5cc38a8979dee3261401b970b766c1",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 317220
+    },
+    {
+      "id": "animal_squirrel",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "squirrel",
+        "forest",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_squirrel.glb",
+      "file": "assets/forged/animal_squirrel.glb",
+      "thumbnail_path": "thumbnails/animal_squirrel.png",
+      "bbox_m": [
+        0.526,
+        0.42,
+        0.347
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1846,
+      "bytes": 325968,
+      "sha256": "bfb9ee710e61c07eadfe062bbfba9bae39408633a68dd86f396a82b68a62b295",
+      "animations": [
+        "idle",
+        "hop"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 325980
+    },
+    {
+      "id": "animal_unicorn_baby",
+      "category": "creatures",
+      "tags": [
+        "creature",
+        "unicorn",
+        "fantasy",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_unicorn_baby.glb",
+      "file": "assets/forged/animal_unicorn_baby.glb",
+      "thumbnail_path": "thumbnails/animal_unicorn_baby.png",
+      "bbox_m": [
+        1.439,
+        0.98,
+        0.874
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1851,
+      "bytes": 325916,
+      "sha256": "355d176786c4571c348be4113fa1618028a7045645621eea0a963ca85f543aa7",
+      "animations": [
+        "idle",
+        "trot"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 325928
+    },
+    {
+      "id": "animal_whale_baby",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "marine",
+        "whale",
+        "ocean",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_whale_baby.glb",
+      "file": "assets/forged/animal_whale_baby.glb",
+      "thumbnail_path": "thumbnails/animal_whale_baby.png",
+      "bbox_m": [
+        0.809,
+        1.1,
+        0.644
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1862,
+      "bytes": 316776,
+      "sha256": "69d8c2b82b921f30b03045f6f13733b424adbe7285b4df1fe98e965e5d4e6892",
+      "animations": [
+        "idle",
+        "swim"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 316788
+    },
+    {
+      "id": "prop_hot_air_balloon",
+      "category": "vehicles",
+      "tags": [
+        "vehicle",
+        "balloon",
+        "sky",
+        "glider",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/prop_hot_air_balloon.glb",
+      "file": "assets/forged/prop_hot_air_balloon.glb",
+      "thumbnail_path": "thumbnails/prop_hot_air_balloon.png",
+      "bbox_m": [
+        5.912,
+        3.6,
+        3.489
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1822,
+      "bytes": 322500,
+      "sha256": "b2bdbae9a38be3cbbb53e581ecf649942bda91111e0e3cdc6026e590caeadfd7",
+      "animations": [],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 322512
+    },
+    {
+      "id": "prop_lighthouse_coastal",
+      "category": "architecture",
+      "tags": [
+        "architecture",
+        "lighthouse",
+        "harbor",
+        "coastal",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/prop_lighthouse_coastal.glb",
+      "file": "assets/forged/prop_lighthouse_coastal.glb",
+      "thumbnail_path": "thumbnails/prop_lighthouse_coastal.png",
+      "bbox_m": [
+        8.08,
+        4.5,
+        4.171
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1837,
+      "bytes": 328568,
+      "sha256": "4a23a8769375595d62f09c3d0c1ecc1afc24a72b24f23b6d9b39c604044aae48",
+      "animations": [],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 328580
+    },
+    {
+      "id": "prop_pirate_ship",
+      "category": "vehicles",
+      "tags": [
+        "vehicle",
+        "ship",
+        "pirate",
+        "ocean",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/prop_pirate_ship.glb",
+      "file": "assets/forged/prop_pirate_ship.glb",
+      "thumbnail_path": "thumbnails/prop_pirate_ship.png",
+      "bbox_m": [
+        4.202,
+        3.2,
+        2.245
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1611,
+      "bytes": 297804,
+      "sha256": "43d1c246b1d61d7c4d696477a75ea1fcd6cd81b622b83dcb1df72c35a38f1937",
+      "animations": [],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 297816
+    },
+    {
+      "id": "prop_treehouse_cozy",
+      "category": "architecture",
+      "tags": [
+        "architecture",
+        "treehouse",
+        "cozy",
+        "forest",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/prop_treehouse_cozy.glb",
+      "file": "assets/forged/prop_treehouse_cozy.glb",
+      "thumbnail_path": "thumbnails/prop_treehouse_cozy.png",
+      "bbox_m": [
+        3.967,
+        4,
+        3.153
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1742,
+      "bytes": 316140,
+      "sha256": "9e3c572f94dc83b640bff175c72e5eb69d0fba0055d202f73ff61bee5f1b0c12",
+      "animations": [],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + cached, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 316152
+    },
+    {
+      "id": "animal_bear_grizzly",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "bear",
+        "forest",
+        "woodland",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_bear_grizzly.glb",
+      "file": "assets/forged/animal_bear_grizzly.glb",
+      "thumbnail_path": "thumbnails/animal_bear_grizzly.png",
+      "bbox_m": [
+        1.907,
+        1.45,
+        1.368
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1829,
+      "bytes": 318880,
+      "sha256": "2be0f6f796dbb7761060ec7522776346a9f8db593fafc676b6358b33fe75b42c",
+      "animations": [
+        "idle",
+        "walk",
+        "wave"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 318892
+    },
+    {
+      "id": "animal_clownfish",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "fish",
+        "clownfish",
+        "reef",
+        "ocean",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_clownfish.glb",
+      "file": "assets/forged/animal_clownfish.glb",
+      "thumbnail_path": "thumbnails/animal_clownfish.png",
+      "bbox_m": [
+        0.322,
+        0.32,
+        0.287
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1701,
+      "bytes": 310024,
+      "sha256": "1c150ac5497e9fe594b035e6de9fd7f052e3dcfe864bb6f4404f446787c11438",
+      "animations": [
+        "idle",
+        "swim"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 310036
+    },
+    {
+      "id": "animal_crab_reef",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "crustacean",
+        "crab",
+        "beach",
+        "ocean",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_crab_reef.glb",
+      "file": "assets/forged/animal_crab_reef.glb",
+      "thumbnail_path": "thumbnails/animal_crab_reef.png",
+      "bbox_m": [
+        0.311,
+        0.35,
+        0.279
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1845,
+      "bytes": 325336,
+      "sha256": "c518cb188c8855b49363a0d43318b43718925dec74826ff7464f0b4b10a35fc9",
+      "animations": [
+        "idle",
+        "scuttle"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 325348
+    },
+    {
+      "id": "animal_elephant_calf",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "elephant",
+        "savanna",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_elephant_calf.glb",
+      "file": "assets/forged/animal_elephant_calf.glb",
+      "thumbnail_path": "thumbnails/animal_elephant_calf.png",
+      "bbox_m": [
+        1.187,
+        1.25,
+        0.987
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1866,
+      "bytes": 317868,
+      "sha256": "f4697529eaa8bb3a8535b1d4355e933ea5739aa33d4dce17396969d934fc3066",
+      "animations": [
+        "idle",
+        "walk",
+        "trumpet"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 317880
+    },
+    {
+      "id": "animal_giraffe_calf",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "giraffe",
+        "savanna",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_giraffe_calf.glb",
+      "file": "assets/forged/animal_giraffe_calf.glb",
+      "thumbnail_path": "thumbnails/animal_giraffe_calf.png",
+      "bbox_m": [
+        3.825,
+        1.85,
+        2.276
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1846,
+      "bytes": 327760,
+      "sha256": "eb0abbeba9c8ab5857a1fcf6f69a01b9ddfda445afc0eed9e8fdf47f5a39b99b",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 327772
+    },
+    {
+      "id": "animal_goat_mountain",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "goat",
+        "farm",
+        "mountain",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_goat_mountain.glb",
+      "file": "assets/forged/animal_goat_mountain.glb",
+      "thumbnail_path": "thumbnails/animal_goat_mountain.png",
+      "bbox_m": [
+        1.224,
+        0.85,
+        0.854
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1848,
+      "bytes": 321308,
+      "sha256": "3e933f2c756b18e7b5590d9364a890268055fad635a0275de88c38b079d0f6ad",
+      "animations": [
+        "idle",
+        "hop"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 321320
+    },
+    {
+      "id": "animal_horse_pony",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "horse",
+        "pony",
+        "mount",
+        "farm",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_horse_pony.glb",
+      "file": "assets/forged/animal_horse_pony.glb",
+      "thumbnail_path": "thumbnails/animal_horse_pony.png",
+      "bbox_m": [
+        2.431,
+        1.35,
+        2.021
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1837,
+      "bytes": 326128,
+      "sha256": "4bf0116dfce414b2434846a4cb0c8f30c0fd3bf51ae063c31f306a04b139730c",
+      "animations": [
+        "idle",
+        "trot",
+        "gallop"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 326136
+    },
+    {
+      "id": "animal_lion_cub",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "lion",
+        "savanna",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_lion_cub.glb",
+      "file": "assets/forged/animal_lion_cub.glb",
+      "thumbnail_path": "thumbnails/animal_lion_cub.png",
+      "bbox_m": [
+        0.992,
+        0.72,
+        0.676
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1812,
+      "bytes": 325716,
+      "sha256": "ffd26cd1860cac61d0689ffbc3cbee49720b4e22e7fe68461793de0ba6338a71",
+      "animations": [
+        "idle",
+        "pounce"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 325728
+    },
+    {
+      "id": "animal_parrot_macaw",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "bird",
+        "parrot",
+        "tropical",
+        "colorful",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_parrot_macaw.glb",
+      "file": "assets/forged/animal_parrot_macaw.glb",
+      "thumbnail_path": "thumbnails/animal_parrot_macaw.png",
+      "bbox_m": [
+        0.68,
+        0.55,
+        0.419
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1817,
+      "bytes": 317528,
+      "sha256": "92ebbca908cf25b488f291e06ddcbe4b9b9e744ac937be5012db576caf732719",
+      "animations": [
+        "idle",
+        "flap"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 317540
+    },
+    {
+      "id": "animal_pig_cozy",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "pig",
+        "farm",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_pig_cozy.glb",
+      "file": "assets/forged/animal_pig_cozy.glb",
+      "thumbnail_path": "thumbnails/animal_pig_cozy.png",
+      "bbox_m": [
+        0.94,
+        0.68,
+        0.878
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1864,
+      "bytes": 315500,
+      "sha256": "811f7792dbf299b505696897f6ac3fa7facb1253ea3801b9b0f3bd68459df423",
+      "animations": [
+        "idle",
+        "trot"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 315512
+    },
+    {
+      "id": "animal_raccoon",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "raccoon",
+        "forest",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_raccoon.glb",
+      "file": "assets/forged/animal_raccoon.glb",
+      "thumbnail_path": "thumbnails/animal_raccoon.png",
+      "bbox_m": [
+        0.804,
+        0.58,
+        0.597
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1841,
+      "bytes": 319908,
+      "sha256": "18b7fb7142ccc2c62cb9ca80cd4a77f8f061d7a0e052091a3044f5829b2e58e1",
+      "animations": [
+        "idle",
+        "scurry"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 319920
+    },
+    {
+      "id": "animal_seahorse",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "fish",
+        "seahorse",
+        "reef",
+        "ocean",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_seahorse.glb",
+      "file": "assets/forged/animal_seahorse.glb",
+      "thumbnail_path": "thumbnails/animal_seahorse.png",
+      "bbox_m": [
+        1.007,
+        0.45,
+        0.369
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1858,
+      "bytes": 331384,
+      "sha256": "d33428fc978a8fa4402a8328067366f3307256fa414c55bcf356dbd75e7a6271",
+      "animations": [
+        "idle",
+        "bob"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 331396
+    },
+    {
+      "id": "animal_snail_garden",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mollusk",
+        "snail",
+        "garden",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_snail_garden.glb",
+      "file": "assets/forged/animal_snail_garden.glb",
+      "thumbnail_path": "thumbnails/animal_snail_garden.png",
+      "bbox_m": [
+        0.357,
+        0.34,
+        0.337
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1818,
+      "bytes": 313812,
+      "sha256": "cde95a2bf185e7c0bba6872453bc69936ab8091c6ed2d65187bbd433de4c1b00",
+      "animations": [
+        "idle",
+        "glide"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 313824
+    },
+    {
+      "id": "animal_toucan",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "bird",
+        "toucan",
+        "tropical",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_toucan.glb",
+      "file": "assets/forged/animal_toucan.glb",
+      "thumbnail_path": "thumbnails/animal_toucan.png",
+      "bbox_m": [
+        0.822,
+        0.52,
+        0.396
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1858,
+      "bytes": 315272,
+      "sha256": "b48efe4fe4c577f7173ba3b00ba341cddfea032a852d8031f57ce20222b66271",
+      "animations": [
+        "idle",
+        "hop"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 315284
+    },
+    {
+      "id": "animal_wolf_pup",
+      "category": "animals",
+      "tags": [
+        "animal",
+        "mammal",
+        "wolf",
+        "forest",
+        "companion",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/animal_wolf_pup.glb",
+      "file": "assets/forged/animal_wolf_pup.glb",
+      "thumbnail_path": "thumbnails/animal_wolf_pup.png",
+      "bbox_m": [
+        1.056,
+        0.72,
+        1.024
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1819,
+      "bytes": 318468,
+      "sha256": "a233e54ebbc40f0dc0d4275544e45c78524aee9d687685b0ffb79559c8c80ca5",
+      "animations": [
+        "idle",
+        "walk",
+        "howl"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 318480
+    },
+    {
+      "id": "dino_ankylosaurus",
+      "category": "dinosaurs",
+      "tags": [
+        "dinosaur",
+        "ankylosaurus",
+        "prehistoric",
+        "dino",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/dino_ankylosaurus.glb",
+      "file": "assets/forged/dino_ankylosaurus.glb",
+      "thumbnail_path": "thumbnails/dino_ankylosaurus.png",
+      "bbox_m": [
+        0.829,
+        0.95,
+        0.798
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1763,
+      "bytes": 313964,
+      "sha256": "91b00349d29ff6394edaa253ce8dd76bc97b95c5e9a1f279c6fa11c8941640b2",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 313976
+    },
+    {
+      "id": "dino_brachiosaurus",
+      "category": "dinosaurs",
+      "tags": [
+        "dinosaur",
+        "brachiosaurus",
+        "sauropod",
+        "prehistoric",
+        "dino",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/dino_brachiosaurus.glb",
+      "file": "assets/forged/dino_brachiosaurus.glb",
+      "thumbnail_path": "thumbnails/dino_brachiosaurus.png",
+      "bbox_m": [
+        3.594,
+        1.95,
+        2.4
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1866,
+      "bytes": 317860,
+      "sha256": "6bb5212c670e3539e25231cd2eb0be74771172154bdb335167dba35dd2ad8d60",
+      "animations": [
+        "idle",
+        "walk",
+        "eat"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 317872
+    },
+    {
+      "id": "dino_stegosaurus",
+      "category": "dinosaurs",
+      "tags": [
+        "dinosaur",
+        "stegosaurus",
+        "prehistoric",
+        "dino",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/dino_stegosaurus.glb",
+      "file": "assets/forged/dino_stegosaurus.glb",
+      "thumbnail_path": "thumbnails/dino_stegosaurus.png",
+      "bbox_m": [
+        1.3,
+        1.25,
+        1.036
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1837,
+      "bytes": 328784,
+      "sha256": "62ee510ca7759fb88e2f772ac003f81a530f4141f0344ac751ab4b9cdd3c4978",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 328796
+    },
+    {
+      "id": "dino_trex_baby",
+      "category": "dinosaurs",
+      "tags": [
+        "dinosaur",
+        "trex",
+        "prehistoric",
+        "dino",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/dino_trex_baby.glb",
+      "file": "assets/forged/dino_trex_baby.glb",
+      "thumbnail_path": "thumbnails/dino_trex_baby.png",
+      "bbox_m": [
+        1.737,
+        1.35,
+        1.072
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1844,
+      "bytes": 323400,
+      "sha256": "819ee7b857b513492e0b8f2593e0352733e84d74ece4a36b319d65377f611f35",
+      "animations": [
+        "idle",
+        "stomp",
+        "roar"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 323412
+    },
+    {
+      "id": "dino_triceratops",
+      "category": "dinosaurs",
+      "tags": [
+        "dinosaur",
+        "triceratops",
+        "prehistoric",
+        "dino",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/dino_triceratops.glb",
+      "file": "assets/forged/dino_triceratops.glb",
+      "thumbnail_path": "thumbnails/dino_triceratops.png",
+      "bbox_m": [
+        1.3,
+        1.15,
+        1.251
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1789,
+      "bytes": 317672,
+      "sha256": "a02efb55b151638f10e63f7859e50072eeaf95a7601926e3d66f5030b8777c06",
+      "animations": [
+        "idle",
+        "walk",
+        "charge"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 317684
+    },
+    {
+      "id": "creature_forest_sprite",
+      "category": "fantasy",
+      "tags": [
+        "fantasy",
+        "creature",
+        "sprite",
+        "forest",
+        "magic",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/creature_forest_sprite.glb",
+      "file": "assets/forged/creature_forest_sprite.glb",
+      "thumbnail_path": "thumbnails/creature_forest_sprite.png",
+      "bbox_m": [
+        1.09,
+        0.78,
+        0.655
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1668,
+      "bytes": 304876,
+      "sha256": "0bf192fcad614181126948e1404c7a19e80943fc6076a82c5962f8c60b9c0ff5",
+      "animations": [
+        "idle",
+        "float"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 304888
+    },
+    {
+      "id": "creature_golem_mossy",
+      "category": "fantasy",
+      "tags": [
+        "fantasy",
+        "creature",
+        "golem",
+        "guardian",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/creature_golem_mossy.glb",
+      "file": "assets/forged/creature_golem_mossy.glb",
+      "thumbnail_path": "thumbnails/creature_golem_mossy.png",
+      "bbox_m": [
+        2.069,
+        1.65,
+        1.295
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1788,
+      "bytes": 318248,
+      "sha256": "faf9fe7ff79767d61b8a883d3ba7ac528001ff51b1d83322fe0b4b6e6c1eb9a9",
+      "animations": [
+        "idle",
+        "stomp"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 318260
+    },
+    {
+      "id": "creature_griffin_cub",
+      "category": "fantasy",
+      "tags": [
+        "fantasy",
+        "creature",
+        "griffin",
+        "companion",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/creature_griffin_cub.glb",
+      "file": "assets/forged/creature_griffin_cub.glb",
+      "thumbnail_path": "thumbnails/creature_griffin_cub.png",
+      "bbox_m": [
+        0.777,
+        0.85,
+        0.695
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1773,
+      "bytes": 318496,
+      "sha256": "82991f66b0865666b5eb23613b8fbf29249f418ea6d5a1f33c354992adb0f0e1",
+      "animations": [
+        "idle",
+        "hop"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 318508
+    },
+    {
+      "id": "creature_phoenix_chick",
+      "category": "fantasy",
+      "tags": [
+        "fantasy",
+        "creature",
+        "phoenix",
+        "bird",
+        "companion",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/creature_phoenix_chick.glb",
+      "file": "assets/forged/creature_phoenix_chick.glb",
+      "thumbnail_path": "thumbnails/creature_phoenix_chick.png",
+      "bbox_m": [
+        0.861,
+        0.62,
+        0.6
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1757,
+      "bytes": 320700,
+      "sha256": "880fb1ad8246ca6fdcc74a272c4a3d4c6a8b459b38983bb664744ef1598f295f",
+      "animations": [
+        "idle",
+        "flap"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 320712
+    },
+    {
+      "id": "creature_slime_crystal",
+      "category": "fantasy",
+      "tags": [
+        "fantasy",
+        "creature",
+        "slime",
+        "rpg",
+        "cute",
+        "living",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/creature_slime_crystal.glb",
+      "file": "assets/forged/creature_slime_crystal.glb",
+      "thumbnail_path": "thumbnails/creature_slime_crystal.png",
+      "bbox_m": [
+        0.635,
+        0.52,
+        0.485
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1817,
+      "bytes": 311556,
+      "sha256": "bf2fb8972dc83a5d6663310a054a19be38a55a61fd6cd271e564b07bcfb3ce52",
+      "animations": [
+        "idle",
+        "bounce"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 311568
+    },
+    {
+      "id": "landmark_bakery_cottage",
+      "category": "landmarks",
+      "tags": [
+        "landmark",
+        "cottage",
+        "bakery",
+        "village",
+        "building",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/landmark_bakery_cottage.glb",
+      "file": "assets/forged/landmark_bakery_cottage.glb",
+      "thumbnail_path": "thumbnails/landmark_bakery_cottage.png",
+      "bbox_m": [
+        2.508,
+        3,
+        2.558
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1754,
+      "bytes": 318204,
+      "sha256": "70166c8ca912f7ac879c2bd7d6f8c3224f9e69e7d97886bff1d459dbe3376ec8",
+      "animations": [
+        "idle"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 318216
+    },
+    {
+      "id": "landmark_castle_keep",
+      "category": "landmarks",
+      "tags": [
+        "landmark",
+        "castle",
+        "keep",
+        "medieval",
+        "building",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/landmark_castle_keep.glb",
+      "file": "assets/forged/landmark_castle_keep.glb",
+      "thumbnail_path": "thumbnails/landmark_castle_keep.png",
+      "bbox_m": [
+        5.229,
+        4.2,
+        3.562
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1742,
+      "bytes": 313692,
+      "sha256": "04593717ce6138bd81fde1fa3b5c6d62fd3d9851388e8393cc489d0c140551e0",
+      "animations": [
+        "idle"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 313700
+    },
+    {
+      "id": "landmark_magic_portal",
+      "category": "landmarks",
+      "tags": [
+        "landmark",
+        "portal",
+        "magic",
+        "fantasy",
+        "prop",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/landmark_magic_portal.glb",
+      "file": "assets/forged/landmark_magic_portal.glb",
+      "thumbnail_path": "thumbnails/landmark_magic_portal.png",
+      "bbox_m": [
+        3.684,
+        3.2,
+        2.14
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1854,
+      "bytes": 320200,
+      "sha256": "7eb3801cdff48a714169a470244884021ca5c9591056af788eb0d9e282d4537e",
+      "animations": [
+        "idle",
+        "pulse"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 320212
+    },
+    {
+      "id": "landmark_market_stall",
+      "category": "landmarks",
+      "tags": [
+        "landmark",
+        "market",
+        "stall",
+        "village",
+        "prop",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/landmark_market_stall.glb",
+      "file": "assets/forged/landmark_market_stall.glb",
+      "thumbnail_path": "thumbnails/landmark_market_stall.png",
+      "bbox_m": [
+        2.415,
+        2.3,
+        1.702
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1702,
+      "bytes": 307256,
+      "sha256": "291de062a6f5c208c5c02d3e3ecc3558d587930c2f079bbcbdb97cb9cbf78b74",
+      "animations": [
+        "idle"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 307264
+    },
+    {
+      "id": "landmark_wishing_well",
+      "category": "landmarks",
+      "tags": [
+        "landmark",
+        "well",
+        "village",
+        "cozy",
+        "prop",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/landmark_wishing_well.glb",
+      "file": "assets/forged/landmark_wishing_well.glb",
+      "thumbnail_path": "thumbnails/landmark_wishing_well.png",
+      "bbox_m": [
+        2.336,
+        2.2,
+        2.078
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1788,
+      "bytes": 311284,
+      "sha256": "21869f46b13ff6682f5a067074dc97c437bcf64f33d67c60a0228f9a808c7563",
+      "animations": [
+        "idle"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 311296
+    },
+    {
+      "id": "landmark_wooden_bridge",
+      "category": "landmarks",
+      "tags": [
+        "landmark",
+        "bridge",
+        "village",
+        "wood",
+        "prop",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/landmark_wooden_bridge.glb",
+      "file": "assets/forged/landmark_wooden_bridge.glb",
+      "thumbnail_path": "thumbnails/landmark_wooden_bridge.png",
+      "bbox_m": [
+        1.815,
+        1.4,
+        1.332
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1848,
+      "bytes": 315632,
+      "sha256": "c99a27751acf32f09d898fbec81916f71f71f0b67f0aad825749355c24770c9a",
+      "animations": [
+        "idle"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 315644
+    },
+    {
+      "id": "prop_campfire_cozy",
+      "category": "props",
+      "tags": [
+        "prop",
+        "campfire",
+        "camp",
+        "cozy",
+        "survival",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/prop_campfire_cozy.glb",
+      "file": "assets/forged/prop_campfire_cozy.glb",
+      "thumbnail_path": "thumbnails/prop_campfire_cozy.png",
+      "bbox_m": [
+        0.529,
+        0.75,
+        0.759
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1668,
+      "bytes": 307352,
+      "sha256": "164257f5c98dc25dd36135432c7cf7e0e6cb59c610a71b7002fee9de0a74d6db",
+      "animations": [
+        "idle",
+        "flicker"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 307364
+    },
+    {
+      "id": "prop_treasure_chest",
+      "category": "props",
+      "tags": [
+        "prop",
+        "chest",
+        "treasure",
+        "rpg",
+        "reward",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/prop_treasure_chest.glb",
+      "file": "assets/forged/prop_treasure_chest.glb",
+      "thumbnail_path": "thumbnails/prop_treasure_chest.png",
+      "bbox_m": [
+        0.755,
+        0.85,
+        0.783
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1935,
+      "bytes": 327892,
+      "sha256": "c6ff5cea7175aed38bb9518f631f94081c8e2abeab88f156d8551c90f09982eb",
+      "animations": [
+        "idle",
+        "open"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 327904
+    },
+    {
+      "id": "vehicle_airship_cozy",
+      "category": "vehicles",
+      "tags": [
+        "vehicle",
+        "airship",
+        "flying",
+        "adventure",
+        "prop",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/vehicle_airship_cozy.glb",
+      "file": "assets/forged/vehicle_airship_cozy.glb",
+      "thumbnail_path": "thumbnails/vehicle_airship_cozy.png",
+      "bbox_m": [
+        3.61,
+        2.4,
+        2.149
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1832,
+      "bytes": 327496,
+      "sha256": "519bcdda9a429c0a41139b8cb8e76dc2e2df0f0cf71911b8aef1b77643c39ede",
+      "animations": [
+        "idle",
+        "fly"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 327508
+    },
+    {
+      "id": "vehicle_biplane_red",
+      "category": "vehicles",
+      "tags": [
+        "vehicle",
+        "airplane",
+        "biplane",
+        "flying",
+        "arcade",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/vehicle_biplane_red.glb",
+      "file": "assets/forged/vehicle_biplane_red.glb",
+      "thumbnail_path": "thumbnails/vehicle_biplane_red.png",
+      "bbox_m": [
+        0.951,
+        1.4,
+        1.307
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1845,
+      "bytes": 324272,
+      "sha256": "f72b027ac7c5f375a17a030c7128f07f7f705d5bab0e69d4d6d8bd515a0a38b3",
+      "animations": [
+        "idle",
+        "fly"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 324284
+    },
+    {
+      "id": "vehicle_rocket_retro",
+      "category": "vehicles",
+      "tags": [
+        "vehicle",
+        "rocket",
+        "space",
+        "arcade",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/vehicle_rocket_retro.glb",
+      "file": "assets/forged/vehicle_rocket_retro.glb",
+      "thumbnail_path": "thumbnails/vehicle_rocket_retro.png",
+      "bbox_m": [
+        3.614,
+        2.6,
+        2.991
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1860,
+      "bytes": 317796,
+      "sha256": "cea7010cfedd6738dd08ff08ac4f6df333dee4fdee3208054e192c1c7219bac8",
+      "animations": [
+        "idle",
+        "launch"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 317808
+    },
+    {
+      "id": "vehicle_sailboat_island",
+      "category": "vehicles",
+      "tags": [
+        "vehicle",
+        "boat",
+        "sailboat",
+        "ocean",
+        "harbor",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/vehicle_sailboat_island.glb",
+      "file": "assets/forged/vehicle_sailboat_island.glb",
+      "thumbnail_path": "thumbnails/vehicle_sailboat_island.png",
+      "bbox_m": [
+        2.887,
+        2.1,
+        1.545
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1846,
+      "bytes": 324732,
+      "sha256": "d91b63791222120e4e47b8d47972e5a69851ac7f1a38d3fc41e4f837c4c300b9",
+      "animations": [
+        "idle",
+        "sail"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 324744
+    },
+    {
+      "id": "vehicle_submarine_yellow",
+      "category": "vehicles",
+      "tags": [
+        "vehicle",
+        "submarine",
+        "ocean",
+        "explorer",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/vehicle_submarine_yellow.glb",
+      "file": "assets/forged/vehicle_submarine_yellow.glb",
+      "thumbnail_path": "thumbnails/vehicle_submarine_yellow.png",
+      "bbox_m": [
+        1.813,
+        1.5,
+        1.489
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1856,
+      "bytes": 327612,
+      "sha256": "cc9de18d51679d0e21f67e2a05a781f5c79a35b8e9432bf1a9e5187566511db7",
+      "animations": [
+        "idle",
+        "dive"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 327620
+    },
+    {
+      "id": "vehicle_tractor_farm",
+      "category": "vehicles",
+      "tags": [
+        "vehicle",
+        "tractor",
+        "farm",
+        "harvest",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/vehicle_tractor_farm.glb",
+      "file": "assets/forged/vehicle_tractor_farm.glb",
+      "thumbnail_path": "thumbnails/vehicle_tractor_farm.png",
+      "bbox_m": [
+        1.283,
+        1.65,
+        1.641
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1556,
+      "bytes": 282192,
+      "sha256": "f0e5919c0f3aa06ab34673ffc9e9be0071c0034c874253998a4f9c71643a513e",
+      "animations": [
+        "idle",
+        "drive"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 282204
+    },
+    {
+      "id": "vehicle_train_locomotive",
+      "category": "vehicles",
+      "tags": [
+        "vehicle",
+        "train",
+        "railway",
+        "cozy",
+        "toy",
+        "forged",
+        "pbr",
+        "mit"
+      ],
+      "glb_path": "assets/forged/vehicle_train_locomotive.glb",
+      "file": "assets/forged/vehicle_train_locomotive.glb",
+      "thumbnail_path": "thumbnails/vehicle_train_locomotive.png",
+      "bbox_m": [
+        1.707,
+        1.8,
+        1.698
+      ],
+      "pivot_grounded_y": 0,
+      "pivot_y_offset": 0,
+      "allow_float": false,
+      "triangles": 1819,
+      "bytes": 323796,
+      "sha256": "80eec0a2dd13ee255788d087182b088f01f69e49a78e9559fae64d88692df70d",
+      "animations": [
+        "idle",
+        "chug"
+      ],
+      "license": "MIT",
+      "source": "Wishsmith Colab GPU 3D Forge (shuttle-3.1-aesthetic + stabilityai/TripoSR, MIT)",
+      "source_url": "https://github.com/WishsmithAI/wishsmith-pantry",
+      "pantry_check_ok": true,
+      "size_bytes": 323808
     }
   ]
 }

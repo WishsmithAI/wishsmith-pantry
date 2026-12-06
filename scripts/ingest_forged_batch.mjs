@@ -99,9 +99,9 @@ function main() {
     console.log(`[FORGE INGESTED] ${finalId} (${info.triangles} tris, ${info.bytes} bytes)`);
   }
 
-  catalog.version = '1.3.0';
+  catalog.version = process.env.WISHSMITH_PANTRY_VERSION || catalog.version || '2.0.0';
   catalog.total_assets = catalog.assets.length;
-  writeFileSync(catalogPath, JSON.stringify(catalog, null, 2));
+  writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + '\n');
 
   // Refresh CATALOG.html with the updated 523 assets
   const htmlPath = join(ROOT, 'CATALOG.html');
