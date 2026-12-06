@@ -124,15 +124,23 @@ function stampGlb(filePath, item) {
         collider: { geometry: { shape: 0 } },
       };
     }
-    if (!targetNode.extensions.OMI_physics_body) {
-      targetNode.extensions.OMI_physics_body = {
-        type: 'static',
-      };
-    }
+    targetNode.extensions.OMI_physics_body = {
+      type: targetNode.extensions.OMI_physics_body?.type || 'static',
+      collider: { shape: 0 },
+    };
     if (!targetNode.extensions.OMI_physics_shape) {
       targetNode.extensions.OMI_physics_shape = {
         shape: 0,
       };
+    }
+    // Ensure ALL nodes with OMI_physics_body carry collider: { shape: 0 } for Godot 4.4.1 GLTFDocument
+    for (const n of gltf.nodes) {
+      if (n?.extensions?.OMI_physics_body && !n.extensions.OMI_physics_body.collider) {
+        n.extensions.OMI_physics_body = {
+          type: n.extensions.OMI_physics_body.type || 'static',
+          collider: { shape: 0 },
+        };
+      }
     }
   }
 
@@ -220,7 +228,7 @@ function main() {
     stamped++;
   }
 
-  catalog.version = '2.1.0';
+  catalog.version = '2.1.1';
   catalog.updated_at = new Date().toISOString();
   writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + '\n', 'utf8');
   console.log(`STAMP_SMART_GLB ok: stamped ${stamped} / ${catalog.assets.length} GLBs with KHR_physics_rigid_bodies + OMI_physics_body + wishsmith.smart_glb/1.`);

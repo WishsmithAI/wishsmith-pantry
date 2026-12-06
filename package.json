@@ -1,6 +1,6 @@
 {
   "name": "@wishsmith/pantry",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "643 verified CC0-1.0 & MIT Dual-Physics Smart GLB 3D game assets, 16 CC0 PBR materials, 3 HDRIs, 8 HTTP Range-206 CDN packs, and 4-tool stdio MCP server.",
   "license": "MIT",
   "type": "module",

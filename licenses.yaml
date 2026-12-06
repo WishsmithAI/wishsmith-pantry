@@ -1,6 +1,6 @@
 schema: wishsmith.licenses/1
 package: wishsmith-pantry
-version: "2.1.0"
+version: "2.1.1"
 code_license: MIT
 allowlist:
   - MIT

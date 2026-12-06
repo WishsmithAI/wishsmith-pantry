@@ -1,5 +1,8 @@
 # Changelog — Wishsmith Pantry
 
+## v2.1.1 (2026-12-06)
+- **Godot 4.4.1 & 4.7.2 `OMI_physics_body` Collider Fix (`643/643`):** Added `collider: { shape: 0 }` inside `OMI_physics_body` across all 643 Smart GLBs so Godot's `GLTFDocument` automatically creates `CollisionShape3D (BoxShape3D)` children inside `StaticBody3D` (`FC-RT-COLLIDER` = 0 errors), and updated `scripts/verify_godot_glbs.mjs` to enforce `collider_errors=0`.
+
 ## v2.1.0 (2026-12-06)
 - **Batches 5, 6 & 7 Integrated (`583 -> 643` Verified Dual-Physics Smart GLBs):**
   - **Batch 5 (`20` stylized humans & heroes)**, **Batch 6 (`20` mini-golf, platformer & party props)**, and **Batch 7 (`20` upright rigged & animated creatures, heroes & interactive props)** with live `Skeleton3D` + `AnimationPlayer` clips verified `20/20` in **Godot 4.4.1** and opt-in **Godot 4.7.2**.

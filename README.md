@@ -1,4 +1,4 @@
-# Wishsmith Pantry (`WishsmithAI/wishsmith-pantry` `v2.1.0`)
+# Wishsmith Pantry (`WishsmithAI/wishsmith-pantry` `v2.1.1`)
 
 **Open-Source Dual-Physics Smart GLB Asset & Material Library for AI Game Agents, Godot 4.4+, and WebGL2** — **643 Verified `.glb` Models** (`503 CC0-1.0` + `140 MIT Forged PBR` including **20 upright rigged & animated Batch 7 creatures, heroes & interactive props**), **16 CC0-1.0 1K PBR Materials** (Godot 4.4 `.tres` presets), **3 CC0-1.0 1K Sky/Studio HDRIs**, **8 HTTP Range-206 CDN Binary Packs (`pantry_pack_01..08.bin`)**, an **Interactive 360° 3D `<model-viewer>` + AR Studio**, and a **Lean 4-Tool Stdio MCP Server**.
 

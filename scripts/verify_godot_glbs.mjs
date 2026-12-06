@@ -42,6 +42,14 @@ func _walk_counts(n: Node, counts: Dictionary) -> void:
 \t\tcounts["clips"] += n.get_animation_list().size()
 \tif n is MeshInstance3D and n.mesh != null:
 \t\tcounts["meshes"] += 1
+\tif n is CollisionObject3D:
+\t\tvar has_shape := false
+\t\tfor ch in n.get_children():
+\t\t\tif ch is CollisionShape3D and ch.shape != null:
+\t\t\t\thas_shape = true
+\t\t\t\tbreak
+\t\tif not has_shape:
+\t\t\tcounts["collider_errors"] += 1
 \tfor c in n.get_children():
 \t\t_walk_counts(c, counts)
 
@@ -49,6 +57,7 @@ func _initialize() -> void:
 \tvar raw := FileAccess.get_file_as_string("res://list.json")
 \tvar items: Array = JSON.parse_string(raw)
 \tvar failures := 0
+\tvar collider_errors := 0
 \tvar batch7_ok := 0
 \tfor item in items:
 \t\tvar doc := GLTFDocument.new()
@@ -63,8 +72,12 @@ func _initialize() -> void:
 \t\t\tpush_error("FAIL generate_scene " + String(item["id"]))
 \t\t\tfailures += 1
 \t\t\tcontinue
-\t\tvar counts := {"skeletons": 0, "anim_players": 0, "clips": 0, "meshes": 0}
+\t\tvar counts := {"skeletons": 0, "anim_players": 0, "clips": 0, "meshes": 0, "collider_errors": 0}
 \t\t_walk_counts(scene, counts)
+\t\tif counts["collider_errors"] > 0:
+\t\t\tpush_error("FAIL collider " + String(item["id"]) + " CollisionObject3D missing CollisionShape3D")
+\t\t\tcollider_errors += counts["collider_errors"]
+\t\t\tfailures += 1
 \t\tif item.get("expect_rigged", false):
 \t\t\tif counts["skeletons"] < 1 or counts["clips"] < 2:
 \t\t\t\tpush_error("FAIL rig/anim " + String(item["id"]) + " skel=" + str(counts["skeletons"]) + " clips=" + str(counts["clips"]))
@@ -72,7 +85,7 @@ func _initialize() -> void:
 \t\t\telse:
 \t\t\t\tbatch7_ok += 1
 \t\tscene.free()
-\tprint("GODOT_GLB_VERIFY label=${label} total=" + str(items.size()) + " batch7_ok=" + str(batch7_ok) + " failures=" + str(failures))
+\tprint("GODOT_GLB_VERIFY label=${label} total=" + str(items.size()) + " batch7_ok=" + str(batch7_ok) + " collider_errors=" + str(collider_errors) + " failures=" + str(failures))
 \tquit(1 if failures > 0 else 0)
 `;
     writeFileSync(join(tmp, 'scripts', 'verify.gd'), gd);
