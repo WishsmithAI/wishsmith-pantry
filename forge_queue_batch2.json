@@ -1,0 +1,38 @@
+{
+  "schema": "wishsmith.forge_queue/1",
+  "requested_by": "session3",
+  "batch": "batch_2_living_animals_and_biomes",
+  "notes": "Batch 1 (20/20) integrated into wishsmith-pantry v1.3.0 (523/523 PASS) and live-verified in Chrome WebGL CDP by Session 4! Tip from Session 4 WebGL render: upright/front-facing prompts with rich warm albedo saturation look crispest.",
+  "constraints": {
+    "license": "MIT",
+    "max_triangles": 2500,
+    "pivot_grounded_y": 0.0,
+    "forward_axis": "+Z",
+    "draco_compression": false,
+    "mesh_quantization": false,
+    "texture_format": "webp_embedded",
+    "drop_dir": ".wishsmith-cache/bus/drops/pantry/batch_2_living_animals/"
+  },
+  "items": [
+    { "id": "animal_otter", "category": "animals", "priority": 1, "prompt": "cute stylized river otter sitting upright holding a bright blue pebble, rich warm chestnut brown fur, cozy 3D game asset, centered white background", "target_height_m": 0.65, "animations": ["idle", "swim"], "tags": ["animal", "mammal", "otter", "water", "cute", "living"] },
+    { "id": "animal_hedgehog", "category": "animals", "priority": 1, "prompt": "adorable round stylized hedgehog standing upright with warm amber quills and cream belly, cozy 3D game asset, centered white background", "target_height_m": 0.34, "animations": ["idle", "walk"], "tags": ["animal", "mammal", "hedgehog", "forest", "cute", "living"] },
+    { "id": "animal_sloth", "category": "animals", "priority": 1, "prompt": "happy stylized three-toed sloth sitting upright with gentle smile, warm cinnamon and cream fur, cozy 3D game art, centered white background", "target_height_m": 0.72, "animations": ["idle", "wave"], "tags": ["animal", "mammal", "sloth", "jungle", "cute", "living"] },
+    { "id": "animal_flamingo", "category": "animals", "priority": 1, "prompt": "stylized vibrant coral-pink flamingo standing tall on sturdy legs, graceful curved neck, cozy 3D game asset, centered white background", "target_height_m": 1.25, "animations": ["idle", "walk"], "tags": ["animal", "bird", "flamingo", "tropical", "living"] },
+    { "id": "animal_turtle", "category": "animals", "priority": 1, "prompt": "cheerful stylized emerald-green box turtle with patterned amber hexagonal shell, bright friendly eyes, cozy 3D game asset, centered white background", "target_height_m": 0.38, "animations": ["idle", "walk"], "tags": ["animal", "reptile", "turtle", "pond", "living"] },
+    { "id": "animal_bunny", "category": "animals", "priority": 1, "prompt": "fluffy stylized lop-eared bunny sitting upright with warm caramel fur and pink nose, cozy 3D game asset, centered white background", "target_height_m": 0.48, "animations": ["idle", "hop"], "tags": ["animal", "mammal", "bunny", "rabbit", "farm", "cute", "living"] },
+    { "id": "animal_duckling", "category": "animals", "priority": 1, "prompt": "plump bright golden-yellow stylized duckling standing upright with orange webbed feet and beak, cozy 3D game asset, centered white background", "target_height_m": 0.36, "animations": ["idle", "waddle"], "tags": ["animal", "bird", "duck", "pond", "cute", "living"] },
+    { "id": "animal_corgi", "category": "animals", "priority": 1, "prompt": "happy stylized Pembroke Welsh Corgi dog sitting upright with big pointy ears, rich orange-tan and white coat, cozy 3D game asset, centered white background", "target_height_m": 0.56, "animations": ["idle", "walk"], "tags": ["animal", "mammal", "dog", "corgi", "pet", "cute", "living"] },
+    { "id": "animal_cat_calico", "category": "animals", "priority": 1, "prompt": "charming stylized calico cat sitting neatly upright with orange, white, and dark patches and curled tail, cozy 3D game asset, centered white background", "target_height_m": 0.52, "animations": ["idle", "walk"], "tags": ["animal", "mammal", "cat", "pet", "cozy", "living"] },
+    { "id": "animal_panda_giant", "category": "animals", "priority": 1, "prompt": "plump stylized giant panda sitting upright holding a green bamboo shoot, crisp black and white fur, cozy 3D game asset, centered white background", "target_height_m": 1.15, "animations": ["idle", "walk"], "tags": ["animal", "mammal", "panda", "bamboo", "cute", "living"] },
+    { "id": "animal_squirrel", "category": "animals", "priority": 2, "prompt": "lively stylized red squirrel sitting upright holding an acorn with huge fluffy tail, cozy 3D game asset, centered white background", "target_height_m": 0.42, "animations": ["idle", "hop"], "tags": ["animal", "mammal", "squirrel", "forest", "living"] },
+    { "id": "animal_ladybug", "category": "animals", "priority": 2, "prompt": "cute glossy bright-red stylized ladybug with black polka dots and smiling face, cozy 3D biology game asset, centered white background", "target_height_m": 0.26, "animations": ["idle", "walk"], "tags": ["animal", "insect", "ladybug", "garden", "biology", "living"] },
+    { "id": "animal_butterfly", "category": "animals", "priority": 2, "prompt": "stylized monarch butterfly perched upright with vivid orange and black patterned wings, cozy 3D biology game asset, centered white background", "target_height_m": 0.35, "animations": ["idle", "flutter"], "tags": ["animal", "insect", "butterfly", "pollinator", "biology", "living"] },
+    { "id": "animal_dolphin", "category": "animals", "priority": 2, "prompt": "playful stylized sky-blue dolphin leaping gracefully on a small wave splash base, cozy 3D ocean game asset, centered white background", "target_height_m": 0.95, "animations": ["idle", "swim"], "tags": ["animal", "marine", "dolphin", "ocean", "living"] },
+    { "id": "animal_whale_baby", "category": "animals", "priority": 2, "prompt": "adorable round stylized baby blue whale with tiny water spout and cheerful smile, cozy 3D ocean game asset, centered white background", "target_height_m": 1.10, "animations": ["idle", "swim"], "tags": ["animal", "marine", "whale", "ocean", "cute", "living"] },
+    { "id": "animal_unicorn_baby", "category": "creatures", "priority": 2, "prompt": "magical stylized baby unicorn standing upright with pearlescent white coat, golden horn, and pastel rainbow mane, cozy 3D game asset, centered white background", "target_height_m": 0.98, "animations": ["idle", "trot"], "tags": ["creature", "unicorn", "fantasy", "cute", "living"] },
+    { "id": "prop_treehouse_cozy", "category": "architecture", "priority": 2, "prompt": "whimsical stylized wooden treehouse built into a lush green oak tree with rope ladder and warm glowing windows, cozy 3D game asset, centered white background", "target_height_m": 4.0, "animations": [], "tags": ["architecture", "treehouse", "cozy", "forest"] },
+    { "id": "prop_lighthouse_coastal", "category": "architecture", "priority": 2, "prompt": "charming stylized red-and-white striped coastal lighthouse with brass lantern room and rocky base, cozy 3D game asset, centered white background", "target_height_m": 4.5, "animations": [], "tags": ["architecture", "lighthouse", "harbor", "coastal"] },
+    { "id": "prop_pirate_ship", "category": "vehicles", "priority": 2, "prompt": "chunky stylized wooden toy pirate galleon ship with cream sails and red pennant flag, cozy 3D game asset, centered white background", "target_height_m": 3.2, "animations": [], "tags": ["vehicle", "ship", "pirate", "ocean"] },
+    { "id": "prop_hot_air_balloon", "category": "vehicles", "priority": 2, "prompt": "colorful stylized striped hot air balloon resting on woven wicker basket, vivid red yellow and blue panels, cozy 3D game asset, centered white background", "target_height_m": 3.6, "animations": [], "tags": ["vehicle", "balloon", "sky", "glider"] }
+  ]
+}
