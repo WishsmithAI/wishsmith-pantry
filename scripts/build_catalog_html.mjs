@@ -6,13 +6,15 @@
  *  - Click any of the 523+ cards to open an interactive 360° rotatable 3D <model-viewer> modal (+ AR support)
  *  - 1-click Copy Godot 4 GDScript / Three.js / MCP JSON snippet + direct .glb download
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 const catalog = JSON.parse(readFileSync(join(ROOT, 'catalog.json'), 'utf8'));
+const matPath = join(ROOT, 'materials.json');
+const matData = existsSync(matPath) ? JSON.parse(readFileSync(matPath, 'utf8')) : { materials: [], hdris: [] };
 
 const html = `<!doctype html>
 <html lang="en">
@@ -76,6 +78,7 @@ const html = `<!doctype html>
     <div class="badges">
       <div class="pill" id="count-badge">${catalog.assets.length} Verified Assets</div>
       <div class="pill mit">20 Forged MIT PBR Animals</div>
+      <div class="pill">${matData.materials.length} CC0 PBR Materials + ${matData.hdris.length} HDRIs</div>
       <div class="pill">4-Tool MCP Ready</div>
     </div>
   </header>
@@ -89,6 +92,11 @@ const html = `<!doctype html>
   </div>
   <div id="tabs" class="tabs"></div>
   <div id="grid" class="grid"></div>
+  <section id="pbr-section" style="max-width:1360px;margin:36px auto 0;border-top:1px solid var(--border);padding-top:24px;">
+    <h2 style="font-size:22px;color:var(--gold);margin-bottom:6px;">CC0-1.0 1K PBR Materials &amp; Studio HDRIs (Poly Haven)</h2>
+    <p class="sub" style="margin-bottom:16px;">Albedo + OpenGL Normal + Roughness + ready-to-load Godot 4.4 <code>.tres</code> StandardMaterial3D presets.</p>
+    <div id="mat-grid" class="grid"></div>
+  </section>
 
   <div id="modal-bg" class="modal-bg">
     <div class="modal">
@@ -111,6 +119,8 @@ const html = `<!doctype html>
 
   <script>
     const ASSETS = ${JSON.stringify(catalog.assets)};
+    const MATERIALS = ${JSON.stringify(matData.materials || [])};
+    const HDRIS = ${JSON.stringify(matData.hdris || [])};
     const qEl = document.getElementById('q');
     const licEl = document.getElementById('lic');
     const tabsEl = document.getElementById('tabs');
@@ -179,9 +189,30 @@ const html = `<!doctype html>
     licEl.addEventListener('change', render);
     renderTabs();
     render();
+    const matGrid = document.getElementById('mat-grid');
+    if (matGrid && MATERIALS.length) {
+      matGrid.innerHTML = MATERIALS.map(m => \`
+        <div class="card" onclick="navigator.clipboard?.writeText('var mat = load(&quot;res://\${m.godot_tres_path}&quot;)');this.querySelector('.meta').textContent='Copied Godot 4 .tres snippet!'">
+          <div class="thumb"><img src="\${m.albedo_path}" alt="\${m.name}" loading="lazy" style="object-fit:cover;" /><span class="lic">CC0-1.0</span></div>
+          <div class="body">
+            <div class="id">\${m.id}</div>
+            <div class="meta">\${m.name} · 1K PBR · Click to copy .tres</div>
+            <div class="tags">\${(m.tags||[]).slice(0,4).map(t => \`<span class="tag">\${t}</span>\`).join('')}</div>
+          </div>
+        </div>\`).join('') + HDRIS.map(h => \`
+        <div class="card" onclick="navigator.clipboard?.writeText('\${h.hdr_path}');this.querySelector('.meta').textContent='Copied HDRI path!'">
+          <div class="thumb" style="background:linear-gradient(135deg,#0ea5e9,#f59e0b);"><div style="font-size:28px;font-weight:900;color:#0f172a;">HDRI 1K</div><span class="lic">CC0-1.0</span></div>
+          <div class="body">
+            <div class="id">\${h.id}</div>
+            <div class="meta">\${h.name} · 1K .HDR · Click to copy path</div>
+            <div class="tags">\${(h.tags||[]).slice(0,4).map(t => \`<span class="tag">\${t}</span>\`).join('')}</div>
+          </div>
+        </div>\`).join('');
+    }
   </script>
 </body>
 </html>`;
 
 writeFileSync(join(ROOT, 'CATALOG.html'), html);
-console.log(`Built interactive 360° 3D <model-viewer> CATALOG.html (${catalog.assets.length} assets).`);
+writeFileSync(join(ROOT, 'index.html'), html);
+console.log(`Built interactive 360° 3D <model-viewer> CATALOG.html + index.html (${catalog.assets.length} assets + ${matData.materials.length} PBR materials + ${matData.hdris.length} HDRIs).`);

@@ -1,0 +1,365 @@
+{
+  "schema": "wishsmith.pantry_materials/1",
+  "generated_at": "2026-12-06T02:44:08.786Z",
+  "license": "CC0-1.0",
+  "attribution": "Poly Haven (CC0-1.0 Public Domain)",
+  "total_materials": 16,
+  "total_hdris": 3,
+  "materials": [
+    {
+      "id": "pbr_meadow_grass",
+      "name": "Meadow Grass",
+      "source_slug": "aerial_grass_rock",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "grass",
+        "nature",
+        "ground",
+        "golf",
+        "farm"
+      ],
+      "albedo_path": "materials/pbr_meadow_grass/albedo.jpg",
+      "normal_gl_path": "materials/pbr_meadow_grass/normal_gl.jpg",
+      "roughness_path": "materials/pbr_meadow_grass/roughness.jpg",
+      "godot_tres_path": "materials/pbr_meadow_grass/pbr_meadow_grass.tres",
+      "size_bytes": 1933825
+    },
+    {
+      "id": "pbr_beach_sand",
+      "name": "Beach Sand",
+      "source_slug": "aerial_sand",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "sand",
+        "beach",
+        "desert",
+        "bunker"
+      ],
+      "albedo_path": "materials/pbr_beach_sand/albedo.jpg",
+      "normal_gl_path": "materials/pbr_beach_sand/normal_gl.jpg",
+      "roughness_path": "materials/pbr_beach_sand/roughness.jpg",
+      "godot_tres_path": "materials/pbr_beach_sand/pbr_beach_sand.tres",
+      "size_bytes": 1361563
+    },
+    {
+      "id": "pbr_alpine_snow",
+      "name": "Alpine Snow",
+      "source_slug": "asphalt_snow",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "snow",
+        "ice",
+        "winter",
+        "tundra"
+      ],
+      "albedo_path": "materials/pbr_alpine_snow/albedo.jpg",
+      "normal_gl_path": "materials/pbr_alpine_snow/normal_gl.jpg",
+      "roughness_path": "materials/pbr_alpine_snow/roughness.jpg",
+      "godot_tres_path": "materials/pbr_alpine_snow/pbr_alpine_snow.tres",
+      "size_bytes": 3242804
+    },
+    {
+      "id": "pbr_village_cobble",
+      "name": "Village Cobblestone",
+      "source_slug": "cobblestone_01",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "stone",
+        "cobble",
+        "town",
+        "path"
+      ],
+      "albedo_path": "materials/pbr_village_cobble/albedo.jpg",
+      "normal_gl_path": "materials/pbr_village_cobble/normal_gl.jpg",
+      "roughness_path": "materials/pbr_village_cobble/roughness.jpg",
+      "godot_tres_path": "materials/pbr_village_cobble/pbr_village_cobble.tres",
+      "size_bytes": 1459409
+    },
+    {
+      "id": "pbr_cozy_wood_planks",
+      "name": "Cozy Wood Planks",
+      "source_slug": "black_painted_planks",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "wood",
+        "planks",
+        "cabin",
+        "floor"
+      ],
+      "albedo_path": "materials/pbr_cozy_wood_planks/albedo.jpg",
+      "normal_gl_path": "materials/pbr_cozy_wood_planks/normal_gl.jpg",
+      "roughness_path": "materials/pbr_cozy_wood_planks/roughness.jpg",
+      "godot_tres_path": "materials/pbr_cozy_wood_planks/pbr_cozy_wood_planks.tres",
+      "size_bytes": 1665132
+    },
+    {
+      "id": "pbr_red_brick",
+      "name": "Red Brick Wall",
+      "source_slug": "brick_4",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "brick",
+        "wall",
+        "architecture",
+        "castle"
+      ],
+      "albedo_path": "materials/pbr_red_brick/albedo.jpg",
+      "normal_gl_path": "materials/pbr_red_brick/normal_gl.jpg",
+      "roughness_path": "materials/pbr_red_brick/roughness.jpg",
+      "godot_tres_path": "materials/pbr_red_brick/pbr_red_brick.tres",
+      "size_bytes": 1001874
+    },
+    {
+      "id": "pbr_racetrack_asphalt",
+      "name": "Racetrack Asphalt",
+      "source_slug": "aerial_asphalt_01",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "asphalt",
+        "road",
+        "kart",
+        "track"
+      ],
+      "albedo_path": "materials/pbr_racetrack_asphalt/albedo.jpg",
+      "normal_gl_path": "materials/pbr_racetrack_asphalt/normal_gl.jpg",
+      "roughness_path": "materials/pbr_racetrack_asphalt/roughness.jpg",
+      "godot_tres_path": "materials/pbr_racetrack_asphalt/pbr_racetrack_asphalt.tres",
+      "size_bytes": 1507815
+    },
+    {
+      "id": "pbr_farm_soil",
+      "name": "Farm Soil",
+      "source_slug": "aerial_mud_1",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "soil",
+        "dirt",
+        "farm",
+        "crop"
+      ],
+      "albedo_path": "materials/pbr_farm_soil/albedo.jpg",
+      "normal_gl_path": "materials/pbr_farm_soil/normal_gl.jpg",
+      "roughness_path": "materials/pbr_farm_soil/roughness.jpg",
+      "godot_tres_path": "materials/pbr_farm_soil/pbr_farm_soil.tres",
+      "size_bytes": 1671468
+    },
+    {
+      "id": "pbr_mountain_rock",
+      "name": "Mountain Rock",
+      "source_slug": "aerial_ground_rock",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "rock",
+        "stone",
+        "cliff",
+        "dungeon"
+      ],
+      "albedo_path": "materials/pbr_mountain_rock/albedo.jpg",
+      "normal_gl_path": "materials/pbr_mountain_rock/normal_gl.jpg",
+      "roughness_path": "materials/pbr_mountain_rock/roughness.jpg",
+      "godot_tres_path": "materials/pbr_mountain_rock/pbr_mountain_rock.tres",
+      "size_bytes": 1590351
+    },
+    {
+      "id": "pbr_palace_marble",
+      "name": "Palace Marble",
+      "source_slug": "anti_skid_tiles",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "marble",
+        "tile",
+        "interior",
+        "palace"
+      ],
+      "albedo_path": "materials/pbr_palace_marble/albedo.jpg",
+      "normal_gl_path": "materials/pbr_palace_marble/normal_gl.jpg",
+      "roughness_path": "materials/pbr_palace_marble/roughness.jpg",
+      "godot_tres_path": "materials/pbr_palace_marble/pbr_palace_marble.tres",
+      "size_bytes": 1943525
+    },
+    {
+      "id": "pbr_forest_bark",
+      "name": "Forest Tree Bark",
+      "source_slug": "bark_bluegum",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "bark",
+        "wood",
+        "tree",
+        "forest"
+      ],
+      "albedo_path": "materials/pbr_forest_bark/albedo.jpg",
+      "normal_gl_path": "materials/pbr_forest_bark/normal_gl.jpg",
+      "roughness_path": "materials/pbr_forest_bark/roughness.jpg",
+      "godot_tres_path": "materials/pbr_forest_bark/pbr_forest_bark.tres",
+      "size_bytes": 2341355
+    },
+    {
+      "id": "pbr_cottage_roof",
+      "name": "Cottage Roof Shingles",
+      "source_slug": "ceramic_roof_01",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "roof",
+        "shingles",
+        "cottage",
+        "architecture"
+      ],
+      "albedo_path": "materials/pbr_cottage_roof/albedo.jpg",
+      "normal_gl_path": "materials/pbr_cottage_roof/normal_gl.jpg",
+      "roughness_path": "materials/pbr_cottage_roof/roughness.jpg",
+      "godot_tres_path": "materials/pbr_cottage_roof/pbr_cottage_roof.tres",
+      "size_bytes": 1504815
+    },
+    {
+      "id": "pbr_cozy_fabric",
+      "name": "Cozy Woven Fabric",
+      "source_slug": "denim_fabric",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "fabric",
+        "cloth",
+        "interior",
+        "furniture"
+      ],
+      "albedo_path": "materials/pbr_cozy_fabric/albedo.jpg",
+      "normal_gl_path": "materials/pbr_cozy_fabric/normal_gl.jpg",
+      "roughness_path": "materials/pbr_cozy_fabric/roughness.jpg",
+      "godot_tres_path": "materials/pbr_cozy_fabric/pbr_cozy_fabric.tres",
+      "size_bytes": 1828928
+    },
+    {
+      "id": "pbr_brushed_metal",
+      "name": "Brushed Metal",
+      "source_slug": "blue_metal_plate",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "metal",
+        "sci-fi",
+        "space",
+        "industrial"
+      ],
+      "albedo_path": "materials/pbr_brushed_metal/albedo.jpg",
+      "normal_gl_path": "materials/pbr_brushed_metal/normal_gl.jpg",
+      "roughness_path": "materials/pbr_brushed_metal/roughness.jpg",
+      "godot_tres_path": "materials/pbr_brushed_metal/pbr_brushed_metal.tres",
+      "size_bytes": 1036398
+    },
+    {
+      "id": "pbr_garden_gravel",
+      "name": "Garden Gravel",
+      "source_slug": "bicolour_gravel",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "gravel",
+        "path",
+        "garden",
+        "ground"
+      ],
+      "albedo_path": "materials/pbr_garden_gravel/albedo.jpg",
+      "normal_gl_path": "materials/pbr_garden_gravel/normal_gl.jpg",
+      "roughness_path": "materials/pbr_garden_gravel/roughness.jpg",
+      "godot_tres_path": "materials/pbr_garden_gravel/pbr_garden_gravel.tres",
+      "size_bytes": 3519333
+    },
+    {
+      "id": "pbr_smooth_concrete",
+      "name": "Smooth Concrete",
+      "source_slug": "anti_slip_concrete",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "concrete",
+        "urban",
+        "city",
+        "court"
+      ],
+      "albedo_path": "materials/pbr_smooth_concrete/albedo.jpg",
+      "normal_gl_path": "materials/pbr_smooth_concrete/normal_gl.jpg",
+      "roughness_path": "materials/pbr_smooth_concrete/roughness.jpg",
+      "godot_tres_path": "materials/pbr_smooth_concrete/pbr_smooth_concrete.tres",
+      "size_bytes": 2301326
+    }
+  ],
+  "hdris": [
+    {
+      "id": "hdri_sunny_meadow",
+      "name": "Sunny Meadow Sky",
+      "source_slug": "abandoned_parking",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "sky",
+        "day",
+        "outdoor",
+        "sunny"
+      ],
+      "hdr_path": "hdris/hdri_sunny_meadow.hdr",
+      "size_bytes": 1622097
+    },
+    {
+      "id": "hdri_golden_sunset",
+      "name": "Golden Sunset Sky",
+      "source_slug": "aarfontein_dusk",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "sky",
+        "sunset",
+        "warm",
+        "outdoor"
+      ],
+      "hdr_path": "hdris/hdri_golden_sunset.hdr",
+      "size_bytes": 1597055
+    },
+    {
+      "id": "hdri_clean_studio",
+      "name": "Clean Studio Softbox",
+      "source_slug": "art_studio",
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "resolution": "1k",
+      "tags": [
+        "studio",
+        "neutral",
+        "showcase",
+        "indoor"
+      ],
+      "hdr_path": "hdris/hdri_clean_studio.hdr",
+      "size_bytes": 1698243
+    }
+  ]
+}
