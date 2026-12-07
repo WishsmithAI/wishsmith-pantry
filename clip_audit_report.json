@@ -1,10 +1,11 @@
 {
   "schema": "wishsmith.pantry_clip_audit/1",
-  "generated_at": "2026-12-07T16:20:51.115Z",
+  "generated_at": "2026-12-07T21:06:53.988Z",
   "fix_applied": false,
   "total_assets": 643,
   "animated_assets": 37,
   "rigged_assets": 36,
+  "jpeg_texture_violations": 0,
   "mismatch_count_before": 0,
   "mismatch_count_after": 0,
   "fixed_count": 0,

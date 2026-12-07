@@ -27,7 +27,26 @@ function parseGlbClipTruth(glbPath) {
   const gltf = JSON.parse(buf.subarray(20, 20 + chunkLen).toString('utf8'));
   const embedded_animations = (gltf.animations || []).map((a, i) => a.name || `clip_${i}`);
   const has_skin = Array.isArray(gltf.skins) && gltf.skins.length > 0;
-  return { embedded_animations, has_skin };
+  const binStart = 20 + chunkLen + 8;
+  const hasBin = binStart <= buf.length && buf.subarray(20 + chunkLen + 4, 20 + chunkLen + 8).toString('ascii') === 'BIN\0';
+  const bvs = Array.isArray(gltf.bufferViews) ? gltf.bufferViews : [];
+  let has_jpeg = false;
+  for (const img of gltf.images || []) {
+    const mime = String(img?.mimeType || '').toLowerCase();
+    const uri = String(img?.uri || '').toLowerCase();
+    if (mime === 'image/jpeg' || mime === 'image/jpg' || /\.jpe?g(?:\?|$)/.test(uri)) {
+      has_jpeg = true;
+      break;
+    }
+    if (hasBin && Number.isInteger(img?.bufferView) && bvs[img.bufferView]) {
+      const off = binStart + Number(bvs[img.bufferView].byteOffset || 0);
+      if (off + 3 <= buf.length && buf[off] === 0xff && buf[off + 1] === 0xd8 && buf[off + 2] === 0xff) {
+        has_jpeg = true;
+        break;
+      }
+    }
+  }
+  return { embedded_animations, has_skin, has_jpeg };
 }
 
 function arraysEqual(a, b) {
@@ -42,6 +61,7 @@ function auditCatalog({ fixCatalog }) {
 
   let animatedAssets = 0;
   let riggedAssets = 0;
+  let jpegViolations = 0;
   let mismatchCountBefore = 0;
   let fixedCount = 0;
   let catalogMutated = false;
@@ -56,7 +76,11 @@ function auditCatalog({ fixCatalog }) {
       throw new Error(`Missing GLB file for ${item.id}: ${relPath}`);
     }
 
-    const { embedded_animations, has_skin } = parseGlbClipTruth(absPath);
+    const { embedded_animations, has_skin, has_jpeg } = parseGlbClipTruth(absPath);
+    if (has_jpeg) {
+      jpegViolations++;
+      throw new Error(`GLB_JPEG_FORBIDDEN (godot#126124): ${relPath} embeds image/jpeg texture`);
+    }
     if (embedded_animations.length > 0) animatedAssets++;
     if (has_skin) riggedAssets++;
 
@@ -124,6 +148,7 @@ function auditCatalog({ fixCatalog }) {
     total_assets: assets.length,
     animated_assets: animatedAssets,
     rigged_assets: riggedAssets,
+    jpeg_texture_violations: jpegViolations,
     mismatch_count_before: mismatchCountBefore,
     mismatch_count_after: fixCatalog ? 0 : mismatchCountBefore,
     fixed_count: fixedCount,
