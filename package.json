@@ -16,7 +16,8 @@
     "mcp:test": "node bin/pantry-mcp.mjs --self-test",
     "verify-v220": "node scripts/verify_pantry_v220.mjs",
     "audit-clips": "node scripts/audit_glb_clips.mjs",
-    "verify": "node bin/pantry-mcp.mjs --self-test && node scripts/verify_pantry_v220.mjs && node scripts/audit_glb_clips.mjs && node scripts/provenance_check.mjs"
+    "verify-crossmanifest": "node scripts/verify_arcade_clip_crossmanifest.mjs",
+    "verify": "node bin/pantry-mcp.mjs --self-test && node scripts/verify_pantry_v220.mjs && node scripts/audit_glb_clips.mjs && node scripts/verify_arcade_clip_crossmanifest.mjs && node scripts/provenance_check.mjs"
   },
   "keywords": [
     "wishsmith",

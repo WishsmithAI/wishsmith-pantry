@@ -10,13 +10,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Checkout wishsmith-arcade (cross-manifest clip verification)
+        uses: actions/checkout@v4
+        with:
+          repository: WishsmithAI/wishsmith-arcade
+          path: cache/wishsmith-arcade
+          sparse-checkout: |
+            arcade_catalog.json
+            builds/godot
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify 4-Tool MCP Server, Catalog & Provenance
+      - name: Verify 4-Tool MCP Server, Catalog, Cross-Manifest Clips & Provenance
         run: |
           node ./bin/pantry-mcp.mjs --self-test
           node ./scripts/verify_pantry_v220.mjs
           node ./scripts/audit_glb_clips.mjs
+          node ./scripts/verify_arcade_clip_crossmanifest.mjs
           node ./scripts/provenance_check.mjs
           node -e "const c=JSON.parse(require('fs').readFileSync('catalog.json','utf8')); if(c.schema!=='wishsmith.pantry_catalog/1'||c.assets.length<643) process.exit(1); console.log('CATALOG_OK', c.assets.length);"
