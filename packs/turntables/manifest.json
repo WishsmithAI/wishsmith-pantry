@@ -1,7 +1,7 @@
 {
   "schema": "wishsmith.pantry_turntables/1",
   "codec": "av1_nvenc",
-  "count": 8,
+  "count": 37,
   "items": [
     {
       "id": "animal_cow",
@@ -58,6 +58,209 @@
       "webp_bytes": 4258,
       "av1_mp4": "packs/turntables/char_barbarian_av1.mp4",
       "av1_bytes": 32202
+    },
+    {
+      "id": "char_knight",
+      "webp": "packs/turntables/char_knight.webp",
+      "webp_bytes": 4038,
+      "av1_mp4": "packs/turntables/char_knight_av1.mp4",
+      "av1_bytes": 35771
+    },
+    {
+      "id": "char_mage",
+      "webp": "packs/turntables/char_mage.webp",
+      "webp_bytes": 4460,
+      "av1_mp4": "packs/turntables/char_mage_av1.mp4",
+      "av1_bytes": 31147
+    },
+    {
+      "id": "char_rogue",
+      "webp": "packs/turntables/char_rogue.webp",
+      "webp_bytes": 3562,
+      "av1_mp4": "packs/turntables/char_rogue_av1.mp4",
+      "av1_bytes": 28010
+    },
+    {
+      "id": "char_rogue_hooded",
+      "webp": "packs/turntables/char_rogue_hooded.webp",
+      "webp_bytes": 3602,
+      "av1_mp4": "packs/turntables/char_rogue_hooded_av1.mp4",
+      "av1_bytes": 28363
+    },
+    {
+      "id": "char_explorer",
+      "webp": "packs/turntables/char_explorer.webp",
+      "webp_bytes": 2056,
+      "av1_mp4": "packs/turntables/char_explorer_av1.mp4",
+      "av1_bytes": 20521
+    },
+    {
+      "id": "char_skeleton_mage",
+      "webp": "packs/turntables/char_skeleton_mage.webp",
+      "webp_bytes": 4840,
+      "av1_mp4": "packs/turntables/char_skeleton_mage_av1.mp4",
+      "av1_bytes": 34044
+    },
+    {
+      "id": "char_skeleton_minion",
+      "webp": "packs/turntables/char_skeleton_minion.webp",
+      "webp_bytes": 7118,
+      "av1_mp4": "packs/turntables/char_skeleton_minion_av1.mp4",
+      "av1_bytes": 45390
+    },
+    {
+      "id": "char_skeleton_rogue",
+      "webp": "packs/turntables/char_skeleton_rogue.webp",
+      "webp_bytes": 4900,
+      "av1_mp4": "packs/turntables/char_skeleton_rogue_av1.mp4",
+      "av1_bytes": 27826
+    },
+    {
+      "id": "char_skeleton_warrior",
+      "webp": "packs/turntables/char_skeleton_warrior.webp",
+      "webp_bytes": 6136,
+      "av1_mp4": "packs/turntables/char_skeleton_warrior_av1.mp4",
+      "av1_bytes": 39160
+    },
+    {
+      "id": "anim_koala_cute",
+      "webp": "packs/turntables/anim_koala_cute.webp",
+      "webp_bytes": 4222,
+      "av1_mp4": "packs/turntables/anim_koala_cute_av1.mp4",
+      "av1_bytes": 29722
+    },
+    {
+      "id": "anim_dairy_cow",
+      "webp": "packs/turntables/anim_dairy_cow.webp",
+      "webp_bytes": 4378,
+      "av1_mp4": "packs/turntables/anim_dairy_cow_av1.mp4",
+      "av1_bytes": 32465
+    },
+    {
+      "id": "anim_rain_frog",
+      "webp": "packs/turntables/anim_rain_frog.webp",
+      "webp_bytes": 5264,
+      "av1_mp4": "packs/turntables/anim_rain_frog_av1.mp4",
+      "av1_bytes": 30790
+    },
+    {
+      "id": "anim_friendly_spider",
+      "webp": "packs/turntables/anim_friendly_spider.webp",
+      "webp_bytes": 4840,
+      "av1_mp4": "packs/turntables/anim_friendly_spider_av1.mp4",
+      "av1_bytes": 28737
+    },
+    {
+      "id": "anim_red_panda",
+      "webp": "packs/turntables/anim_red_panda.webp",
+      "webp_bytes": 4100,
+      "av1_mp4": "packs/turntables/anim_red_panda_av1.mp4",
+      "av1_bytes": 26584
+    },
+    {
+      "id": "anim_baby_trex",
+      "webp": "packs/turntables/anim_baby_trex.webp",
+      "webp_bytes": 4572,
+      "av1_mp4": "packs/turntables/anim_baby_trex_av1.mp4",
+      "av1_bytes": 32670
+    },
+    {
+      "id": "anim_penguin_waddle",
+      "webp": "packs/turntables/anim_penguin_waddle.webp",
+      "webp_bytes": 3676,
+      "av1_mp4": "packs/turntables/anim_penguin_waddle_av1.mp4",
+      "av1_bytes": 26597
+    },
+    {
+      "id": "anim_earthworm_buddy",
+      "webp": "packs/turntables/anim_earthworm_buddy.webp",
+      "webp_bytes": 6038,
+      "av1_mp4": "packs/turntables/anim_earthworm_buddy_av1.mp4",
+      "av1_bytes": 35280
+    },
+    {
+      "id": "anim_hero_adventurer",
+      "webp": "packs/turntables/anim_hero_adventurer.webp",
+      "webp_bytes": 3980,
+      "av1_mp4": "packs/turntables/anim_hero_adventurer_av1.mp4",
+      "av1_bytes": 30623
+    },
+    {
+      "id": "anim_hero_knight",
+      "webp": "packs/turntables/anim_hero_knight.webp",
+      "webp_bytes": 3516,
+      "av1_mp4": "packs/turntables/anim_hero_knight_av1.mp4",
+      "av1_bytes": 28292
+    },
+    {
+      "id": "anim_hero_wizard",
+      "webp": "packs/turntables/anim_hero_wizard.webp",
+      "webp_bytes": 3830,
+      "av1_mp4": "packs/turntables/anim_hero_wizard_av1.mp4",
+      "av1_bytes": 27842
+    },
+    {
+      "id": "anim_hero_racer",
+      "webp": "packs/turntables/anim_hero_racer.webp",
+      "webp_bytes": 3076,
+      "av1_mp4": "packs/turntables/anim_hero_racer_av1.mp4",
+      "av1_bytes": 27269
+    },
+    {
+      "id": "anim_hero_gardener",
+      "webp": "packs/turntables/anim_hero_gardener.webp",
+      "webp_bytes": 3566,
+      "av1_mp4": "packs/turntables/anim_hero_gardener_av1.mp4",
+      "av1_bytes": 30477
+    },
+    {
+      "id": "anim_hero_chef",
+      "webp": "packs/turntables/anim_hero_chef.webp",
+      "webp_bytes": 2956,
+      "av1_mp4": "packs/turntables/anim_hero_chef_av1.mp4",
+      "av1_bytes": 28400
+    },
+    {
+      "id": "anim_golf_windmill_spin",
+      "webp": "packs/turntables/anim_golf_windmill_spin.webp",
+      "webp_bytes": 4434,
+      "av1_mp4": "packs/turntables/anim_golf_windmill_spin_av1.mp4",
+      "av1_bytes": 32528
+    },
+    {
+      "id": "anim_plat_warp_pipe_tube",
+      "webp": "packs/turntables/anim_plat_warp_pipe_tube.webp",
+      "webp_bytes": 4224,
+      "av1_mp4": "packs/turntables/anim_plat_warp_pipe_tube_av1.mp4",
+      "av1_bytes": 29230
+    },
+    {
+      "id": "anim_plat_spring_bounce",
+      "webp": "packs/turntables/anim_plat_spring_bounce.webp",
+      "webp_bytes": 4350,
+      "av1_mp4": "packs/turntables/anim_plat_spring_bounce_av1.mp4",
+      "av1_bytes": 31674
+    },
+    {
+      "id": "anim_party_treasure_chest",
+      "webp": "packs/turntables/anim_party_treasure_chest.webp",
+      "webp_bytes": 4854,
+      "av1_mp4": "packs/turntables/anim_party_treasure_chest_av1.mp4",
+      "av1_bytes": 32197
+    },
+    {
+      "id": "anim_party_prize_wheel_spin",
+      "webp": "packs/turntables/anim_party_prize_wheel_spin.webp",
+      "webp_bytes": 4294,
+      "av1_mp4": "packs/turntables/anim_party_prize_wheel_spin_av1.mp4",
+      "av1_bytes": 26624
+    },
+    {
+      "id": "anim_cozy_lantern_sway",
+      "webp": "packs/turntables/anim_cozy_lantern_sway.webp",
+      "webp_bytes": 3822,
+      "av1_mp4": "packs/turntables/anim_cozy_lantern_sway_av1.mp4",
+      "av1_bytes": 28484
     }
   ]
 }

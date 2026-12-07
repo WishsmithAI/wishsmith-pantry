@@ -1,347 +1,5158 @@
 {
-  "schema": "wishsmith.pantry_web_fast/1",
-  "updated_ts": "2026-12-07T15:44:32.910Z",
-  "built_count": 48,
+  "schema": "wishsmith.pantry_web_fast/2",
+  "updated_ts": "2026-12-07T16:19:26.767Z",
+  "output_location": "release_v2.4.0/pantry_web_fast_643.tar.zst",
+  "built_count": 643,
   "skipped_count": 0,
-  "total_original_bytes": 46363516,
-  "total_web_fast_bytes": 31405908,
-  "overall_ratio": 0.677,
+  "physics_preserved_count": 643,
+  "textures_compressed_count": 146,
+  "total_original_bytes": 107890848,
+  "total_web_fast_bytes": 54329836,
+  "overall_ratio": 0.504,
   "assets": {
     "char_skeleton_warrior": {
-      "file": "packs/web_fast/char_skeleton_warrior.web.glb",
+      "file": "char_skeleton_warrior.web.glb",
       "original_bytes": 4042632,
-      "web_fast_bytes": 3316700,
+      "web_fast_bytes": 3313908,
       "ratio": 0.82,
-      "meshopt": true
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "char_skeleton_rogue": {
-      "file": "packs/web_fast/char_skeleton_rogue.web.glb",
+      "file": "char_skeleton_rogue.web.glb",
       "original_bytes": 4041164,
-      "web_fast_bytes": 3312736,
-      "ratio": 0.82,
-      "meshopt": true
+      "web_fast_bytes": 3309944,
+      "ratio": 0.819,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "char_skeleton_minion": {
-      "file": "packs/web_fast/char_skeleton_minion.web.glb",
+      "file": "char_skeleton_minion.web.glb",
       "original_bytes": 4014816,
-      "web_fast_bytes": 3303804,
-      "ratio": 0.823,
-      "meshopt": true
+      "web_fast_bytes": 3301012,
+      "ratio": 0.822,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "char_skeleton_mage": {
-      "file": "packs/web_fast/char_skeleton_mage.web.glb",
+      "file": "char_skeleton_mage.web.glb",
       "original_bytes": 4002296,
-      "web_fast_bytes": 3297444,
-      "ratio": 0.824,
-      "meshopt": true
+      "web_fast_bytes": 3294652,
+      "ratio": 0.823,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "char_knight": {
-      "file": "packs/web_fast/char_knight.web.glb",
+      "file": "char_knight.web.glb",
       "original_bytes": 2960544,
-      "web_fast_bytes": 2495436,
-      "ratio": 0.843,
-      "meshopt": true
+      "web_fast_bytes": 2493752,
+      "ratio": 0.842,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "char_barbarian": {
-      "file": "packs/web_fast/char_barbarian.web.glb",
+      "file": "char_barbarian.web.glb",
       "original_bytes": 2946060,
-      "web_fast_bytes": 2487292,
+      "web_fast_bytes": 2485468,
       "ratio": 0.844,
-      "meshopt": true
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "char_rogue": {
-      "file": "packs/web_fast/char_rogue.web.glb",
+      "file": "char_rogue.web.glb",
       "original_bytes": 2945264,
-      "web_fast_bytes": 2486440,
+      "web_fast_bytes": 2484344,
       "ratio": 0.844,
-      "meshopt": true
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "char_mage": {
-      "file": "packs/web_fast/char_mage.web.glb",
+      "file": "char_mage.web.glb",
       "original_bytes": 2942920,
-      "web_fast_bytes": 2486836,
-      "ratio": 0.845,
-      "meshopt": true
+      "web_fast_bytes": 2484196,
+      "ratio": 0.844,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "char_rogue_hooded": {
-      "file": "packs/web_fast/char_rogue_hooded.web.glb",
+      "file": "char_rogue_hooded.web.glb",
       "original_bytes": 2940092,
-      "web_fast_bytes": 2486024,
-      "ratio": 0.846,
-      "meshopt": true
+      "web_fast_bytes": 2483928,
+      "ratio": 0.845,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_party_treasure_chest": {
-      "file": "packs/web_fast/anim_party_treasure_chest.web.glb",
+      "file": "anim_party_treasure_chest.web.glb",
       "original_bytes": 524268,
-      "web_fast_bytes": 145292,
-      "ratio": 0.277,
-      "meshopt": true
+      "web_fast_bytes": 145912,
+      "ratio": 0.278,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_hero_adventurer": {
-      "file": "packs/web_fast/anim_hero_adventurer.web.glb",
+      "file": "anim_hero_adventurer.web.glb",
       "original_bytes": 499836,
-      "web_fast_bytes": 175296,
-      "ratio": 0.351,
-      "meshopt": true
+      "web_fast_bytes": 175916,
+      "ratio": 0.352,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_hero_racer": {
-      "file": "packs/web_fast/anim_hero_racer.web.glb",
+      "file": "anim_hero_racer.web.glb",
       "original_bytes": 499440,
-      "web_fast_bytes": 169596,
-      "ratio": 0.34,
-      "meshopt": true
+      "web_fast_bytes": 170216,
+      "ratio": 0.341,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_hero_wizard": {
-      "file": "packs/web_fast/anim_hero_wizard.web.glb",
+      "file": "anim_hero_wizard.web.glb",
       "original_bytes": 495684,
-      "web_fast_bytes": 171356,
-      "ratio": 0.346,
-      "meshopt": true
+      "web_fast_bytes": 171976,
+      "ratio": 0.347,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_hero_knight": {
-      "file": "packs/web_fast/anim_hero_knight.web.glb",
+      "file": "anim_hero_knight.web.glb",
       "original_bytes": 494760,
-      "web_fast_bytes": 170244,
-      "ratio": 0.344,
-      "meshopt": true
+      "web_fast_bytes": 170864,
+      "ratio": 0.345,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_hero_gardener": {
-      "file": "packs/web_fast/anim_hero_gardener.web.glb",
+      "file": "anim_hero_gardener.web.glb",
       "original_bytes": 492176,
-      "web_fast_bytes": 167628,
-      "ratio": 0.341,
-      "meshopt": true
+      "web_fast_bytes": 168244,
+      "ratio": 0.342,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_hero_chef": {
-      "file": "packs/web_fast/anim_hero_chef.web.glb",
+      "file": "anim_hero_chef.web.glb",
       "original_bytes": 491064,
-      "web_fast_bytes": 162132,
-      "ratio": 0.33,
-      "meshopt": true
+      "web_fast_bytes": 162752,
+      "ratio": 0.331,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_dairy_cow": {
-      "file": "packs/web_fast/anim_dairy_cow.web.glb",
+      "file": "anim_dairy_cow.web.glb",
       "original_bytes": 484324,
-      "web_fast_bytes": 161724,
-      "ratio": 0.334,
-      "meshopt": true
+      "web_fast_bytes": 162344,
+      "ratio": 0.335,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_earthworm_buddy": {
-      "file": "packs/web_fast/anim_earthworm_buddy.web.glb",
+      "file": "anim_earthworm_buddy.web.glb",
       "original_bytes": 483200,
-      "web_fast_bytes": 165844,
-      "ratio": 0.343,
-      "meshopt": true
+      "web_fast_bytes": 166464,
+      "ratio": 0.345,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_friendly_spider": {
-      "file": "packs/web_fast/anim_friendly_spider.web.glb",
+      "file": "anim_friendly_spider.web.glb",
       "original_bytes": 483048,
-      "web_fast_bytes": 160296,
-      "ratio": 0.332,
-      "meshopt": true
+      "web_fast_bytes": 160916,
+      "ratio": 0.333,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_baby_trex": {
-      "file": "packs/web_fast/anim_baby_trex.web.glb",
+      "file": "anim_baby_trex.web.glb",
       "original_bytes": 481832,
-      "web_fast_bytes": 159296,
-      "ratio": 0.331,
-      "meshopt": true
+      "web_fast_bytes": 159916,
+      "ratio": 0.332,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_red_panda": {
-      "file": "packs/web_fast/anim_red_panda.web.glb",
+      "file": "anim_red_panda.web.glb",
       "original_bytes": 478864,
-      "web_fast_bytes": 153208,
-      "ratio": 0.32,
-      "meshopt": true
+      "web_fast_bytes": 153828,
+      "ratio": 0.321,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_penguin_waddle": {
-      "file": "packs/web_fast/anim_penguin_waddle.web.glb",
+      "file": "anim_penguin_waddle.web.glb",
       "original_bytes": 475940,
-      "web_fast_bytes": 148992,
-      "ratio": 0.313,
-      "meshopt": true
+      "web_fast_bytes": 149612,
+      "ratio": 0.314,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_cozy_lantern_sway": {
-      "file": "packs/web_fast/anim_cozy_lantern_sway.web.glb",
+      "file": "anim_cozy_lantern_sway.web.glb",
       "original_bytes": 472256,
-      "web_fast_bytes": 138644,
-      "ratio": 0.294,
-      "meshopt": true
+      "web_fast_bytes": 139260,
+      "ratio": 0.295,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_koala_cute": {
-      "file": "packs/web_fast/anim_koala_cute.web.glb",
+      "file": "anim_koala_cute.web.glb",
       "original_bytes": 468808,
-      "web_fast_bytes": 149052,
-      "ratio": 0.318,
-      "meshopt": true
+      "web_fast_bytes": 149672,
+      "ratio": 0.319,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_plat_warp_pipe_tube": {
-      "file": "packs/web_fast/anim_plat_warp_pipe_tube.web.glb",
+      "file": "anim_plat_warp_pipe_tube.web.glb",
       "original_bytes": 466032,
-      "web_fast_bytes": 137536,
-      "ratio": 0.295,
-      "meshopt": true
+      "web_fast_bytes": 138148,
+      "ratio": 0.296,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_party_prize_wheel_spin": {
-      "file": "packs/web_fast/anim_party_prize_wheel_spin.web.glb",
+      "file": "anim_party_prize_wheel_spin.web.glb",
       "original_bytes": 463156,
-      "web_fast_bytes": 135248,
-      "ratio": 0.292,
-      "meshopt": true
+      "web_fast_bytes": 135864,
+      "ratio": 0.293,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_rain_frog": {
-      "file": "packs/web_fast/anim_rain_frog.web.glb",
+      "file": "anim_rain_frog.web.glb",
       "original_bytes": 463016,
-      "web_fast_bytes": 154164,
-      "ratio": 0.333,
-      "meshopt": true
+      "web_fast_bytes": 154780,
+      "ratio": 0.334,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_plat_spring_bounce": {
-      "file": "packs/web_fast/anim_plat_spring_bounce.web.glb",
+      "file": "anim_plat_spring_bounce.web.glb",
       "original_bytes": 459300,
-      "web_fast_bytes": 139392,
-      "ratio": 0.303,
-      "meshopt": true
+      "web_fast_bytes": 140004,
+      "ratio": 0.305,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "anim_golf_windmill_spin": {
-      "file": "packs/web_fast/anim_golf_windmill_spin.web.glb",
+      "file": "anim_golf_windmill_spin.web.glb",
       "original_bytes": 453252,
-      "web_fast_bytes": 134732,
-      "ratio": 0.297,
-      "meshopt": true
+      "web_fast_bytes": 135340,
+      "ratio": 0.299,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_zebra": {
-      "file": "packs/web_fast/animal_zebra.web.glb",
+      "file": "animal_zebra.web.glb",
       "original_bytes": 442744,
-      "web_fast_bytes": 257952,
-      "ratio": 0.583,
-      "meshopt": true
+      "web_fast_bytes": 258420,
+      "ratio": 0.584,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_cow": {
-      "file": "packs/web_fast/animal_cow.web.glb",
+      "file": "animal_cow.web.glb",
       "original_bytes": 401784,
-      "web_fast_bytes": 258376,
-      "ratio": 0.643,
-      "meshopt": true
+      "web_fast_bytes": 258844,
+      "ratio": 0.644,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_horse": {
-      "file": "packs/web_fast/animal_horse.web.glb",
+      "file": "animal_horse.web.glb",
       "original_bytes": 365952,
-      "web_fast_bytes": 241112,
-      "ratio": 0.659,
-      "meshopt": true
+      "web_fast_bytes": 241580,
+      "ratio": 0.66,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_llama": {
-      "file": "packs/web_fast/animal_llama.web.glb",
+      "file": "animal_llama.web.glb",
       "original_bytes": 176288,
-      "web_fast_bytes": 96628,
-      "ratio": 0.548,
-      "meshopt": true
+      "web_fast_bytes": 97096,
+      "ratio": 0.551,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_sheep": {
-      "file": "packs/web_fast/animal_sheep.web.glb",
+      "file": "animal_sheep.web.glb",
       "original_bytes": 168920,
-      "web_fast_bytes": 94288,
-      "ratio": 0.558,
-      "meshopt": true
+      "web_fast_bytes": 94756,
+      "ratio": 0.561,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_pig": {
-      "file": "packs/web_fast/animal_pig.web.glb",
+      "file": "animal_pig.web.glb",
       "original_bytes": 168732,
-      "web_fast_bytes": 95120,
-      "ratio": 0.564,
-      "meshopt": true
+      "web_fast_bytes": 95588,
+      "ratio": 0.567,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_pug": {
-      "file": "packs/web_fast/animal_pug.web.glb",
+      "file": "animal_pug.web.glb",
       "original_bytes": 164464,
-      "web_fast_bytes": 96540,
-      "ratio": 0.587,
-      "meshopt": true
+      "web_fast_bytes": 97008,
+      "ratio": 0.59,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "char_explorer": {
-      "file": "packs/web_fast/char_explorer.web.glb",
+      "file": "char_explorer.web.glb",
       "original_bytes": 58860,
-      "web_fast_bytes": 38768,
-      "ratio": 0.659,
-      "meshopt": true
+      "web_fast_bytes": 39212,
+      "ratio": 0.666,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "prop_cozy_mansion": {
-      "file": "packs/web_fast/prop_cozy_mansion.web.glb",
+      "file": "prop_cozy_mansion.web.glb",
       "original_bytes": 415776,
-      "web_fast_bytes": 146584,
-      "ratio": 0.353,
-      "meshopt": true
+      "web_fast_bytes": 147024,
+      "ratio": 0.354,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_hedgehog": {
-      "file": "packs/web_fast/animal_hedgehog.web.glb",
+      "file": "animal_hedgehog.web.glb",
       "original_bytes": 363536,
-      "web_fast_bytes": 136640,
-      "ratio": 0.376,
-      "meshopt": true
+      "web_fast_bytes": 137084,
+      "ratio": 0.377,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_octopus": {
-      "file": "packs/web_fast/animal_octopus.web.glb",
+      "file": "animal_octopus.web.glb",
       "original_bytes": 355620,
-      "web_fast_bytes": 134088,
-      "ratio": 0.377,
-      "meshopt": true
+      "web_fast_bytes": 134532,
+      "ratio": 0.378,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "party_cannon_confetti": {
-      "file": "packs/web_fast/party_cannon_confetti.web.glb",
+      "file": "party_cannon_confetti.web.glb",
       "original_bytes": 355492,
-      "web_fast_bytes": 135196,
-      "ratio": 0.38,
-      "meshopt": true
+      "web_fast_bytes": 135636,
+      "ratio": 0.382,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_spider": {
-      "file": "packs/web_fast/animal_spider.web.glb",
+      "file": "animal_spider.web.glb",
       "original_bytes": 355280,
-      "web_fast_bytes": 134472,
-      "ratio": 0.378,
-      "meshopt": true
+      "web_fast_bytes": 134920,
+      "ratio": 0.38,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_chicken": {
-      "file": "packs/web_fast/animal_chicken.web.glb",
+      "file": "animal_chicken.web.glb",
       "original_bytes": 353340,
-      "web_fast_bytes": 130060,
-      "ratio": 0.368,
-      "meshopt": true
+      "web_fast_bytes": 130504,
+      "ratio": 0.369,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_dragon_baby": {
-      "file": "packs/web_fast/animal_dragon_baby.web.glb",
+      "file": "animal_dragon_baby.web.glb",
       "original_bytes": 352600,
-      "web_fast_bytes": 131052,
-      "ratio": 0.372,
-      "meshopt": true
+      "web_fast_bytes": 131492,
+      "ratio": 0.373,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_axolotl": {
-      "file": "packs/web_fast/animal_axolotl.web.glb",
+      "file": "animal_axolotl.web.glb",
       "original_bytes": 349836,
-      "web_fast_bytes": 126536,
-      "ratio": 0.362,
-      "meshopt": true
+      "web_fast_bytes": 126980,
+      "ratio": 0.363,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "prop_golf_windmill": {
-      "file": "packs/web_fast/prop_golf_windmill.web.glb",
+      "file": "prop_golf_windmill.web.glb",
       "original_bytes": 349528,
-      "web_fast_bytes": 130576,
-      "ratio": 0.374,
-      "meshopt": true
+      "web_fast_bytes": 131020,
+      "ratio": 0.375,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_deer": {
-      "file": "packs/web_fast/animal_deer.web.glb",
+      "file": "animal_deer.web.glb",
       "original_bytes": 349460,
-      "web_fast_bytes": 123352,
-      "ratio": 0.353,
-      "meshopt": true
+      "web_fast_bytes": 123800,
+      "ratio": 0.354,
+      "meshopt": true,
+      "omi_physics_preserved": true
     },
     "animal_cow_pbr": {
-      "file": "packs/web_fast/animal_cow_pbr.web.glb",
+      "file": "animal_cow_pbr.web.glb",
       "original_bytes": 349260,
-      "web_fast_bytes": 126184,
+      "web_fast_bytes": 126620,
+      "ratio": 0.363,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "party_dice_block": {
+      "file": "party_dice_block.web.glb",
+      "original_bytes": 349180,
+      "web_fast_bytes": 121716,
+      "ratio": 0.349,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_sheep_pbr": {
+      "file": "animal_sheep_pbr.web.glb",
+      "original_bytes": 349052,
+      "web_fast_bytes": 130196,
+      "ratio": 0.373,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_owl": {
+      "file": "animal_owl.web.glb",
+      "original_bytes": 348472,
+      "web_fast_bytes": 125804,
       "ratio": 0.361,
-      "meshopt": true
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_kart_racer": {
+      "file": "vehicle_kart_racer.web.glb",
+      "original_bytes": 346884,
+      "web_fast_bytes": 126604,
+      "ratio": 0.365,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_fox": {
+      "file": "animal_fox.web.glb",
+      "original_bytes": 346820,
+      "web_fast_bytes": 124168,
+      "ratio": 0.358,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_earthworm": {
+      "file": "animal_earthworm.web.glb",
+      "original_bytes": 345948,
+      "web_fast_bytes": 122860,
+      "ratio": 0.355,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_red_panda": {
+      "file": "animal_red_panda.web.glb",
+      "original_bytes": 344308,
+      "web_fast_bytes": 122752,
+      "ratio": 0.357,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_koala": {
+      "file": "animal_koala.web.glb",
+      "original_bytes": 344052,
+      "web_fast_bytes": 122668,
+      "ratio": 0.357,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_penguin": {
+      "file": "animal_penguin.web.glb",
+      "original_bytes": 342280,
+      "web_fast_bytes": 124596,
+      "ratio": 0.364,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_capybara": {
+      "file": "animal_capybara.web.glb",
+      "original_bytes": 340632,
+      "web_fast_bytes": 118392,
+      "ratio": 0.348,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_bee": {
+      "file": "animal_bee.web.glb",
+      "original_bytes": 339244,
+      "web_fast_bytes": 123472,
+      "ratio": 0.364,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_rain_frog": {
+      "file": "animal_rain_frog.web.glb",
+      "original_bytes": 338096,
+      "web_fast_bytes": 119600,
+      "ratio": 0.354,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_seahorse": {
+      "file": "animal_seahorse.web.glb",
+      "original_bytes": 332400,
+      "web_fast_bytes": 126156,
+      "ratio": 0.38,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dino_stegosaurus": {
+      "file": "dino_stegosaurus.web.glb",
+      "original_bytes": 329804,
+      "web_fast_bytes": 128592,
+      "ratio": 0.39,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_lighthouse_coastal": {
+      "file": "prop_lighthouse_coastal.web.glb",
+      "original_bytes": 329584,
+      "web_fast_bytes": 126836,
+      "ratio": 0.385,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_duckling": {
+      "file": "animal_duckling.web.glb",
+      "original_bytes": 329224,
+      "web_fast_bytes": 126744,
+      "ratio": 0.385,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_treasure_chest": {
+      "file": "prop_treasure_chest.web.glb",
+      "original_bytes": 328916,
+      "web_fast_bytes": 118352,
+      "ratio": 0.36,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_giraffe_calf": {
+      "file": "animal_giraffe_calf.web.glb",
+      "original_bytes": 328780,
+      "web_fast_bytes": 124000,
+      "ratio": 0.377,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_submarine_yellow": {
+      "file": "vehicle_submarine_yellow.web.glb",
+      "original_bytes": 328636,
+      "web_fast_bytes": 125384,
+      "ratio": 0.382,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_airship_cozy": {
+      "file": "vehicle_airship_cozy.web.glb",
+      "original_bytes": 328516,
+      "web_fast_bytes": 126340,
+      "ratio": 0.385,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_fisherman_harbor": {
+      "file": "human_fisherman_harbor.web.glb",
+      "original_bytes": 327536,
+      "web_fast_bytes": 123052,
+      "ratio": 0.376,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_horse_pony": {
+      "file": "animal_horse_pony.web.glb",
+      "original_bytes": 327160,
+      "web_fast_bytes": 125248,
+      "ratio": 0.383,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_gardener_botanist": {
+      "file": "human_gardener_botanist.web.glb",
+      "original_bytes": 327040,
+      "web_fast_bytes": 123248,
+      "ratio": 0.377,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_squirrel": {
+      "file": "animal_squirrel.web.glb",
+      "original_bytes": 326988,
+      "web_fast_bytes": 123852,
+      "ratio": 0.379,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_unicorn_baby": {
+      "file": "animal_unicorn_baby.web.glb",
+      "original_bytes": 326944,
+      "web_fast_bytes": 123200,
+      "ratio": 0.377,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_adventurer_boy": {
+      "file": "human_adventurer_boy.web.glb",
+      "original_bytes": 326756,
+      "web_fast_bytes": 126296,
+      "ratio": 0.387,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_lion_cub": {
+      "file": "animal_lion_cub.web.glb",
+      "original_bytes": 326732,
+      "web_fast_bytes": 128204,
+      "ratio": 0.392,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_crab_reef": {
+      "file": "animal_crab_reef.web.glb",
+      "original_bytes": 326364,
+      "web_fast_bytes": 124264,
+      "ratio": 0.381,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_butterfly": {
+      "file": "animal_butterfly.web.glb",
+      "original_bytes": 326192,
+      "web_fast_bytes": 120108,
+      "ratio": 0.368,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_musician_bard": {
+      "file": "human_musician_bard.web.glb",
+      "original_bytes": 326000,
+      "web_fast_bytes": 124484,
+      "ratio": 0.382,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_sailboat_island": {
+      "file": "vehicle_sailboat_island.web.glb",
+      "original_bytes": 325756,
+      "web_fast_bytes": 121368,
+      "ratio": 0.373,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "plat_goal_flagpole": {
+      "file": "plat_goal_flagpole.web.glb",
+      "original_bytes": 325568,
+      "web_fast_bytes": 119624,
+      "ratio": 0.367,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_biplane_red": {
+      "file": "vehicle_biplane_red.web.glb",
+      "original_bytes": 325288,
+      "web_fast_bytes": 123656,
+      "ratio": 0.38,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_explorer_safari": {
+      "file": "human_explorer_safari.web.glb",
+      "original_bytes": 324884,
+      "web_fast_bytes": 123424,
+      "ratio": 0.38,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_train_locomotive": {
+      "file": "vehicle_train_locomotive.web.glb",
+      "original_bytes": 324816,
+      "web_fast_bytes": 126212,
+      "ratio": 0.389,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_merchant_shopkeeper": {
+      "file": "human_merchant_shopkeeper.web.glb",
+      "original_bytes": 324560,
+      "web_fast_bytes": 124656,
+      "ratio": 0.384,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dino_trex_baby": {
+      "file": "dino_trex_baby.web.glb",
+      "original_bytes": 324432,
+      "web_fast_bytes": 121968,
+      "ratio": 0.376,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hot_air_balloon": {
+      "file": "prop_hot_air_balloon.web.glb",
+      "original_bytes": 323504,
+      "web_fast_bytes": 123416,
+      "ratio": 0.381,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_princess_royal": {
+      "file": "human_princess_royal.web.glb",
+      "original_bytes": 323300,
+      "web_fast_bytes": 122552,
+      "ratio": 0.379,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_knight_cozy": {
+      "file": "human_knight_cozy.web.glb",
+      "original_bytes": 322944,
+      "web_fast_bytes": 120560,
+      "ratio": 0.373,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_wizard_sage": {
+      "file": "human_wizard_sage.web.glb",
+      "original_bytes": 322940,
+      "web_fast_bytes": 120088,
+      "ratio": 0.372,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_adventurer_girl": {
+      "file": "human_adventurer_girl.web.glb",
+      "original_bytes": 322352,
+      "web_fast_bytes": 124252,
+      "ratio": 0.385,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_goat_mountain": {
+      "file": "animal_goat_mountain.web.glb",
+      "original_bytes": 322332,
+      "web_fast_bytes": 118456,
+      "ratio": 0.367,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_cat_calico": {
+      "file": "animal_cat_calico.web.glb",
+      "original_bytes": 322120,
+      "web_fast_bytes": 118660,
+      "ratio": 0.368,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "party_balloon_arch": {
+      "file": "party_balloon_arch.web.glb",
+      "original_bytes": 321816,
+      "web_fast_bytes": 134600,
+      "ratio": 0.418,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "creature_phoenix_chick": {
+      "file": "creature_phoenix_chick.web.glb",
+      "original_bytes": 321728,
+      "web_fast_bytes": 128992,
+      "ratio": 0.401,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_flamingo": {
+      "file": "animal_flamingo.web.glb",
+      "original_bytes": 321708,
+      "web_fast_bytes": 114700,
+      "ratio": 0.357,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_farmer_sunny": {
+      "file": "human_farmer_sunny.web.glb",
+      "original_bytes": 321572,
+      "web_fast_bytes": 118596,
+      "ratio": 0.369,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_archer_ranger": {
+      "file": "human_archer_ranger.web.glb",
+      "original_bytes": 321396,
+      "web_fast_bytes": 121932,
+      "ratio": 0.379,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "party_trophy_cup": {
+      "file": "party_trophy_cup.web.glb",
+      "original_bytes": 321308,
+      "web_fast_bytes": 118340,
+      "ratio": 0.368,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "landmark_magic_portal": {
+      "file": "landmark_magic_portal.web.glb",
+      "original_bytes": 321220,
+      "web_fast_bytes": 116440,
+      "ratio": 0.362,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_sloth": {
+      "file": "animal_sloth.web.glb",
+      "original_bytes": 321160,
+      "web_fast_bytes": 119384,
+      "ratio": 0.372,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_raccoon": {
+      "file": "animal_raccoon.web.glb",
+      "original_bytes": 320928,
+      "web_fast_bytes": 118868,
+      "ratio": 0.37,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_bunny": {
+      "file": "animal_bunny.web.glb",
+      "original_bytes": 320892,
+      "web_fast_bytes": 116620,
+      "ratio": 0.363,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_scientist_inventor": {
+      "file": "human_scientist_inventor.web.glb",
+      "original_bytes": 320784,
+      "web_fast_bytes": 120044,
+      "ratio": 0.374,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "golf_lighthouse_obstacle": {
+      "file": "golf_lighthouse_obstacle.web.glb",
+      "original_bytes": 320648,
+      "web_fast_bytes": 123952,
+      "ratio": 0.387,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "golf_windmill_red": {
+      "file": "golf_windmill_red.web.glb",
+      "original_bytes": 320384,
+      "web_fast_bytes": 125428,
+      "ratio": 0.391,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_bear_grizzly": {
+      "file": "animal_bear_grizzly.web.glb",
+      "original_bytes": 319908,
+      "web_fast_bytes": 119012,
+      "ratio": 0.372,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_corgi": {
+      "file": "animal_corgi.web.glb",
+      "original_bytes": 319872,
+      "web_fast_bytes": 114684,
+      "ratio": 0.359,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "plat_bouncy_mushroom": {
+      "file": "plat_bouncy_mushroom.web.glb",
+      "original_bytes": 319548,
+      "web_fast_bytes": 122960,
+      "ratio": 0.385,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "creature_griffin_cub": {
+      "file": "creature_griffin_cub.web.glb",
+      "original_bytes": 319520,
+      "web_fast_bytes": 125276,
+      "ratio": 0.392,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_otter": {
+      "file": "animal_otter.web.glb",
+      "original_bytes": 319496,
+      "web_fast_bytes": 115396,
+      "ratio": 0.361,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_wolf_pup": {
+      "file": "animal_wolf_pup.web.glb",
+      "original_bytes": 319496,
+      "web_fast_bytes": 120312,
+      "ratio": 0.377,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_diver_reef": {
+      "file": "human_diver_reef.web.glb",
+      "original_bytes": 319392,
+      "web_fast_bytes": 126580,
+      "ratio": 0.396,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "creature_golem_mossy": {
+      "file": "creature_golem_mossy.web.glb",
+      "original_bytes": 319288,
+      "web_fast_bytes": 123596,
+      "ratio": 0.387,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "landmark_bakery_cottage": {
+      "file": "landmark_bakery_cottage.web.glb",
+      "original_bytes": 319236,
+      "web_fast_bytes": 127004,
+      "ratio": 0.398,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_elephant_calf": {
+      "file": "animal_elephant_calf.web.glb",
+      "original_bytes": 318904,
+      "web_fast_bytes": 114628,
+      "ratio": 0.359,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dino_brachiosaurus": {
+      "file": "dino_brachiosaurus.web.glb",
+      "original_bytes": 318892,
+      "web_fast_bytes": 112296,
+      "ratio": 0.352,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_rocket_retro": {
+      "file": "vehicle_rocket_retro.web.glb",
+      "original_bytes": 318820,
+      "web_fast_bytes": 114108,
+      "ratio": 0.358,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_baker_chef": {
+      "file": "human_baker_chef.web.glb",
+      "original_bytes": 318772,
+      "web_fast_bytes": 119720,
+      "ratio": 0.376,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dino_triceratops": {
+      "file": "dino_triceratops.web.glb",
+      "original_bytes": 318708,
+      "web_fast_bytes": 123344,
+      "ratio": 0.387,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_parrot_macaw": {
+      "file": "animal_parrot_macaw.web.glb",
+      "original_bytes": 318552,
+      "web_fast_bytes": 118996,
+      "ratio": 0.374,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_pirate_captain": {
+      "file": "human_pirate_captain.web.glb",
+      "original_bytes": 318552,
+      "web_fast_bytes": 116536,
+      "ratio": 0.366,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_ladybug": {
+      "file": "animal_ladybug.web.glb",
+      "original_bytes": 318224,
+      "web_fast_bytes": 122672,
+      "ratio": 0.385,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_whale_baby": {
+      "file": "animal_whale_baby.web.glb",
+      "original_bytes": 317792,
+      "web_fast_bytes": 111412,
+      "ratio": 0.351,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_astronaut_kid": {
+      "file": "human_astronaut_kid.web.glb",
+      "original_bytes": 317328,
+      "web_fast_bytes": 119744,
+      "ratio": 0.377,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_treehouse_cozy": {
+      "file": "prop_treehouse_cozy.web.glb",
+      "original_bytes": 317136,
+      "web_fast_bytes": 127548,
+      "ratio": 0.402,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_blacksmith": {
+      "file": "human_blacksmith.web.glb",
+      "original_bytes": 317100,
+      "web_fast_bytes": 118828,
+      "ratio": 0.375,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "plat_star_coin": {
+      "file": "plat_star_coin.web.glb",
+      "original_bytes": 317048,
+      "web_fast_bytes": 119492,
+      "ratio": 0.377,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_grandma_storyteller": {
+      "file": "human_grandma_storyteller.web.glb",
+      "original_bytes": 316896,
+      "web_fast_bytes": 118688,
+      "ratio": 0.375,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "landmark_wooden_bridge": {
+      "file": "landmark_wooden_bridge.web.glb",
+      "original_bytes": 316648,
+      "web_fast_bytes": 113852,
+      "ratio": 0.36,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_pig_cozy": {
+      "file": "animal_pig_cozy.web.glb",
+      "original_bytes": 316520,
+      "web_fast_bytes": 112428,
+      "ratio": 0.355,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "human_kart_racer": {
+      "file": "human_kart_racer.web.glb",
+      "original_bytes": 316412,
+      "web_fast_bytes": 119480,
+      "ratio": 0.378,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_toucan": {
+      "file": "animal_toucan.web.glb",
+      "original_bytes": 316288,
+      "web_fast_bytes": 110656,
+      "ratio": 0.35,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "party_prize_wheel": {
+      "file": "party_prize_wheel.web.glb",
+      "original_bytes": 315180,
+      "web_fast_bytes": 116280,
+      "ratio": 0.369,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dino_ankylosaurus": {
+      "file": "dino_ankylosaurus.web.glb",
+      "original_bytes": 314988,
+      "web_fast_bytes": 122576,
+      "ratio": 0.389,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_snail_garden": {
+      "file": "animal_snail_garden.web.glb",
+      "original_bytes": 314836,
+      "web_fast_bytes": 116552,
+      "ratio": 0.37,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_panda_giant": {
+      "file": "animal_panda_giant.web.glb",
+      "original_bytes": 314736,
+      "web_fast_bytes": 117336,
+      "ratio": 0.373,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "landmark_castle_keep": {
+      "file": "landmark_castle_keep.web.glb",
+      "original_bytes": 314704,
+      "web_fast_bytes": 123456,
+      "ratio": 0.392,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "creature_slime_crystal": {
+      "file": "creature_slime_crystal.web.glb",
+      "original_bytes": 312584,
+      "web_fast_bytes": 113688,
+      "ratio": 0.364,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "landmark_wishing_well": {
+      "file": "landmark_wishing_well.web.glb",
+      "original_bytes": 312292,
+      "web_fast_bytes": 117576,
+      "ratio": 0.376,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_turtle": {
+      "file": "animal_turtle.web.glb",
+      "original_bytes": 311704,
+      "web_fast_bytes": 115124,
+      "ratio": 0.369,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_clownfish": {
+      "file": "animal_clownfish.web.glb",
+      "original_bytes": 311044,
+      "web_fast_bytes": 125008,
+      "ratio": 0.402,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "party_gift_box": {
+      "file": "party_gift_box.web.glb",
+      "original_bytes": 310172,
+      "web_fast_bytes": 116600,
+      "ratio": 0.376,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "golf_loop_ramp": {
+      "file": "golf_loop_ramp.web.glb",
+      "original_bytes": 309976,
+      "web_fast_bytes": 105856,
+      "ratio": 0.341,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "animal_dolphin": {
+      "file": "animal_dolphin.web.glb",
+      "original_bytes": 309328,
+      "web_fast_bytes": 105968,
+      "ratio": 0.343,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_campfire_cozy": {
+      "file": "prop_campfire_cozy.web.glb",
+      "original_bytes": 308376,
+      "web_fast_bytes": 126032,
+      "ratio": 0.409,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "landmark_market_stall": {
+      "file": "landmark_market_stall.web.glb",
+      "original_bytes": 308264,
+      "web_fast_bytes": 121408,
+      "ratio": 0.394,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "creature_forest_sprite": {
+      "file": "creature_forest_sprite.web.glb",
+      "original_bytes": 305916,
+      "web_fast_bytes": 123144,
+      "ratio": 0.403,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "party_podium_winners": {
+      "file": "party_podium_winners.web.glb",
+      "original_bytes": 305044,
+      "web_fast_bytes": 105288,
+      "ratio": 0.345,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "race_boost_pad": {
+      "file": "race_boost_pad.web.glb",
+      "original_bytes": 301516,
+      "web_fast_bytes": 95816,
+      "ratio": 0.318,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "golf_flag_hole": {
+      "file": "golf_flag_hole.web.glb",
+      "original_bytes": 299112,
+      "web_fast_bytes": 93208,
+      "ratio": 0.312,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_pirate_ship": {
+      "file": "prop_pirate_ship.web.glb",
+      "original_bytes": 298804,
+      "web_fast_bytes": 121824,
+      "ratio": 0.408,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "plat_floating_island": {
+      "file": "plat_floating_island.web.glb",
+      "original_bytes": 298508,
+      "web_fast_bytes": 115772,
+      "ratio": 0.388,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "plat_spring_bumper": {
+      "file": "plat_spring_bumper.web.glb",
+      "original_bytes": 297888,
+      "web_fast_bytes": 112220,
+      "ratio": 0.377,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "plat_warp_pipe_green": {
+      "file": "plat_warp_pipe_green.web.glb",
+      "original_bytes": 297024,
+      "web_fast_bytes": 111176,
+      "ratio": 0.374,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "golf_castle_arch": {
+      "file": "golf_castle_arch.web.glb",
+      "original_bytes": 283308,
+      "web_fast_bytes": 110252,
+      "ratio": 0.389,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_tractor_farm": {
+      "file": "vehicle_tractor_farm.web.glb",
+      "original_bytes": 283220,
+      "web_fast_bytes": 112828,
+      "ratio": 0.398,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "plat_question_block": {
+      "file": "plat_question_block.web.glb",
+      "original_bytes": 281672,
+      "web_fast_bytes": 94208,
+      "ratio": 0.334,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_cherryblossom_3": {
+      "file": "mega_cherryblossom_3.web.glb",
+      "original_bytes": 247352,
+      "web_fast_bytes": 103920,
+      "ratio": 0.42,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_cherryblossom_1": {
+      "file": "mega_cherryblossom_1.web.glb",
+      "original_bytes": 241096,
+      "web_fast_bytes": 101040,
+      "ratio": 0.419,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_cherryblossom_2": {
+      "file": "mega_cherryblossom_2.web.glb",
+      "original_bytes": 238196,
+      "web_fast_bytes": 99712,
+      "ratio": 0.419,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_cherryblossom_5": {
+      "file": "mega_cherryblossom_5.web.glb",
+      "original_bytes": 233300,
+      "web_fast_bytes": 81552,
+      "ratio": 0.35,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_cherryblossom_4": {
+      "file": "mega_cherryblossom_4.web.glb",
+      "original_bytes": 230824,
+      "web_fast_bytes": 96584,
+      "ratio": 0.418,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_birch_2": {
+      "file": "mega_birch_2.web.glb",
+      "original_bytes": 215160,
+      "web_fast_bytes": 74032,
+      "ratio": 0.344,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_birchtree_3": {
+      "file": "nat_birchtree_3.web.glb",
+      "original_bytes": 211460,
+      "web_fast_bytes": 65236,
+      "ratio": 0.309,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_commontree_1": {
+      "file": "mega_commontree_1.web.glb",
+      "original_bytes": 202424,
+      "web_fast_bytes": 70088,
+      "ratio": 0.346,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_commontree_3": {
+      "file": "mega_commontree_3.web.glb",
+      "original_bytes": 193056,
+      "web_fast_bytes": 66788,
+      "ratio": 0.346,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_giantpine_3": {
+      "file": "mega_giantpine_3.web.glb",
+      "original_bytes": 191332,
+      "web_fast_bytes": 76408,
+      "ratio": 0.399,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_birch_1": {
+      "file": "mega_birch_1.web.glb",
+      "original_bytes": 189608,
+      "web_fast_bytes": 63624,
+      "ratio": 0.336,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_giantpine_2": {
+      "file": "mega_giantpine_2.web.glb",
+      "original_bytes": 189220,
+      "web_fast_bytes": 75032,
+      "ratio": 0.397,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_giantpine_1": {
+      "file": "mega_giantpine_1.web.glb",
+      "original_bytes": 188644,
+      "web_fast_bytes": 74860,
+      "ratio": 0.397,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_birch_5": {
+      "file": "mega_birch_5.web.glb",
+      "original_bytes": 185952,
+      "web_fast_bytes": 62820,
+      "ratio": 0.338,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_birch_3": {
+      "file": "mega_birch_3.web.glb",
+      "original_bytes": 185512,
+      "web_fast_bytes": 73012,
+      "ratio": 0.394,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_birch_4": {
+      "file": "mega_birch_4.web.glb",
+      "original_bytes": 184988,
+      "web_fast_bytes": 72972,
+      "ratio": 0.394,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_giantpine_5": {
+      "file": "mega_giantpine_5.web.glb",
+      "original_bytes": 172452,
+      "web_fast_bytes": 66744,
+      "ratio": 0.387,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_commontree_2": {
+      "file": "mega_commontree_2.web.glb",
+      "original_bytes": 167444,
+      "web_fast_bytes": 56532,
+      "ratio": 0.338,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_bush_long_2": {
+      "file": "mega_bush_long_2.web.glb",
+      "original_bytes": 166152,
+      "web_fast_bytes": 66908,
+      "ratio": 0.403,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_birchtree_2": {
+      "file": "nat_birchtree_2.web.glb",
+      "original_bytes": 163900,
+      "web_fast_bytes": 61172,
+      "ratio": 0.373,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_giantpine_4": {
+      "file": "mega_giantpine_4.web.glb",
+      "original_bytes": 163700,
+      "web_fast_bytes": 56660,
+      "ratio": 0.346,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_commontree_5": {
+      "file": "mega_commontree_5.web.glb",
+      "original_bytes": 161812,
+      "web_fast_bytes": 63504,
+      "ratio": 0.392,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_table_long_deco_c": {
+      "file": "dng_table_long_deco_c.web.glb",
+      "original_bytes": 154492,
+      "web_fast_bytes": 63016,
+      "ratio": 0.408,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_castle_green": {
+      "file": "medieval_castle_green.web.glb",
+      "original_bytes": 153516,
+      "web_fast_bytes": 52928,
+      "ratio": 0.345,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_castle_yellow": {
+      "file": "medieval_castle_yellow.web.glb",
+      "original_bytes": 153516,
+      "web_fast_bytes": 52928,
+      "ratio": 0.345,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_castle_blue": {
+      "file": "medieval_castle_blue.web.glb",
+      "original_bytes": 153512,
+      "web_fast_bytes": 52924,
+      "ratio": 0.345,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_castle_red": {
+      "file": "medieval_castle_red.web.glb",
+      "original_bytes": 153508,
+      "web_fast_bytes": 52920,
+      "ratio": 0.345,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_stairs_wood_deco": {
+      "file": "dng_stairs_wood_deco.web.glb",
+      "original_bytes": 151832,
+      "web_fast_bytes": 58912,
+      "ratio": 0.388,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_birchtree_1": {
+      "file": "nat_birchtree_1.web.glb",
+      "original_bytes": 149696,
+      "web_fast_bytes": 56568,
+      "ratio": 0.378,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_barracks_yellow": {
+      "file": "medieval_barracks_yellow.web.glb",
+      "original_bytes": 148496,
+      "web_fast_bytes": 44136,
+      "ratio": 0.297,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_barracks_green": {
+      "file": "medieval_barracks_green.web.glb",
+      "original_bytes": 148496,
+      "web_fast_bytes": 44132,
+      "ratio": 0.297,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_barracks_blue": {
+      "file": "medieval_barracks_blue.web.glb",
+      "original_bytes": 148492,
+      "web_fast_bytes": 44132,
+      "ratio": 0.297,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_barracks_red": {
+      "file": "medieval_barracks_red.web.glb",
+      "original_bytes": 148488,
+      "web_fast_bytes": 44128,
+      "ratio": 0.297,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_crate_stack": {
+      "file": "prop_crate_stack.web.glb",
+      "original_bytes": 139456,
+      "web_fast_bytes": 57652,
+      "ratio": 0.413,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_archeryrange_yellow": {
+      "file": "medieval_archeryrange_yellow.web.glb",
+      "original_bytes": 136988,
+      "web_fast_bytes": 40212,
+      "ratio": 0.294,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_archeryrange_green": {
+      "file": "medieval_archeryrange_green.web.glb",
+      "original_bytes": 136988,
+      "web_fast_bytes": 40208,
+      "ratio": 0.294,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_archeryrange_blue": {
+      "file": "medieval_archeryrange_blue.web.glb",
+      "original_bytes": 136984,
+      "web_fast_bytes": 40208,
+      "ratio": 0.294,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_archeryrange_red": {
+      "file": "medieval_archeryrange_red.web.glb",
+      "original_bytes": 136980,
+      "web_fast_bytes": 40204,
+      "ratio": 0.294,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tavern_yellow": {
+      "file": "medieval_tavern_yellow.web.glb",
+      "original_bytes": 135428,
+      "web_fast_bytes": 39228,
+      "ratio": 0.29,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tavern_blue": {
+      "file": "medieval_tavern_blue.web.glb",
+      "original_bytes": 135424,
+      "web_fast_bytes": 39224,
+      "ratio": 0.29,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tavern_green": {
+      "file": "medieval_tavern_green.web.glb",
+      "original_bytes": 135424,
+      "web_fast_bytes": 39224,
+      "ratio": 0.29,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tavern_red": {
+      "file": "medieval_tavern_red.web.glb",
+      "original_bytes": 135420,
+      "web_fast_bytes": 39220,
+      "ratio": 0.29,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_lumbermill_yellow": {
+      "file": "medieval_lumbermill_yellow.web.glb",
+      "original_bytes": 134884,
+      "web_fast_bytes": 43324,
+      "ratio": 0.321,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_lumbermill_blue": {
+      "file": "medieval_lumbermill_blue.web.glb",
+      "original_bytes": 134776,
+      "web_fast_bytes": 43140,
+      "ratio": 0.32,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_lumbermill_red": {
+      "file": "medieval_lumbermill_red.web.glb",
+      "original_bytes": 134644,
+      "web_fast_bytes": 43236,
+      "ratio": 0.321,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_keg_decorated": {
+      "file": "dng_keg_decorated.web.glb",
+      "original_bytes": 134448,
+      "web_fast_bytes": 54760,
+      "ratio": 0.407,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_lumbermill_green": {
+      "file": "medieval_lumbermill_green.web.glb",
+      "original_bytes": 134432,
+      "web_fast_bytes": 43148,
+      "ratio": 0.321,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_b_yellow": {
+      "file": "medieval_tower_b_yellow.web.glb",
+      "original_bytes": 133892,
+      "web_fast_bytes": 33672,
+      "ratio": 0.251,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_b_green": {
+      "file": "medieval_tower_b_green.web.glb",
+      "original_bytes": 133884,
+      "web_fast_bytes": 33668,
+      "ratio": 0.251,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_b_blue": {
+      "file": "medieval_tower_b_blue.web.glb",
+      "original_bytes": 133880,
+      "web_fast_bytes": 33660,
+      "ratio": 0.251,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_b_red": {
+      "file": "medieval_tower_b_red.web.glb",
+      "original_bytes": 133876,
+      "web_fast_bytes": 33656,
+      "ratio": 0.251,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_commontree_4": {
+      "file": "mega_commontree_4.web.glb",
+      "original_bytes": 132948,
+      "web_fast_bytes": 42840,
+      "ratio": 0.322,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_spaceship_finnthefrog": {
+      "file": "space_spaceship_finnthefrog.web.glb",
+      "original_bytes": 132552,
+      "web_fast_bytes": 31112,
+      "ratio": 0.235,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_racing_forest": {
+      "file": "env_racing_forest.web.glb",
+      "original_bytes": 131416,
+      "web_fast_bytes": 43812,
+      "ratio": 0.333,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_cracked": {
+      "file": "dng_wall_cracked.web.glb",
+      "original_bytes": 130864,
+      "web_fast_bytes": 57988,
+      "ratio": 0.443,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_birchtree_5": {
+      "file": "nat_birchtree_5.web.glb",
+      "original_bytes": 130184,
+      "web_fast_bytes": 49216,
+      "ratio": 0.378,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_windmill_yellow": {
+      "file": "medieval_windmill_yellow.web.glb",
+      "original_bytes": 128476,
+      "web_fast_bytes": 38292,
+      "ratio": 0.298,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_windmill_green": {
+      "file": "medieval_windmill_green.web.glb",
+      "original_bytes": 128472,
+      "web_fast_bytes": 38288,
+      "ratio": 0.298,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_windmill_blue": {
+      "file": "medieval_windmill_blue.web.glb",
+      "original_bytes": 128464,
+      "web_fast_bytes": 38292,
+      "ratio": 0.298,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_windmill_red": {
+      "file": "medieval_windmill_red.web.glb",
+      "original_bytes": 128456,
+      "web_fast_bytes": 38284,
+      "ratio": 0.298,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_spaceship_fernandotheflamingo": {
+      "file": "space_spaceship_fernandotheflamingo.web.glb",
+      "original_bytes": 127464,
+      "web_fast_bytes": 28824,
+      "ratio": 0.226,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_blacksmith_yellow": {
+      "file": "medieval_blacksmith_yellow.web.glb",
+      "original_bytes": 125604,
+      "web_fast_bytes": 35940,
+      "ratio": 0.286,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_blacksmith_green": {
+      "file": "medieval_blacksmith_green.web.glb",
+      "original_bytes": 125600,
+      "web_fast_bytes": 35936,
+      "ratio": 0.286,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_blacksmith_blue": {
+      "file": "medieval_blacksmith_blue.web.glb",
+      "original_bytes": 125596,
+      "web_fast_bytes": 35936,
+      "ratio": 0.286,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_blacksmith_red": {
+      "file": "medieval_blacksmith_red.web.glb",
+      "original_bytes": 125592,
+      "web_fast_bytes": 35932,
+      "ratio": 0.286,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_streetlight_double": {
+      "file": "street_streetlight_double.web.glb",
+      "original_bytes": 125544,
+      "web_fast_bytes": 39100,
+      "ratio": 0.311,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_catapult_blue": {
+      "file": "medieval_tower_catapult_blue.web.glb",
+      "original_bytes": 124516,
+      "web_fast_bytes": 38184,
+      "ratio": 0.307,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_catapult_yellow": {
+      "file": "medieval_tower_catapult_yellow.web.glb",
+      "original_bytes": 124436,
+      "web_fast_bytes": 38200,
+      "ratio": 0.307,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_catapult_green": {
+      "file": "medieval_tower_catapult_green.web.glb",
+      "original_bytes": 124396,
+      "web_fast_bytes": 38216,
+      "ratio": 0.307,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_catapult_red": {
+      "file": "medieval_tower_catapult_red.web.glb",
+      "original_bytes": 124348,
+      "web_fast_bytes": 38164,
+      "ratio": 0.307,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_market_yellow": {
+      "file": "medieval_market_yellow.web.glb",
+      "original_bytes": 121632,
+      "web_fast_bytes": 32772,
+      "ratio": 0.269,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_market_blue": {
+      "file": "medieval_market_blue.web.glb",
+      "original_bytes": 121628,
+      "web_fast_bytes": 32768,
+      "ratio": 0.269,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_market_green": {
+      "file": "medieval_market_green.web.glb",
+      "original_bytes": 121628,
+      "web_fast_bytes": 32772,
+      "ratio": 0.269,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_market_red": {
+      "file": "medieval_market_red.web.glb",
+      "original_bytes": 121624,
+      "web_fast_bytes": 32764,
+      "ratio": 0.269,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_city_building_h": {
+      "file": "arch_city_building_h.web.glb",
+      "original_bytes": 118456,
+      "web_fast_bytes": 26412,
+      "ratio": 0.223,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_racing_tents": {
+      "file": "prop_racing_tents.web.glb",
+      "original_bytes": 116756,
+      "web_fast_bytes": 34000,
+      "ratio": 0.291,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_table_cloth_deco": {
+      "file": "dng_table_cloth_deco.web.glb",
+      "original_bytes": 116740,
+      "web_fast_bytes": 47972,
+      "ratio": 0.411,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_a_yellow": {
+      "file": "medieval_tower_a_yellow.web.glb",
+      "original_bytes": 115980,
+      "web_fast_bytes": 29672,
+      "ratio": 0.256,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_a_green": {
+      "file": "medieval_tower_a_green.web.glb",
+      "original_bytes": 115976,
+      "web_fast_bytes": 29668,
+      "ratio": 0.256,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_a_blue": {
+      "file": "medieval_tower_a_blue.web.glb",
+      "original_bytes": 115972,
+      "web_fast_bytes": 29664,
+      "ratio": 0.256,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_a_red": {
+      "file": "medieval_tower_a_red.web.glb",
+      "original_bytes": 115968,
+      "web_fast_bytes": 29656,
+      "ratio": 0.256,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_shelves": {
+      "file": "dng_wall_shelves.web.glb",
+      "original_bytes": 114728,
+      "web_fast_bytes": 47612,
+      "ratio": 0.415,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_watermill_yellow": {
+      "file": "medieval_watermill_yellow.web.glb",
+      "original_bytes": 114520,
+      "web_fast_bytes": 28376,
+      "ratio": 0.248,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_watermill_green": {
+      "file": "medieval_watermill_green.web.glb",
+      "original_bytes": 114516,
+      "web_fast_bytes": 28372,
+      "ratio": 0.248,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_watermill_blue": {
+      "file": "medieval_watermill_blue.web.glb",
+      "original_bytes": 114512,
+      "web_fast_bytes": 28364,
+      "ratio": 0.248,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_watermill_red": {
+      "file": "medieval_watermill_red.web.glb",
+      "original_bytes": 114504,
+      "web_fast_bytes": 28360,
+      "ratio": 0.248,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_bush_common_flowers": {
+      "file": "mega_bush_common_flowers.web.glb",
+      "original_bytes": 113744,
+      "web_fast_bytes": 42140,
+      "ratio": 0.37,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_bookcaselargebooks": {
+      "file": "furn_q_bookcaselargebooks.web.glb",
+      "original_bytes": 113704,
+      "web_fast_bytes": 42268,
+      "ratio": 0.372,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_table_long_deco_a": {
+      "file": "dng_table_long_deco_a.web.glb",
+      "original_bytes": 113308,
+      "web_fast_bytes": 47104,
+      "ratio": 0.416,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_birchtree_4": {
+      "file": "nat_birchtree_4.web.glb",
+      "original_bytes": 112708,
+      "web_fast_bytes": 42356,
+      "ratio": 0.376,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_streetlight_triple": {
+      "file": "street_streetlight_triple.web.glb",
+      "original_bytes": 105356,
+      "web_fast_bytes": 37848,
+      "ratio": 0.359,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_city_building_g": {
+      "file": "arch_city_building_g.web.glb",
+      "original_bytes": 104720,
+      "web_fast_bytes": 24336,
+      "ratio": 0.232,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_bush_large_flowers": {
+      "file": "mega_bush_large_flowers.web.glb",
+      "original_bytes": 103632,
+      "web_fast_bytes": 38628,
+      "ratio": 0.373,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_spaceship_raetheredpanda": {
+      "file": "space_spaceship_raetheredpanda.web.glb",
+      "original_bytes": 102216,
+      "web_fast_bytes": 24176,
+      "ratio": 0.237,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_base_large": {
+      "file": "space_env_base_large.web.glb",
+      "original_bytes": 100400,
+      "web_fast_bytes": 29248,
+      "ratio": 0.291,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_crates_stacked": {
+      "file": "dng_crates_stacked.web.glb",
+      "original_bytes": 96160,
+      "web_fast_bytes": 41080,
+      "ratio": 0.427,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_coin_stack_large": {
+      "file": "prop_coin_stack_large.web.glb",
+      "original_bytes": 93556,
+      "web_fast_bytes": 43836,
+      "ratio": 0.469,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_deadtree_3": {
+      "file": "mega_deadtree_3.web.glb",
+      "original_bytes": 93120,
+      "web_fast_bytes": 25304,
+      "ratio": 0.272,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_deadtree_4": {
+      "file": "mega_deadtree_4.web.glb",
+      "original_bytes": 92984,
+      "web_fast_bytes": 25760,
+      "ratio": 0.277,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_deadtree_5": {
+      "file": "mega_deadtree_5.web.glb",
+      "original_bytes": 92760,
+      "web_fast_bytes": 25424,
+      "ratio": 0.274,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_church_yellow": {
+      "file": "medieval_church_yellow.web.glb",
+      "original_bytes": 92184,
+      "web_fast_bytes": 22308,
+      "ratio": 0.242,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_church_green": {
+      "file": "medieval_church_green.web.glb",
+      "original_bytes": 92180,
+      "web_fast_bytes": 22304,
+      "ratio": 0.242,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_church_blue": {
+      "file": "medieval_church_blue.web.glb",
+      "original_bytes": 92176,
+      "web_fast_bytes": 22300,
+      "ratio": 0.242,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_church_red": {
+      "file": "medieval_church_red.web.glb",
+      "original_bytes": 92172,
+      "web_fast_bytes": 22300,
+      "ratio": 0.242,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_deadtree_2": {
+      "file": "mega_deadtree_2.web.glb",
+      "original_bytes": 90560,
+      "web_fast_bytes": 25020,
+      "ratio": 0.276,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_barrel_stack": {
+      "file": "prop_barrel_stack.web.glb",
+      "original_bytes": 90544,
+      "web_fast_bytes": 37340,
+      "ratio": 0.412,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_spaceship_barbarathebee": {
+      "file": "space_spaceship_barbarathebee.web.glb",
+      "original_bytes": 90288,
+      "web_fast_bytes": 27004,
+      "ratio": 0.299,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_doorway_sides": {
+      "file": "dng_wall_doorway_sides.web.glb",
+      "original_bytes": 90100,
+      "web_fast_bytes": 39152,
+      "ratio": 0.435,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_deadtree_1": {
+      "file": "mega_deadtree_1.web.glb",
+      "original_bytes": 90076,
+      "web_fast_bytes": 25080,
+      "ratio": 0.278,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "food_crate_buns": {
+      "file": "food_crate_buns.web.glb",
+      "original_bytes": 87976,
+      "web_fast_bytes": 30268,
+      "ratio": 0.344,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_bed_cozy": {
+      "file": "prop_bed_cozy.web.glb",
+      "original_bytes": 87608,
+      "web_fast_bytes": 38088,
+      "ratio": 0.435,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_bush_common": {
+      "file": "mega_bush_common.web.glb",
+      "original_bytes": 87484,
+      "web_fast_bytes": 32240,
+      "ratio": 0.369,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_city_building_e": {
+      "file": "arch_city_building_e.web.glb",
+      "original_bytes": 86320,
+      "web_fast_bytes": 19940,
+      "ratio": 0.231,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_doorway_tsplit": {
+      "file": "dng_wall_doorway_tsplit.web.glb",
+      "original_bytes": 86120,
+      "web_fast_bytes": 36668,
+      "ratio": 0.426,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_city_building_f": {
+      "file": "arch_city_building_f.web.glb",
+      "original_bytes": 85624,
+      "web_fast_bytes": 19252,
+      "ratio": 0.225,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_home_b_yellow": {
+      "file": "medieval_home_b_yellow.web.glb",
+      "original_bytes": 84500,
+      "web_fast_bytes": 20748,
+      "ratio": 0.246,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_home_b_green": {
+      "file": "medieval_home_b_green.web.glb",
+      "original_bytes": 84500,
+      "web_fast_bytes": 20748,
+      "ratio": 0.246,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_home_b_blue": {
+      "file": "medieval_home_b_blue.web.glb",
+      "original_bytes": 84496,
+      "web_fast_bytes": 20744,
+      "ratio": 0.246,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_home_b_red": {
+      "file": "medieval_home_b_red.web.glb",
+      "original_bytes": 84492,
+      "web_fast_bytes": 20740,
+      "ratio": 0.245,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_bush_large": {
+      "file": "mega_bush_large.web.glb",
+      "original_bytes": 84096,
+      "web_fast_bytes": 30996,
+      "ratio": 0.369,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_tower_base_yellow": {
+      "file": "medieval_tower_base_yellow.web.glb",
+      "original_bytes": 83968,
+      "web_fast_bytes": 21208,
+      "ratio": 0.253,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "food_crate_tomatoes": {
+      "file": "food_crate_tomatoes.web.glb",
+      "original_bytes": 83832,
+      "web_fast_bytes": 28356,
+      "ratio": 0.338,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_rover_1": {
+      "file": "space_rover_1.web.glb",
+      "original_bytes": 83756,
+      "web_fast_bytes": 33456,
+      "ratio": 0.399,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_building_l": {
+      "file": "space_env_building_l.web.glb",
+      "original_bytes": 83128,
+      "web_fast_bytes": 26504,
+      "ratio": 0.319,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_house_long": {
+      "file": "space_env_house_long.web.glb",
+      "original_bytes": 80676,
+      "web_fast_bytes": 21284,
+      "ratio": 0.264,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_rover_2": {
+      "file": "space_rover_2.web.glb",
+      "original_bytes": 80632,
+      "web_fast_bytes": 34256,
+      "ratio": 0.425,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_bush_1": {
+      "file": "space_env_bush_1.web.glb",
+      "original_bytes": 77728,
+      "web_fast_bytes": 26916,
+      "ratio": 0.346,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_rover_round": {
+      "file": "space_rover_round.web.glb",
+      "original_bytes": 77604,
+      "web_fast_bytes": 31236,
+      "ratio": 0.403,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_geodesicdome": {
+      "file": "space_env_geodesicdome.web.glb",
+      "original_bytes": 75960,
+      "web_fast_bytes": 21412,
+      "ratio": 0.282,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_table_med_deco_a": {
+      "file": "dng_table_med_deco_a.web.glb",
+      "original_bytes": 75060,
+      "web_fast_bytes": 33112,
+      "ratio": 0.441,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_bookcasebooks": {
+      "file": "furn_q_bookcasebooks.web.glb",
+      "original_bytes": 74400,
+      "web_fast_bytes": 26896,
+      "ratio": 0.362,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_kart_green": {
+      "file": "vehicle_kart_green.web.glb",
+      "original_bytes": 74104,
+      "web_fast_bytes": 27884,
+      "ratio": 0.376,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_doorway_scaf": {
+      "file": "dng_wall_doorway_scaf.web.glb",
+      "original_bytes": 72696,
+      "web_fast_bytes": 32372,
+      "ratio": 0.445,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_planet_10": {
+      "file": "space_env_planet_10.web.glb",
+      "original_bytes": 72256,
+      "web_fast_bytes": 24724,
+      "ratio": 0.342,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "track_corner": {
+      "file": "track_corner.web.glb",
+      "original_bytes": 72192,
+      "web_fast_bytes": 24188,
+      "ratio": 0.335,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_flower_4_group": {
+      "file": "mega_flower_4_group.web.glb",
+      "original_bytes": 71564,
+      "web_fast_bytes": 28844,
+      "ratio": 0.403,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "food_crate_lettuce": {
+      "file": "food_crate_lettuce.web.glb",
+      "original_bytes": 71340,
+      "web_fast_bytes": 25332,
+      "ratio": 0.355,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_city_building_d": {
+      "file": "arch_city_building_d.web.glb",
+      "original_bytes": 70788,
+      "web_fast_bytes": 16528,
+      "ratio": 0.233,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_mine_yellow": {
+      "file": "medieval_mine_yellow.web.glb",
+      "original_bytes": 68268,
+      "web_fast_bytes": 18524,
+      "ratio": 0.271,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_mine_green": {
+      "file": "medieval_mine_green.web.glb",
+      "original_bytes": 68264,
+      "web_fast_bytes": 18520,
+      "ratio": 0.271,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_mine_blue": {
+      "file": "medieval_mine_blue.web.glb",
+      "original_bytes": 68260,
+      "web_fast_bytes": 18520,
+      "ratio": 0.271,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_mine_red": {
+      "file": "medieval_mine_red.web.glb",
+      "original_bytes": 68260,
+      "web_fast_bytes": 18516,
+      "ratio": 0.271,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_kart_yellow": {
+      "file": "vehicle_kart_yellow.web.glb",
+      "original_bytes": 66736,
+      "web_fast_bytes": 25592,
+      "ratio": 0.383,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_city_building_b": {
+      "file": "arch_city_building_b.web.glb",
+      "original_bytes": 66704,
+      "web_fast_bytes": 16328,
+      "ratio": 0.245,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_motorcycle": {
+      "file": "vehicle_motorcycle.web.glb",
+      "original_bytes": 66640,
+      "web_fast_bytes": 23356,
+      "ratio": 0.35,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_doorway": {
+      "file": "dng_wall_doorway.web.glb",
+      "original_bytes": 66612,
+      "web_fast_bytes": 29812,
+      "ratio": 0.448,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_barrel_large_deco": {
+      "file": "dng_barrel_large_deco.web.glb",
+      "original_bytes": 66404,
+      "web_fast_bytes": 29968,
+      "ratio": 0.451,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_kart_red": {
+      "file": "vehicle_kart_red.web.glb",
+      "original_bytes": 65616,
+      "web_fast_bytes": 25716,
+      "ratio": 0.392,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_deadtree_2": {
+      "file": "nat_deadtree_2.web.glb",
+      "original_bytes": 65364,
+      "web_fast_bytes": 22816,
+      "ratio": 0.349,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "food_crate_carrots": {
+      "file": "food_crate_carrots.web.glb",
+      "original_bytes": 65108,
+      "web_fast_bytes": 22912,
+      "ratio": 0.352,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_deadtree_1": {
+      "file": "nat_deadtree_1.web.glb",
+      "original_bytes": 64660,
+      "web_fast_bytes": 22344,
+      "ratio": 0.346,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_stairs_walled": {
+      "file": "dng_stairs_walled.web.glb",
+      "original_bytes": 64512,
+      "web_fast_bytes": 29028,
+      "ratio": 0.45,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_deadtree_3": {
+      "file": "nat_deadtree_3.web.glb",
+      "original_bytes": 64460,
+      "web_fast_bytes": 22736,
+      "ratio": 0.353,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_deadtree_4": {
+      "file": "nat_deadtree_4.web.glb",
+      "original_bytes": 63020,
+      "web_fast_bytes": 21936,
+      "ratio": 0.348,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_city_building_c": {
+      "file": "arch_city_building_c.web.glb",
+      "original_bytes": 62824,
+      "web_fast_bytes": 15208,
+      "ratio": 0.242,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_planet_1": {
+      "file": "space_env_planet_1.web.glb",
+      "original_bytes": 62688,
+      "web_fast_bytes": 22704,
+      "ratio": 0.362,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "food_crate_onions": {
+      "file": "food_crate_onions.web.glb",
+      "original_bytes": 62588,
+      "web_fast_bytes": 21996,
+      "ratio": 0.351,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_broken": {
+      "file": "dng_wall_broken.web.glb",
+      "original_bytes": 61688,
+      "web_fast_bytes": 27560,
+      "ratio": 0.447,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_arched": {
+      "file": "dng_wall_arched.web.glb",
+      "original_bytes": 61600,
+      "web_fast_bytes": 28652,
+      "ratio": 0.465,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_crossing": {
+      "file": "dng_wall_crossing.web.glb",
+      "original_bytes": 59556,
+      "web_fast_bytes": 27028,
+      "ratio": 0.454,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_trees_a_large": {
+      "file": "env_hex_trees_a_large.web.glb",
+      "original_bytes": 59264,
+      "web_fast_bytes": 19092,
+      "ratio": 0.322,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_mushroom_laetiporus": {
+      "file": "mega_mushroom_laetiporus.web.glb",
+      "original_bytes": 59144,
+      "web_fast_bytes": 21200,
+      "ratio": 0.358,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_win_closed_scaf": {
+      "file": "dng_wall_win_closed_scaf.web.glb",
+      "original_bytes": 58996,
+      "web_fast_bytes": 26476,
+      "ratio": 0.449,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_grate_xl": {
+      "file": "dng_floor_grate_xl.web.glb",
+      "original_bytes": 58820,
+      "web_fast_bytes": 24548,
+      "ratio": 0.417,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_grate_xl_open": {
+      "file": "dng_floor_grate_xl_open.web.glb",
+      "original_bytes": 58272,
+      "web_fast_bytes": 24380,
+      "ratio": 0.418,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_home_a_yellow": {
+      "file": "medieval_home_a_yellow.web.glb",
+      "original_bytes": 57376,
+      "web_fast_bytes": 15952,
+      "ratio": 0.278,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_home_a_blue": {
+      "file": "medieval_home_a_blue.web.glb",
+      "original_bytes": 57372,
+      "web_fast_bytes": 15944,
+      "ratio": 0.278,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_home_a_green": {
+      "file": "medieval_home_a_green.web.glb",
+      "original_bytes": 57372,
+      "web_fast_bytes": 15948,
+      "ratio": 0.278,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_home_a_red": {
+      "file": "medieval_home_a_red.web.glb",
+      "original_bytes": 57368,
+      "web_fast_bytes": 15940,
+      "ratio": 0.278,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_arched_gated": {
+      "file": "dng_wall_arched_gated.web.glb",
+      "original_bytes": 57204,
+      "web_fast_bytes": 24960,
+      "ratio": 0.436,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_stove_kitchen": {
+      "file": "prop_stove_kitchen.web.glb",
+      "original_bytes": 56948,
+      "web_fast_bytes": 17584,
+      "ratio": 0.309,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "vehicle_kart_purple": {
+      "file": "vehicle_kart_purple.web.glb",
+      "original_bytes": 55988,
+      "web_fast_bytes": 22984,
+      "ratio": 0.411,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_streetlight_single": {
+      "file": "street_streetlight_single.web.glb",
+      "original_bytes": 55820,
+      "web_fast_bytes": 19964,
+      "ratio": 0.358,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_pillar_deco": {
+      "file": "dng_pillar_deco.web.glb",
+      "original_bytes": 55064,
+      "web_fast_bytes": 25576,
+      "ratio": 0.464,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_grass_wheat": {
+      "file": "mega_grass_wheat.web.glb",
+      "original_bytes": 55060,
+      "web_fast_bytes": 10404,
+      "ratio": 0.189,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_win_open_scaf": {
+      "file": "dng_wall_win_open_scaf.web.glb",
+      "original_bytes": 54792,
+      "web_fast_bytes": 25092,
+      "ratio": 0.458,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_trees_b_large": {
+      "file": "env_hex_trees_b_large.web.glb",
+      "original_bytes": 54200,
+      "web_fast_bytes": 18200,
+      "ratio": 0.336,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_bush_2": {
+      "file": "space_env_bush_2.web.glb",
+      "original_bytes": 53956,
+      "web_fast_bytes": 19344,
+      "ratio": 0.359,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_win_closed": {
+      "file": "dng_wall_win_closed.web.glb",
+      "original_bytes": 53940,
+      "web_fast_bytes": 24372,
+      "ratio": 0.452,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_arched_gated_scaf": {
+      "file": "dng_wall_arched_gated_scaf.web.glb",
+      "original_bytes": 53444,
+      "web_fast_bytes": 23936,
+      "ratio": 0.448,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_tsplit": {
+      "file": "dng_wall_tsplit.web.glb",
+      "original_bytes": 52832,
+      "web_fast_bytes": 24828,
+      "ratio": 0.47,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_spikes": {
+      "file": "dng_floor_spikes.web.glb",
+      "original_bytes": 52528,
+      "web_fast_bytes": 23696,
+      "ratio": 0.451,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_keg_wood": {
+      "file": "prop_keg_wood.web.glb",
+      "original_bytes": 52296,
+      "web_fast_bytes": 24232,
+      "ratio": 0.463,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "food_crate_cheese": {
+      "file": "food_crate_cheese.web.glb",
+      "original_bytes": 52164,
+      "web_fast_bytes": 18528,
+      "ratio": 0.355,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_bridge_ramp": {
+      "file": "street_street_bridge_ramp.web.glb",
+      "original_bytes": 52148,
+      "web_fast_bytes": 17144,
+      "ratio": 0.329,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_bush_long_1": {
+      "file": "mega_bush_long_1.web.glb",
+      "original_bytes": 51948,
+      "web_fast_bytes": 20192,
+      "ratio": 0.389,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_scaf": {
+      "file": "dng_wall_scaf.web.glb",
+      "original_bytes": 51944,
+      "web_fast_bytes": 24736,
+      "ratio": 0.476,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_cottage_c": {
+      "file": "arch_cottage_c.web.glb",
+      "original_bytes": 51492,
+      "web_fast_bytes": 17416,
+      "ratio": 0.338,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_city_building_a": {
+      "file": "arch_city_building_a.web.glb",
+      "original_bytes": 51292,
+      "web_fast_bytes": 13264,
+      "ratio": 0.259,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_arched_open": {
+      "file": "dng_wall_arched_open.web.glb",
+      "original_bytes": 50480,
+      "web_fast_bytes": 22964,
+      "ratio": 0.455,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_stairs_wall_right": {
+      "file": "dng_stairs_wall_right.web.glb",
+      "original_bytes": 50168,
+      "web_fast_bytes": 23572,
+      "ratio": 0.47,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_stairs_wall_left": {
+      "file": "dng_stairs_wall_left.web.glb",
+      "original_bytes": 50104,
+      "web_fast_bytes": 23616,
+      "ratio": 0.471,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_tsplit_sloped": {
+      "file": "dng_wall_tsplit_sloped.web.glb",
+      "original_bytes": 49784,
+      "web_fast_bytes": 23588,
+      "ratio": 0.474,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_win_open": {
+      "file": "dng_wall_win_open.web.glb",
+      "original_bytes": 49736,
+      "web_fast_bytes": 22988,
+      "ratio": 0.462,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_flower_7_group": {
+      "file": "mega_flower_7_group.web.glb",
+      "original_bytes": 49192,
+      "web_fast_bytes": 20396,
+      "ratio": 0.415,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "voxel_coin_block": {
+      "file": "voxel_coin_block.web.glb",
+      "original_bytes": 48708,
+      "web_fast_bytes": 20856,
+      "ratio": 0.428,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_dungeon_shield_red": {
+      "file": "prop_dungeon_shield_red.web.glb",
+      "original_bytes": 47756,
+      "web_fast_bytes": 23632,
+      "ratio": 0.495,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_dungeon_shield_blue": {
+      "file": "prop_dungeon_shield_blue.web.glb",
+      "original_bytes": 47756,
+      "web_fast_bytes": 23632,
+      "ratio": 0.495,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_shield_brown": {
+      "file": "dng_banner_shield_brown.web.glb",
+      "original_bytes": 47756,
+      "web_fast_bytes": 23632,
+      "ratio": 0.495,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_shield_white": {
+      "file": "dng_banner_shield_white.web.glb",
+      "original_bytes": 47756,
+      "web_fast_bytes": 23632,
+      "ratio": 0.495,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_shield_green": {
+      "file": "prop_shield_green.web.glb",
+      "original_bytes": 47752,
+      "web_fast_bytes": 23624,
+      "ratio": 0.495,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_shield_yellow": {
+      "file": "prop_shield_yellow.web.glb",
+      "original_bytes": 47752,
+      "web_fast_bytes": 23628,
+      "ratio": 0.495,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_house_cylinder": {
+      "file": "space_env_house_cylinder.web.glb",
+      "original_bytes": 47744,
+      "web_fast_bytes": 14944,
+      "ratio": 0.313,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_table_long_broken": {
+      "file": "dng_table_long_broken.web.glb",
+      "original_bytes": 47708,
+      "web_fast_bytes": 23240,
+      "ratio": 0.487,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_pillar": {
+      "file": "dng_wall_pillar.web.glb",
+      "original_bytes": 47644,
+      "web_fast_bytes": 22408,
+      "ratio": 0.47,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_bridge_water": {
+      "file": "street_street_bridge_water.web.glb",
+      "original_bytes": 46804,
+      "web_fast_bytes": 15952,
+      "ratio": 0.341,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_corner_scaf": {
+      "file": "dng_wall_corner_scaf.web.glb",
+      "original_bytes": 46772,
+      "web_fast_bytes": 22528,
+      "ratio": 0.482,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_flower_1_group": {
+      "file": "mega_flower_1_group.web.glb",
+      "original_bytes": 46292,
+      "web_fast_bytes": 21016,
+      "ratio": 0.454,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_bridge": {
+      "file": "street_street_bridge.web.glb",
+      "original_bytes": 45984,
+      "web_fast_bytes": 14764,
+      "ratio": 0.321,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_flower_2_group": {
+      "file": "mega_flower_2_group.web.glb",
+      "original_bytes": 45864,
+      "web_fast_bytes": 19096,
+      "ratio": 0.416,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_mushroom_oyster": {
+      "file": "mega_mushroom_oyster.web.glb",
+      "original_bytes": 45548,
+      "web_fast_bytes": 16940,
+      "ratio": 0.372,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_well_yellow": {
+      "file": "medieval_well_yellow.web.glb",
+      "original_bytes": 44588,
+      "web_fast_bytes": 13116,
+      "ratio": 0.294,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_well_green": {
+      "file": "medieval_well_green.web.glb",
+      "original_bytes": 44584,
+      "web_fast_bytes": 13112,
+      "ratio": 0.294,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_well_blue": {
+      "file": "medieval_well_blue.web.glb",
+      "original_bytes": 44580,
+      "web_fast_bytes": 13112,
+      "ratio": 0.294,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "medieval_well_red": {
+      "file": "medieval_well_red.web.glb",
+      "original_bytes": 44580,
+      "web_fast_bytes": 13108,
+      "ratio": 0.294,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_corner_gated": {
+      "file": "dng_wall_corner_gated.web.glb",
+      "original_bytes": 43784,
+      "web_fast_bytes": 19596,
+      "ratio": 0.448,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_corner": {
+      "file": "dng_wall_corner.web.glb",
+      "original_bytes": 41876,
+      "web_fast_bytes": 20528,
+      "ratio": 0.49,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_hills_c_trees": {
+      "file": "env_hex_hills_c_trees.web.glb",
+      "original_bytes": 41616,
+      "web_fast_bytes": 14132,
+      "ratio": 0.34,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_bridge_waterramp": {
+      "file": "street_street_bridge_waterramp.web.glb",
+      "original_bytes": 41596,
+      "web_fast_bytes": 16344,
+      "ratio": 0.393,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_house_open": {
+      "file": "space_env_house_open.web.glb",
+      "original_bytes": 41052,
+      "web_fast_bytes": 15676,
+      "ratio": 0.382,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_dishrack": {
+      "file": "prop_dishrack.web.glb",
+      "original_bytes": 40568,
+      "web_fast_bytes": 13412,
+      "ratio": 0.331,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_sword_shield_gold": {
+      "file": "dng_sword_shield_gold.web.glb",
+      "original_bytes": 40224,
+      "web_fast_bytes": 21244,
+      "ratio": 0.528,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_sword_shield": {
+      "file": "dng_sword_shield.web.glb",
+      "original_bytes": 40216,
+      "web_fast_bytes": 21236,
+      "ratio": 0.528,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_4way": {
+      "file": "street_street_4way.web.glb",
+      "original_bytes": 39764,
+      "web_fast_bytes": 12728,
+      "ratio": 0.32,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_trees_b_medium": {
+      "file": "env_hex_trees_b_medium.web.glb",
+      "original_bytes": 39328,
+      "web_fast_bytes": 13872,
+      "ratio": 0.353,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_gated": {
+      "file": "dng_wall_gated.web.glb",
+      "original_bytes": 38776,
+      "web_fast_bytes": 17092,
+      "ratio": 0.441,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_cottage_b": {
+      "file": "arch_cottage_b.web.glb",
+      "original_bytes": 38128,
+      "web_fast_bytes": 14676,
+      "ratio": 0.385,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_bedking": {
+      "file": "furn_q_bedking.web.glb",
+      "original_bytes": 37992,
+      "web_fast_bytes": 15952,
+      "ratio": 0.42,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_bridge_underpass": {
+      "file": "street_street_bridge_underpass.web.glb",
+      "original_bytes": 37504,
+      "web_fast_bytes": 13304,
+      "ratio": 0.355,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_weeds_a": {
+      "file": "dng_floor_weeds_a.web.glb",
+      "original_bytes": 37276,
+      "web_fast_bytes": 19344,
+      "ratio": 0.519,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_deadtree_5": {
+      "file": "nat_deadtree_5.web.glb",
+      "original_bytes": 36900,
+      "web_fast_bytes": 13808,
+      "ratio": 0.374,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_barrel_large": {
+      "file": "prop_barrel_large.web.glb",
+      "original_bytes": 36712,
+      "web_fast_bytes": 17828,
+      "ratio": 0.486,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_stairs_narrow": {
+      "file": "dng_stairs_narrow.web.glb",
+      "original_bytes": 35764,
+      "web_fast_bytes": 18028,
+      "ratio": 0.504,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_stairs_wide": {
+      "file": "dng_stairs_wide.web.glb",
+      "original_bytes": 35764,
+      "web_fast_bytes": 17872,
+      "ratio": 0.5,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_stairs": {
+      "file": "dng_stairs.web.glb",
+      "original_bytes": 35752,
+      "web_fast_bytes": 18020,
+      "ratio": 0.504,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_house_single": {
+      "file": "space_env_house_single.web.glb",
+      "original_bytes": 35676,
+      "web_fast_bytes": 13400,
+      "ratio": 0.376,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_tree_tall_grove": {
+      "file": "env_tree_tall_grove.web.glb",
+      "original_bytes": 35472,
+      "web_fast_bytes": 16508,
+      "ratio": 0.465,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_mountain_b_trees": {
+      "file": "env_hex_mountain_b_trees.web.glb",
+      "original_bytes": 35424,
+      "web_fast_bytes": 12516,
+      "ratio": 0.353,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_weeds_b": {
+      "file": "dng_floor_weeds_b.web.glb",
+      "original_bytes": 34792,
+      "web_fast_bytes": 18560,
+      "ratio": 0.533,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_bush_flowers": {
+      "file": "nat_bush_flowers.web.glb",
+      "original_bytes": 34708,
+      "web_fast_bytes": 15028,
+      "ratio": 0.433,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_flower_3_group": {
+      "file": "mega_flower_3_group.web.glb",
+      "original_bytes": 34212,
+      "web_fast_bytes": 14844,
+      "ratio": 0.434,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_trees_a_medium": {
+      "file": "env_hex_trees_a_medium.web.glb",
+      "original_bytes": 33920,
+      "web_fast_bytes": 12160,
+      "ratio": 0.358,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_small_deco": {
+      "file": "dng_floor_small_deco.web.glb",
+      "original_bytes": 33712,
+      "web_fast_bytes": 17400,
+      "ratio": 0.516,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_hills_a_trees": {
+      "file": "env_hex_hills_a_trees.web.glb",
+      "original_bytes": 33280,
+      "web_fast_bytes": 11704,
+      "ratio": 0.352,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_trafficlight": {
+      "file": "prop_trafficlight.web.glb",
+      "original_bytes": 32784,
+      "web_fast_bytes": 11164,
+      "ratio": 0.341,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_sword_shield_broken": {
+      "file": "dng_sword_shield_broken.web.glb",
+      "original_bytes": 32440,
+      "web_fast_bytes": 17944,
+      "ratio": 0.553,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "food_crate_potatoes": {
+      "file": "food_crate_potatoes.web.glb",
+      "original_bytes": 31880,
+      "web_fast_bytes": 11536,
+      "ratio": 0.362,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_table_long_cloth": {
+      "file": "dng_table_long_cloth.web.glb",
+      "original_bytes": 30972,
+      "web_fast_bytes": 15140,
+      "ratio": 0.489,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_coin_stack_small": {
+      "file": "prop_coin_stack_small.web.glb",
+      "original_bytes": 30864,
+      "web_fast_bytes": 16972,
+      "ratio": 0.55,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_large_rocks": {
+      "file": "dng_floor_large_rocks.web.glb",
+      "original_bytes": 30808,
+      "web_fast_bytes": 16644,
+      "ratio": 0.54,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_3way": {
+      "file": "street_street_3way.web.glb",
+      "original_bytes": 30808,
+      "web_fast_bytes": 10876,
+      "ratio": 0.353,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_trees_a_small": {
+      "file": "env_hex_trees_a_small.web.glb",
+      "original_bytes": 30740,
+      "web_fast_bytes": 11276,
+      "ratio": 0.367,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_cottage_a": {
+      "file": "arch_cottage_a.web.glb",
+      "original_bytes": 30536,
+      "web_fast_bytes": 12772,
+      "ratio": 0.418,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_bush": {
+      "file": "nat_bush.web.glb",
+      "original_bytes": 30340,
+      "web_fast_bytes": 12836,
+      "ratio": 0.423,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_cottage_d": {
+      "file": "arch_cottage_d.web.glb",
+      "original_bytes": 30332,
+      "web_fast_bytes": 12920,
+      "ratio": 0.426,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_grass_wispy_tall": {
+      "file": "mega_grass_wispy_tall.web.glb",
+      "original_bytes": 30228,
+      "web_fast_bytes": 7296,
+      "ratio": 0.241,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_bed": {
+      "file": "furn_q_bed.web.glb",
+      "original_bytes": 29924,
+      "web_fast_bytes": 13452,
+      "ratio": 0.45,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_flower_4_single": {
+      "file": "mega_flower_4_single.web.glb",
+      "original_bytes": 29920,
+      "web_fast_bytes": 14416,
+      "ratio": 0.482,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_mountain_a_trees": {
+      "file": "env_hex_mountain_a_trees.web.glb",
+      "original_bytes": 29572,
+      "web_fast_bytes": 10804,
+      "ratio": 0.365,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_tree_grove": {
+      "file": "env_tree_grove.web.glb",
+      "original_bytes": 29300,
+      "web_fast_bytes": 14184,
+      "ratio": 0.484,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_half": {
+      "file": "dng_wall_half.web.glb",
+      "original_bytes": 29296,
+      "web_fast_bytes": 15668,
+      "ratio": 0.535,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_half_endcap": {
+      "file": "dng_wall_half_endcap.web.glb",
+      "original_bytes": 29156,
+      "web_fast_bytes": 15636,
+      "ratio": 0.536,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_grass_large_extruded": {
+      "file": "nat_grass_large_extruded.web.glb",
+      "original_bytes": 28868,
+      "web_fast_bytes": 10892,
+      "ratio": 0.377,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_chair_dungeon": {
+      "file": "prop_chair_dungeon.web.glb",
+      "original_bytes": 28760,
+      "web_fast_bytes": 15296,
+      "ratio": 0.532,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_grate_big": {
+      "file": "dng_floor_grate_big.web.glb",
+      "original_bytes": 28724,
+      "web_fast_bytes": 14676,
+      "ratio": 0.511,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_sloped": {
+      "file": "dng_wall_sloped.web.glb",
+      "original_bytes": 28408,
+      "web_fast_bytes": 15440,
+      "ratio": 0.544,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_grate_big_open": {
+      "file": "dng_floor_grate_big_open.web.glb",
+      "original_bytes": 28176,
+      "web_fast_bytes": 14536,
+      "ratio": 0.516,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_bush_large_flowers": {
+      "file": "nat_bush_large_flowers.web.glb",
+      "original_bytes": 28128,
+      "web_fast_bytes": 13016,
+      "ratio": 0.463,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_trafficlight_2": {
+      "file": "street_trafficlight_2.web.glb",
+      "original_bytes": 27952,
+      "web_fast_bytes": 12864,
+      "ratio": 0.46,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_table_med_cloth": {
+      "file": "dng_table_med_cloth.web.glb",
+      "original_bytes": 27672,
+      "web_fast_bytes": 14324,
+      "ratio": 0.518,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_table_med_broken": {
+      "file": "dng_table_med_broken.web.glb",
+      "original_bytes": 27644,
+      "web_fast_bytes": 15468,
+      "ratio": 0.56,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_table_long": {
+      "file": "prop_table_long.web.glb",
+      "original_bytes": 27536,
+      "web_fast_bytes": 14492,
+      "ratio": 0.526,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_hills_b_trees": {
+      "file": "env_hex_hills_b_trees.web.glb",
+      "original_bytes": 27452,
+      "web_fast_bytes": 10152,
+      "ratio": 0.37,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_stairs_wood": {
+      "file": "dng_stairs_wood.web.glb",
+      "original_bytes": 27300,
+      "web_fast_bytes": 13116,
+      "ratio": 0.48,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_corner_small": {
+      "file": "dng_wall_corner_small.web.glb",
+      "original_bytes": 26356,
+      "web_fast_bytes": 14452,
+      "ratio": 0.548,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_grass_wispy_short": {
+      "file": "mega_grass_wispy_short.web.glb",
+      "original_bytes": 26292,
+      "web_fast_bytes": 7936,
+      "ratio": 0.302,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_table_medium": {
+      "file": "prop_table_medium.web.glb",
+      "original_bytes": 26244,
+      "web_fast_bytes": 13968,
+      "ratio": 0.532,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_endcap": {
+      "file": "dng_wall_endcap.web.glb",
+      "original_bytes": 26168,
+      "web_fast_bytes": 14628,
+      "ratio": 0.559,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_trafficlight": {
+      "file": "street_trafficlight.web.glb",
+      "original_bytes": 25856,
+      "web_fast_bytes": 12348,
+      "ratio": 0.478,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_half_sloped": {
+      "file": "dng_wall_half_sloped.web.glb",
+      "original_bytes": 25800,
+      "web_fast_bytes": 14184,
+      "ratio": 0.55,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_flower_1_clump": {
+      "file": "nat_flower_1_clump.web.glb",
+      "original_bytes": 25708,
+      "web_fast_bytes": 11216,
+      "ratio": 0.436,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_torch_mounted": {
+      "file": "prop_torch_mounted.web.glb",
+      "original_bytes": 25676,
+      "web_fast_bytes": 14788,
+      "ratio": 0.576,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_clover_2": {
+      "file": "mega_clover_2.web.glb",
+      "original_bytes": 25608,
+      "web_fast_bytes": 10508,
+      "ratio": 0.41,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_mushroom_common": {
+      "file": "mega_mushroom_common.web.glb",
+      "original_bytes": 25240,
+      "web_fast_bytes": 10448,
+      "ratio": 0.414,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_barrel_small": {
+      "file": "prop_barrel_small.web.glb",
+      "original_bytes": 24512,
+      "web_fast_bytes": 13056,
+      "ratio": 0.533,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_trees_b_small": {
+      "file": "env_hex_trees_b_small.web.glb",
+      "original_bytes": 24400,
+      "web_fast_bytes": 9436,
+      "ratio": 0.387,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_hills_a": {
+      "file": "env_hex_hills_a.web.glb",
+      "original_bytes": 24288,
+      "web_fast_bytes": 8996,
+      "ratio": 0.37,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_closet2": {
+      "file": "furn_q_closet2.web.glb",
+      "original_bytes": 24124,
+      "web_fast_bytes": 9608,
+      "ratio": 0.398,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_metalsupport": {
+      "file": "space_env_metalsupport.web.glb",
+      "original_bytes": 24016,
+      "web_fast_bytes": 6800,
+      "ratio": 0.283,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_grass_wide_tall": {
+      "file": "mega_grass_wide_tall.web.glb",
+      "original_bytes": 23900,
+      "web_fast_bytes": 6328,
+      "ratio": 0.265,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_torch_lit": {
+      "file": "prop_torch_lit.web.glb",
+      "original_bytes": 23696,
+      "web_fast_bytes": 13880,
+      "ratio": 0.586,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_bed_frame": {
+      "file": "prop_bed_frame.web.glb",
+      "original_bytes": 23164,
+      "web_fast_bytes": 12940,
+      "ratio": 0.559,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_connector": {
+      "file": "space_env_connector.web.glb",
+      "original_bytes": 23048,
+      "web_fast_bytes": 7700,
+      "ratio": 0.334,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_shelf_candles": {
+      "file": "dng_shelf_candles.web.glb",
+      "original_bytes": 22788,
+      "web_fast_bytes": 13240,
+      "ratio": 0.581,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_wall_open_scaf": {
+      "file": "dng_wall_open_scaf.web.glb",
+      "original_bytes": 22324,
+      "web_fast_bytes": 12132,
+      "ratio": 0.543,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_torch_unlit": {
+      "file": "dng_torch_unlit.web.glb",
+      "original_bytes": 21836,
+      "web_fast_bytes": 13072,
+      "ratio": 0.599,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_bush_large": {
+      "file": "nat_bush_large.web.glb",
+      "original_bytes": 21652,
+      "web_fast_bytes": 10088,
+      "ratio": 0.466,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_mushroom_redcap": {
+      "file": "mega_mushroom_redcap.web.glb",
+      "original_bytes": 21528,
+      "web_fast_bytes": 9244,
+      "ratio": 0.429,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_sofalong": {
+      "file": "furn_q_sofalong.web.glb",
+      "original_bytes": 21364,
+      "web_fast_bytes": 8744,
+      "ratio": 0.409,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_trees_a_cut": {
+      "file": "env_hex_trees_a_cut.web.glb",
+      "original_bytes": 21236,
+      "web_fast_bytes": 7372,
+      "ratio": 0.347,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_crate_wood": {
+      "file": "prop_crate_wood.web.glb",
+      "original_bytes": 21172,
+      "web_fast_bytes": 12264,
+      "ratio": 0.579,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_candle_triple": {
+      "file": "prop_candle_triple.web.glb",
+      "original_bytes": 21124,
+      "web_fast_bytes": 12640,
+      "ratio": 0.598,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_crate_small": {
+      "file": "prop_crate_small.web.glb",
+      "original_bytes": 21104,
+      "web_fast_bytes": 12172,
+      "ratio": 0.577,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_stool_dungeon": {
+      "file": "prop_stool_dungeon.web.glb",
+      "original_bytes": 20968,
+      "web_fast_bytes": 12276,
+      "ratio": 0.585,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_large": {
+      "file": "dng_floor_large.web.glb",
+      "original_bytes": 20508,
+      "web_fast_bytes": 11856,
+      "ratio": 0.578,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_bush_small_flowers": {
+      "file": "nat_bush_small_flowers.web.glb",
+      "original_bytes": 20284,
+      "web_fast_bytes": 10192,
+      "ratio": 0.502,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "platform_large": {
+      "file": "platform_large.web.glb",
+      "original_bytes": 19584,
+      "web_fast_bytes": 10164,
+      "ratio": 0.519,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_sofadouble": {
+      "file": "furn_q_sofadouble.web.glb",
+      "original_bytes": 19232,
+      "web_fast_bytes": 8172,
+      "ratio": 0.425,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_cloud_sky": {
+      "file": "env_cloud_sky.web.glb",
+      "original_bytes": 19228,
+      "web_fast_bytes": 11400,
+      "ratio": 0.593,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_grate": {
+      "file": "dng_floor_grate.web.glb",
+      "original_bytes": 19108,
+      "web_fast_bytes": 10920,
+      "ratio": 0.571,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_bottle_labeled_green": {
+      "file": "prop_bottle_labeled_green.web.glb",
+      "original_bytes": 19060,
+      "web_fast_bytes": 12128,
+      "ratio": 0.636,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_grate_open": {
+      "file": "dng_floor_grate_open.web.glb",
+      "original_bytes": 18980,
+      "web_fast_bytes": 10844,
+      "ratio": 0.571,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_bottle_green": {
+      "file": "prop_bottle_green.web.glb",
+      "original_bytes": 18916,
+      "web_fast_bytes": 12044,
+      "ratio": 0.637,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_bottle_b_green": {
+      "file": "dng_bottle_b_green.web.glb",
+      "original_bytes": 18912,
+      "web_fast_bytes": 12048,
+      "ratio": 0.637,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_bottle_c_green": {
+      "file": "prop_bottle_c_green.web.glb",
+      "original_bytes": 18908,
+      "web_fast_bytes": 12004,
+      "ratio": 0.635,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_chair_a": {
+      "file": "furn_chair_a.web.glb",
+      "original_bytes": 18816,
+      "web_fast_bytes": 8216,
+      "ratio": 0.437,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_chair_b": {
+      "file": "furn_chair_b.web.glb",
+      "original_bytes": 18816,
+      "web_fast_bytes": 8216,
+      "ratio": 0.437,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_bottle_a_lab_brown": {
+      "file": "dng_bottle_a_lab_brown.web.glb",
+      "original_bytes": 18736,
+      "web_fast_bytes": 12024,
+      "ratio": 0.642,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_bottle_a_brown": {
+      "file": "dng_bottle_a_brown.web.glb",
+      "original_bytes": 18596,
+      "web_fast_bytes": 11876,
+      "ratio": 0.639,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_bottle_brown": {
+      "file": "prop_bottle_brown.web.glb",
+      "original_bytes": 18592,
+      "web_fast_bytes": 11876,
+      "ratio": 0.639,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_bottle_c_brown": {
+      "file": "dng_bottle_c_brown.web.glb",
+      "original_bytes": 18588,
+      "web_fast_bytes": 11816,
+      "ratio": 0.636,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_bucket_arrows": {
+      "file": "prop_hex_bucket_arrows.web.glb",
+      "original_bytes": 18444,
+      "web_fast_bytes": 7388,
+      "ratio": 0.401,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "voxel_brick": {
+      "file": "voxel_brick.web.glb",
+      "original_bytes": 18396,
+      "web_fast_bytes": 10748,
+      "ratio": 0.584,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_coin_gold": {
+      "file": "prop_coin_gold.web.glb",
+      "original_bytes": 18392,
+      "web_fast_bytes": 9672,
+      "ratio": 0.526,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_grass_wide_short": {
+      "file": "mega_grass_wide_short.web.glb",
+      "original_bytes": 18152,
+      "web_fast_bytes": 6508,
+      "ratio": 0.359,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_bed_floor": {
+      "file": "dng_bed_floor.web.glb",
+      "original_bytes": 18068,
+      "web_fast_bytes": 11316,
+      "ratio": 0.626,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_dungeon_pillar": {
+      "file": "arch_dungeon_pillar.web.glb",
+      "original_bytes": 17940,
+      "web_fast_bytes": 10552,
+      "ratio": 0.588,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "track_finish": {
+      "file": "track_finish.web.glb",
+      "original_bytes": 17860,
+      "web_fast_bytes": 7036,
+      "ratio": 0.394,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_a_yellow": {
+      "file": "dng_banner_pat_a_yellow.web.glb",
+      "original_bytes": 17816,
+      "web_fast_bytes": 10984,
+      "ratio": 0.617,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_a_blue": {
+      "file": "dng_banner_pat_a_blue.web.glb",
+      "original_bytes": 17812,
+      "web_fast_bytes": 10980,
+      "ratio": 0.616,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_a_green": {
+      "file": "dng_banner_pat_a_green.web.glb",
+      "original_bytes": 17812,
+      "web_fast_bytes": 10980,
+      "ratio": 0.616,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_a_brown": {
+      "file": "dng_banner_pat_a_brown.web.glb",
+      "original_bytes": 17812,
+      "web_fast_bytes": 10980,
+      "ratio": 0.616,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_a_white": {
+      "file": "dng_banner_pat_a_white.web.glb",
+      "original_bytes": 17812,
+      "web_fast_bytes": 10980,
+      "ratio": 0.616,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_a_red": {
+      "file": "dng_banner_pat_a_red.web.glb",
+      "original_bytes": 17808,
+      "web_fast_bytes": 10976,
+      "ratio": 0.616,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_grass_common_tall": {
+      "file": "mega_grass_common_tall.web.glb",
+      "original_bytes": 17804,
+      "web_fast_bytes": 5508,
+      "ratio": 0.309,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_barrel": {
+      "file": "prop_hex_barrel.web.glb",
+      "original_bytes": 17768,
+      "web_fast_bytes": 7184,
+      "ratio": 0.404,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_mountain_a_grass": {
+      "file": "env_hex_mountain_a_grass.web.glb",
+      "original_bytes": 17596,
+      "web_fast_bytes": 7284,
+      "ratio": 0.414,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_flower_2_single": {
+      "file": "mega_flower_2_single.web.glb",
+      "original_bytes": 17540,
+      "web_fast_bytes": 9772,
+      "ratio": 0.557,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_mountain_b_grass": {
+      "file": "env_hex_mountain_b_grass.web.glb",
+      "original_bytes": 17472,
+      "web_fast_bytes": 7232,
+      "ratio": 0.414,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_barrier_column": {
+      "file": "dng_barrier_column.web.glb",
+      "original_bytes": 17292,
+      "web_fast_bytes": 10272,
+      "ratio": 0.594,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_cloud_big": {
+      "file": "env_hex_cloud_big.web.glb",
+      "original_bytes": 17068,
+      "web_fast_bytes": 7836,
+      "ratio": 0.459,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_sign_stop": {
+      "file": "street_sign_stop.web.glb",
+      "original_bytes": 17024,
+      "web_fast_bytes": 8472,
+      "ratio": 0.498,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_clover_1": {
+      "file": "mega_clover_1.web.glb",
+      "original_bytes": 16884,
+      "web_fast_bytes": 7928,
+      "ratio": 0.47,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_key_gold": {
+      "file": "prop_key_gold.web.glb",
+      "original_bytes": 16880,
+      "web_fast_bytes": 11136,
+      "ratio": 0.66,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_b_yellow": {
+      "file": "dng_banner_pat_b_yellow.web.glb",
+      "original_bytes": 16876,
+      "web_fast_bytes": 10648,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_c_yellow": {
+      "file": "dng_banner_pat_c_yellow.web.glb",
+      "original_bytes": 16876,
+      "web_fast_bytes": 10648,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_b_blue": {
+      "file": "dng_banner_pat_b_blue.web.glb",
+      "original_bytes": 16872,
+      "web_fast_bytes": 10644,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_b_green": {
+      "file": "dng_banner_pat_b_green.web.glb",
+      "original_bytes": 16872,
+      "web_fast_bytes": 10644,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_c_blue": {
+      "file": "dng_banner_pat_c_blue.web.glb",
+      "original_bytes": 16872,
+      "web_fast_bytes": 10644,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_c_green": {
+      "file": "dng_banner_pat_c_green.web.glb",
+      "original_bytes": 16872,
+      "web_fast_bytes": 10640,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_b_brown": {
+      "file": "dng_banner_pat_b_brown.web.glb",
+      "original_bytes": 16872,
+      "web_fast_bytes": 10644,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_b_white": {
+      "file": "dng_banner_pat_b_white.web.glb",
+      "original_bytes": 16872,
+      "web_fast_bytes": 10644,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_c_white": {
+      "file": "dng_banner_pat_c_white.web.glb",
+      "original_bytes": 16872,
+      "web_fast_bytes": 10644,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_b_red": {
+      "file": "dng_banner_pat_b_red.web.glb",
+      "original_bytes": 16868,
+      "web_fast_bytes": 10640,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_banner_pat_c_red": {
+      "file": "dng_banner_pat_c_red.web.glb",
+      "original_bytes": 16868,
+      "web_fast_bytes": 10640,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_dungeon_banner_red": {
+      "file": "prop_dungeon_banner_red.web.glb",
+      "original_bytes": 16864,
+      "web_fast_bytes": 10636,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_dungeon_banner_blue": {
+      "file": "prop_dungeon_banner_blue.web.glb",
+      "original_bytes": 16864,
+      "web_fast_bytes": 10636,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_banner_green": {
+      "file": "prop_banner_green.web.glb",
+      "original_bytes": 16860,
+      "web_fast_bytes": 10628,
+      "ratio": 0.63,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_banner_brown": {
+      "file": "prop_banner_brown.web.glb",
+      "original_bytes": 16860,
+      "web_fast_bytes": 10632,
+      "ratio": 0.631,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_plant": {
+      "file": "furn_q_plant.web.glb",
+      "original_bytes": 16612,
+      "web_fast_bytes": 8464,
+      "ratio": 0.51,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_hills_c": {
+      "file": "env_hex_hills_c.web.glb",
+      "original_bytes": 16600,
+      "web_fast_bytes": 6732,
+      "ratio": 0.406,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_crate_long_a": {
+      "file": "prop_hex_crate_long_a.web.glb",
+      "original_bytes": 16404,
+      "web_fast_bytes": 7092,
+      "ratio": 0.432,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_crate_long_b": {
+      "file": "prop_hex_crate_long_b.web.glb",
+      "original_bytes": 16404,
+      "web_fast_bytes": 7092,
+      "ratio": 0.432,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_workshop_garage": {
+      "file": "arch_workshop_garage.web.glb",
+      "original_bytes": 16300,
+      "web_fast_bytes": 8840,
+      "ratio": 0.542,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_elevated_ramp": {
+      "file": "street_street_elevated_ramp.web.glb",
+      "original_bytes": 16132,
+      "web_fast_bytes": 8624,
+      "ratio": 0.535,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_flower_7_single": {
+      "file": "mega_flower_7_single.web.glb",
+      "original_bytes": 16132,
+      "web_fast_bytes": 9452,
+      "ratio": 0.586,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_flower_3_single": {
+      "file": "mega_flower_3_single.web.glb",
+      "original_bytes": 15808,
+      "web_fast_bytes": 9044,
+      "ratio": 0.572,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_elevated": {
+      "file": "street_street_elevated.web.glb",
+      "original_bytes": 15668,
+      "web_fast_bytes": 7704,
+      "ratio": 0.492,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_road_lightposts": {
+      "file": "env_road_lightposts.web.glb",
+      "original_bytes": 15652,
+      "web_fast_bytes": 8656,
+      "ratio": 0.553,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_bush_small": {
+      "file": "nat_bush_small.web.glb",
+      "original_bytes": 15652,
+      "web_fast_bytes": 7932,
+      "ratio": 0.507,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_curve": {
+      "file": "street_street_curve.web.glb",
+      "original_bytes": 15616,
+      "web_fast_bytes": 8080,
+      "ratio": 0.517,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_hills_b": {
+      "file": "env_hex_hills_b.web.glb",
+      "original_bytes": 15468,
+      "web_fast_bytes": 6500,
+      "ratio": 0.42,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "platform_medium": {
+      "file": "platform_medium.web.glb",
+      "original_bytes": 15348,
+      "web_fast_bytes": 8980,
+      "ratio": 0.585,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_fern_1": {
+      "file": "mega_fern_1.web.glb",
+      "original_bytes": 15264,
+      "web_fast_bytes": 7908,
+      "ratio": 0.518,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_candle_thin_lit": {
+      "file": "prop_candle_thin_lit.web.glb",
+      "original_bytes": 15228,
+      "web_fast_bytes": 10256,
+      "ratio": 0.673,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_candle_lit": {
+      "file": "prop_candle_lit.web.glb",
+      "original_bytes": 15216,
+      "web_fast_bytes": 10252,
+      "ratio": 0.674,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_grass_1": {
+      "file": "space_env_grass_1.web.glb",
+      "original_bytes": 15008,
+      "web_fast_bytes": 7068,
+      "ratio": 0.471,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_trees_b_cut": {
+      "file": "env_hex_trees_b_cut.web.glb",
+      "original_bytes": 14960,
+      "web_fast_bytes": 6016,
+      "ratio": 0.402,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_mountain_c": {
+      "file": "env_hex_mountain_c.web.glb",
+      "original_bytes": 14928,
+      "web_fast_bytes": 5736,
+      "ratio": 0.384,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_straight": {
+      "file": "street_street_straight.web.glb",
+      "original_bytes": 14876,
+      "web_fast_bytes": 7404,
+      "ratio": 0.498,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_wall_low": {
+      "file": "arch_wall_low.web.glb",
+      "original_bytes": 14872,
+      "web_fast_bytes": 8440,
+      "ratio": 0.568,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_sign_noparking": {
+      "file": "street_sign_noparking.web.glb",
+      "original_bytes": 14740,
+      "web_fast_bytes": 9000,
+      "ratio": 0.611,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_bookcaselarge": {
+      "file": "furn_q_bookcaselarge.web.glb",
+      "original_bytes": 14652,
+      "web_fast_bytes": 7316,
+      "ratio": 0.499,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_bookcase": {
+      "file": "furn_q_bookcase.web.glb",
+      "original_bytes": 14648,
+      "web_fast_bytes": 7296,
+      "ratio": 0.498,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_table_round": {
+      "file": "furn_table_round.web.glb",
+      "original_bytes": 14628,
+      "web_fast_bytes": 6300,
+      "ratio": 0.431,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_small_broken_a": {
+      "file": "dng_floor_small_broken_a.web.glb",
+      "original_bytes": 14552,
+      "web_fast_bytes": 9584,
+      "ratio": 0.659,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_shelf_large": {
+      "file": "dng_shelf_large.web.glb",
+      "original_bytes": 14436,
+      "web_fast_bytes": 9560,
+      "ratio": 0.662,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_crate_open": {
+      "file": "prop_hex_crate_open.web.glb",
+      "original_bytes": 14268,
+      "web_fast_bytes": 6040,
+      "ratio": 0.423,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_resource_lumber": {
+      "file": "prop_hex_resource_lumber.web.glb",
+      "original_bytes": 14100,
+      "web_fast_bytes": 6624,
+      "ratio": 0.47,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_small_broken_b": {
+      "file": "dng_floor_small_broken_b.web.glb",
+      "original_bytes": 14028,
+      "web_fast_bytes": 9384,
+      "ratio": 0.669,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_chaircushioned": {
+      "file": "furn_q_chaircushioned.web.glb",
+      "original_bytes": 13944,
+      "web_fast_bytes": 7492,
+      "ratio": 0.537,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_resource_stone": {
+      "file": "prop_hex_resource_stone.web.glb",
+      "original_bytes": 13780,
+      "web_fast_bytes": 6628,
+      "ratio": 0.481,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_sofa": {
+      "file": "furn_q_sofa.web.glb",
+      "original_bytes": 13604,
+      "web_fast_bytes": 6468,
+      "ratio": 0.475,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_candle_melted": {
+      "file": "dng_candle_melted.web.glb",
+      "original_bytes": 13424,
+      "web_fast_bytes": 9568,
+      "ratio": 0.713,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_candle_thin": {
+      "file": "dng_candle_thin.web.glb",
+      "original_bytes": 13352,
+      "web_fast_bytes": 9488,
+      "ratio": 0.711,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_candle_plain": {
+      "file": "dng_candle_plain.web.glb",
+      "original_bytes": 13348,
+      "web_fast_bytes": 9488,
+      "ratio": 0.711,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_shelf_small": {
+      "file": "dng_shelf_small.web.glb",
+      "original_bytes": 13312,
+      "web_fast_bytes": 9172,
+      "ratio": 0.689,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_chairhandle": {
+      "file": "furn_q_chairhandle.web.glb",
+      "original_bytes": 13184,
+      "web_fast_bytes": 6464,
+      "ratio": 0.49,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_small": {
+      "file": "dng_floor_small.web.glb",
+      "original_bytes": 13148,
+      "web_fast_bytes": 9104,
+      "ratio": 0.692,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "track_bump": {
+      "file": "track_bump.web.glb",
+      "original_bytes": 13144,
+      "web_fast_bytes": 6712,
+      "ratio": 0.511,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_plaza_fountain": {
+      "file": "env_plaza_fountain.web.glb",
+      "original_bytes": 13088,
+      "web_fast_bytes": 8168,
+      "ratio": 0.624,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_deadend": {
+      "file": "street_street_deadend.web.glb",
+      "original_bytes": 12888,
+      "web_fast_bytes": 7044,
+      "ratio": 0.547,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "arch_dungeon_column": {
+      "file": "arch_dungeon_column.web.glb",
+      "original_bytes": 12700,
+      "web_fast_bytes": 8968,
+      "ratio": 0.706,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_vase": {
+      "file": "furn_q_vase.web.glb",
+      "original_bytes": 12620,
+      "web_fast_bytes": 6332,
+      "ratio": 0.502,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_vase2": {
+      "file": "furn_q_vase2.web.glb",
+      "original_bytes": 12616,
+      "web_fast_bytes": 6316,
+      "ratio": 0.501,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_closet": {
+      "file": "furn_q_closet.web.glb",
+      "original_bytes": 12584,
+      "web_fast_bytes": 6804,
+      "ratio": 0.541,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_crate_long_c": {
+      "file": "prop_hex_crate_long_c.web.glb",
+      "original_bytes": 12572,
+      "web_fast_bytes": 5956,
+      "ratio": 0.474,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_stool": {
+      "file": "furn_q_stool.web.glb",
+      "original_bytes": 12564,
+      "web_fast_bytes": 6604,
+      "ratio": 0.526,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_flag_beacon": {
+      "file": "prop_flag_beacon.web.glb",
+      "original_bytes": 12516,
+      "web_fast_bytes": 7932,
+      "ratio": 0.634,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "platform_stone": {
+      "file": "platform_stone.web.glb",
+      "original_bytes": 12496,
+      "web_fast_bytes": 7960,
+      "ratio": 0.637,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_4way_2": {
+      "file": "street_street_4way_2.web.glb",
+      "original_bytes": 12248,
+      "web_fast_bytes": 7200,
+      "ratio": 0.588,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_stool": {
+      "file": "furn_stool.web.glb",
+      "original_bytes": 12156,
+      "web_fast_bytes": 5876,
+      "ratio": 0.483,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_pebble_round_1": {
+      "file": "mega_pebble_round_1.web.glb",
+      "original_bytes": 11904,
+      "web_fast_bytes": 5600,
+      "ratio": 0.47,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_chair": {
+      "file": "furn_q_chair.web.glb",
+      "original_bytes": 11468,
+      "web_fast_bytes": 6016,
+      "ratio": 0.525,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "dng_floor_small_corner": {
+      "file": "dng_floor_small_corner.web.glb",
+      "original_bytes": 11284,
+      "web_fast_bytes": 8568,
+      "ratio": 0.759,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "platform_grass_round": {
+      "file": "platform_grass_round.web.glb",
+      "original_bytes": 11128,
+      "web_fast_bytes": 7460,
+      "ratio": 0.67,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_road_corner": {
+      "file": "env_road_corner.web.glb",
+      "original_bytes": 10992,
+      "web_fast_bytes": 7104,
+      "ratio": 0.646,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "food_crate_empty": {
+      "file": "food_crate_empty.web.glb",
+      "original_bytes": 10872,
+      "web_fast_bytes": 4592,
+      "ratio": 0.422,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_coffeetable2": {
+      "file": "furn_q_coffeetable2.web.glb",
+      "original_bytes": 10756,
+      "web_fast_bytes": 5836,
+      "ratio": 0.543,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_fern_2": {
+      "file": "mega_fern_2.web.glb",
+      "original_bytes": 10656,
+      "web_fast_bytes": 6380,
+      "ratio": 0.599,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_3way_2": {
+      "file": "street_street_3way_2.web.glb",
+      "original_bytes": 10564,
+      "web_fast_bytes": 6848,
+      "ratio": 0.648,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_watertower": {
+      "file": "prop_watertower.web.glb",
+      "original_bytes": 10436,
+      "web_fast_bytes": 4960,
+      "ratio": 0.475,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_bowl_ceramic": {
+      "file": "prop_bowl_ceramic.web.glb",
+      "original_bytes": 10432,
+      "web_fast_bytes": 5480,
+      "ratio": 0.525,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_trash_dumpster": {
+      "file": "prop_trash_dumpster.web.glb",
+      "original_bytes": 10412,
+      "web_fast_bytes": 5136,
+      "ratio": 0.493,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_cloud_small": {
+      "file": "env_hex_cloud_small.web.glb",
+      "original_bytes": 10340,
+      "web_fast_bytes": 5644,
+      "ratio": 0.546,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_firehydrant": {
+      "file": "prop_firehydrant.web.glb",
+      "original_bytes": 10296,
+      "web_fast_bytes": 5080,
+      "ratio": 0.493,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_grass_common_short": {
+      "file": "mega_grass_common_short.web.glb",
+      "original_bytes": 10176,
+      "web_fast_bytes": 4476,
+      "ratio": 0.44,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_mountain_a": {
+      "file": "env_hex_mountain_a.web.glb",
+      "original_bytes": 9848,
+      "web_fast_bytes": 4580,
+      "ratio": 0.465,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_mountain_b": {
+      "file": "env_hex_mountain_b.web.glb",
+      "original_bytes": 9848,
+      "web_fast_bytes": 4584,
+      "ratio": 0.465,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_tree_single_b": {
+      "file": "env_hex_tree_single_b.web.glb",
+      "original_bytes": 9600,
+      "web_fast_bytes": 5020,
+      "ratio": 0.523,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_grass_2": {
+      "file": "space_env_grass_2.web.glb",
+      "original_bytes": 9560,
+      "web_fast_bytes": 5028,
+      "ratio": 0.526,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_pebble_round_2": {
+      "file": "mega_pebble_round_2.web.glb",
+      "original_bytes": 9548,
+      "web_fast_bytes": 4840,
+      "ratio": 0.507,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_streetlight": {
+      "file": "prop_streetlight.web.glb",
+      "original_bytes": 9400,
+      "web_fast_bytes": 5044,
+      "ratio": 0.537,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_grass_tuft": {
+      "file": "env_grass_tuft.web.glb",
+      "original_bytes": 9368,
+      "web_fast_bytes": 7488,
+      "ratio": 0.799,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_grass_meadow": {
+      "file": "env_grass_meadow.web.glb",
+      "original_bytes": 9356,
+      "web_fast_bytes": 7524,
+      "ratio": 0.804,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_target": {
+      "file": "prop_hex_target.web.glb",
+      "original_bytes": 9320,
+      "web_fast_bytes": 4616,
+      "ratio": 0.495,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_crate_a_big": {
+      "file": "prop_hex_crate_a_big.web.glb",
+      "original_bytes": 9204,
+      "web_fast_bytes": 4468,
+      "ratio": 0.485,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_crate_a_small": {
+      "file": "prop_hex_crate_a_small.web.glb",
+      "original_bytes": 9204,
+      "web_fast_bytes": 4472,
+      "ratio": 0.486,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_crate_b_big": {
+      "file": "prop_hex_crate_b_big.web.glb",
+      "original_bytes": 9204,
+      "web_fast_bytes": 4468,
+      "ratio": 0.485,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_crate_b_small": {
+      "file": "prop_hex_crate_b_small.web.glb",
+      "original_bytes": 9204,
+      "web_fast_bytes": 4472,
+      "ratio": 0.486,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_bucket_water": {
+      "file": "prop_hex_bucket_water.web.glb",
+      "original_bytes": 9188,
+      "web_fast_bytes": 4672,
+      "ratio": 0.508,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_bucket_empty": {
+      "file": "prop_hex_bucket_empty.web.glb",
+      "original_bytes": 9184,
+      "web_fast_bytes": 4700,
+      "ratio": 0.512,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_flower_6": {
+      "file": "mega_flower_6.web.glb",
+      "original_bytes": 9136,
+      "web_fast_bytes": 7016,
+      "ratio": 0.768,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_coffeetable": {
+      "file": "furn_q_coffeetable.web.glb",
+      "original_bytes": 9028,
+      "web_fast_bytes": 5480,
+      "ratio": 0.607,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_table": {
+      "file": "furn_q_table.web.glb",
+      "original_bytes": 9008,
+      "web_fast_bytes": 5424,
+      "ratio": 0.602,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "track_straight": {
+      "file": "track_straight.web.glb",
+      "original_bytes": 8720,
+      "web_fast_bytes": 3996,
+      "ratio": 0.458,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_flower_1": {
+      "file": "nat_flower_1.web.glb",
+      "original_bytes": 8448,
+      "web_fast_bytes": 5240,
+      "ratio": 0.62,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "space_env_house_door": {
+      "file": "space_env_house_door.web.glb",
+      "original_bytes": 8296,
+      "web_fast_bytes": 4264,
+      "ratio": 0.514,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_ladder": {
+      "file": "prop_hex_ladder.web.glb",
+      "original_bytes": 8080,
+      "web_fast_bytes": 4024,
+      "ratio": 0.498,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_flower_6_2": {
+      "file": "mega_flower_6_2.web.glb",
+      "original_bytes": 7960,
+      "web_fast_bytes": 6608,
+      "ratio": 0.83,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_lamp2": {
+      "file": "furn_q_lamp2.web.glb",
+      "original_bytes": 7692,
+      "web_fast_bytes": 5344,
+      "ratio": 0.695,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "furn_q_lamp": {
+      "file": "furn_q_lamp.web.glb",
+      "original_bytes": 7688,
+      "web_fast_bytes": 5344,
+      "ratio": 0.695,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_road_straight": {
+      "file": "env_road_straight.web.glb",
+      "original_bytes": 7416,
+      "web_fast_bytes": 6108,
+      "ratio": 0.824,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_pallet": {
+      "file": "prop_hex_pallet.web.glb",
+      "original_bytes": 7220,
+      "web_fast_bytes": 3720,
+      "ratio": 0.515,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "mega_flower_1_single": {
+      "file": "mega_flower_1_single.web.glb",
+      "original_bytes": 7056,
+      "web_fast_bytes": 5984,
+      "ratio": 0.848,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_rock_single_e": {
+      "file": "env_hex_rock_single_e.web.glb",
+      "original_bytes": 6532,
+      "web_fast_bytes": 4044,
+      "ratio": 0.619,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_sign_triangle": {
+      "file": "street_sign_triangle.web.glb",
+      "original_bytes": 6520,
+      "web_fast_bytes": 6092,
+      "ratio": 0.934,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_grass_large": {
+      "file": "nat_grass_large.web.glb",
+      "original_bytes": 6128,
+      "web_fast_bytes": 4380,
+      "ratio": 0.715,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_flower_2_clump": {
+      "file": "nat_flower_2_clump.web.glb",
+      "original_bytes": 6084,
+      "web_fast_bytes": 4356,
+      "ratio": 0.716,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_flower_3_clump": {
+      "file": "nat_flower_3_clump.web.glb",
+      "original_bytes": 6084,
+      "web_fast_bytes": 4356,
+      "ratio": 0.716,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_flower_4_clump": {
+      "file": "nat_flower_4_clump.web.glb",
+      "original_bytes": 6084,
+      "web_fast_bytes": 4356,
+      "ratio": 0.716,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_flower_5_clump": {
+      "file": "nat_flower_5_clump.web.glb",
+      "original_bytes": 6084,
+      "web_fast_bytes": 4356,
+      "ratio": 0.716,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_plaza_pavement": {
+      "file": "env_plaza_pavement.web.glb",
+      "original_bytes": 5616,
+      "web_fast_bytes": 5624,
+      "ratio": 1.001,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_tree_single_a": {
+      "file": "env_hex_tree_single_a.web.glb",
+      "original_bytes": 5560,
+      "web_fast_bytes": 3824,
+      "ratio": 0.688,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_hill_c": {
+      "file": "env_hex_hill_c.web.glb",
+      "original_bytes": 5520,
+      "web_fast_bytes": 3900,
+      "ratio": 0.707,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_hill_b": {
+      "file": "env_hex_hill_b.web.glb",
+      "original_bytes": 5488,
+      "web_fast_bytes": 3908,
+      "ratio": 0.712,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_sack": {
+      "file": "prop_hex_sack.web.glb",
+      "original_bytes": 5444,
+      "web_fast_bytes": 3968,
+      "ratio": 0.729,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_hill_a": {
+      "file": "env_hex_hill_a.web.glb",
+      "original_bytes": 5428,
+      "web_fast_bytes": 3896,
+      "ratio": 0.718,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_park_bench": {
+      "file": "prop_park_bench.web.glb",
+      "original_bytes": 5012,
+      "web_fast_bytes": 3412,
+      "ratio": 0.681,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_crate_long_empty": {
+      "file": "prop_hex_crate_long_empty.web.glb",
+      "original_bytes": 4884,
+      "web_fast_bytes": 3412,
+      "ratio": 0.699,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_flag_yellow": {
+      "file": "prop_hex_flag_yellow.web.glb",
+      "original_bytes": 4676,
+      "web_fast_bytes": 3552,
+      "ratio": 0.76,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_flag_blue": {
+      "file": "prop_hex_flag_blue.web.glb",
+      "original_bytes": 4672,
+      "web_fast_bytes": 3544,
+      "ratio": 0.759,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_flag_green": {
+      "file": "prop_hex_flag_green.web.glb",
+      "original_bytes": 4672,
+      "web_fast_bytes": 3548,
+      "ratio": 0.759,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_hex_flag_red": {
+      "file": "prop_hex_flag_red.web.glb",
+      "original_bytes": 4668,
+      "web_fast_bytes": 3540,
+      "ratio": 0.758,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_city_box_a": {
+      "file": "prop_city_box_a.web.glb",
+      "original_bytes": 4448,
+      "web_fast_bytes": 3300,
+      "ratio": 0.742,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_rock_single_c": {
+      "file": "env_hex_rock_single_c.web.glb",
+      "original_bytes": 4416,
+      "web_fast_bytes": 3500,
+      "ratio": 0.793,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_cuttingboard": {
+      "file": "prop_cuttingboard.web.glb",
+      "original_bytes": 4316,
+      "web_fast_bytes": 3364,
+      "ratio": 0.779,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_tree_single_b_cut": {
+      "file": "env_hex_tree_single_b_cut.web.glb",
+      "original_bytes": 4024,
+      "web_fast_bytes": 3300,
+      "ratio": 0.82,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_rock_single_b": {
+      "file": "env_hex_rock_single_b.web.glb",
+      "original_bytes": 3852,
+      "web_fast_bytes": 3372,
+      "ratio": 0.875,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_empty_water": {
+      "file": "street_street_empty_water.web.glb",
+      "original_bytes": 3772,
+      "web_fast_bytes": 3400,
+      "ratio": 0.901,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_rock_single_d": {
+      "file": "env_hex_rock_single_d.web.glb",
+      "original_bytes": 3572,
+      "web_fast_bytes": 3300,
+      "ratio": 0.924,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "prop_city_box_b": {
+      "file": "prop_city_box_b.web.glb",
+      "original_bytes": 3556,
+      "web_fast_bytes": 3196,
+      "ratio": 0.899,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_rock_single_a": {
+      "file": "env_hex_rock_single_a.web.glb",
+      "original_bytes": 3452,
+      "web_fast_bytes": 3212,
+      "ratio": 0.93,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "env_hex_tree_single_a_cut": {
+      "file": "env_hex_tree_single_a_cut.web.glb",
+      "original_bytes": 3288,
+      "web_fast_bytes": 3180,
+      "ratio": 0.967,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "nat_flower_2": {
+      "file": "nat_flower_2.web.glb",
+      "original_bytes": 3248,
+      "web_fast_bytes": 3416,
+      "ratio": 1.052,
+      "meshopt": true,
+      "omi_physics_preserved": true
+    },
+    "street_street_empty": {
+      "file": "street_street_empty.web.glb",
+      "original_bytes": 2644,
+      "web_fast_bytes": 3032,
+      "ratio": 1.147,
+      "meshopt": true,
+      "omi_physics_preserved": true
     }
   }
 }
