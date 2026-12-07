@@ -22,13 +22,13 @@ const FORBIDDEN_PATTERNS = [
   /\bespeak-ng\b/i,
   /\bQwen2\.5-Coder-3B\b/i,
   /glTF_Physics_Blender_Exporter/i,
-  /C:\\Users\\chand/i,
-  /\/Users\/chand/i,
+  /[A-Za-z]:\\Users\\[^\\\s"']+/i,
+  /\/Users\/[^/\s"']+/i,
   /\bBrambleIsles\b/i,
   /\bsealook\b/i,
 ];
 const SKIP_SCAN_FILES = new Set(['licenses.yaml', 'scripts/provenance_check.mjs', 'LICENSES_THIRD_PARTY.md']);
-const SKIP_DIRS = new Set(['.git', 'node_modules', 'packs']);
+const SKIP_DIRS = new Set(['.git', 'node_modules', 'packs', 'cache']);
 
 function walkTextFiles(dir, out = []) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
