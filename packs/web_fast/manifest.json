@@ -1,0 +1,347 @@
+{
+  "schema": "wishsmith.pantry_web_fast/1",
+  "updated_ts": "2026-12-07T15:44:32.910Z",
+  "built_count": 48,
+  "skipped_count": 0,
+  "total_original_bytes": 46363516,
+  "total_web_fast_bytes": 31405908,
+  "overall_ratio": 0.677,
+  "assets": {
+    "char_skeleton_warrior": {
+      "file": "packs/web_fast/char_skeleton_warrior.web.glb",
+      "original_bytes": 4042632,
+      "web_fast_bytes": 3316700,
+      "ratio": 0.82,
+      "meshopt": true
+    },
+    "char_skeleton_rogue": {
+      "file": "packs/web_fast/char_skeleton_rogue.web.glb",
+      "original_bytes": 4041164,
+      "web_fast_bytes": 3312736,
+      "ratio": 0.82,
+      "meshopt": true
+    },
+    "char_skeleton_minion": {
+      "file": "packs/web_fast/char_skeleton_minion.web.glb",
+      "original_bytes": 4014816,
+      "web_fast_bytes": 3303804,
+      "ratio": 0.823,
+      "meshopt": true
+    },
+    "char_skeleton_mage": {
+      "file": "packs/web_fast/char_skeleton_mage.web.glb",
+      "original_bytes": 4002296,
+      "web_fast_bytes": 3297444,
+      "ratio": 0.824,
+      "meshopt": true
+    },
+    "char_knight": {
+      "file": "packs/web_fast/char_knight.web.glb",
+      "original_bytes": 2960544,
+      "web_fast_bytes": 2495436,
+      "ratio": 0.843,
+      "meshopt": true
+    },
+    "char_barbarian": {
+      "file": "packs/web_fast/char_barbarian.web.glb",
+      "original_bytes": 2946060,
+      "web_fast_bytes": 2487292,
+      "ratio": 0.844,
+      "meshopt": true
+    },
+    "char_rogue": {
+      "file": "packs/web_fast/char_rogue.web.glb",
+      "original_bytes": 2945264,
+      "web_fast_bytes": 2486440,
+      "ratio": 0.844,
+      "meshopt": true
+    },
+    "char_mage": {
+      "file": "packs/web_fast/char_mage.web.glb",
+      "original_bytes": 2942920,
+      "web_fast_bytes": 2486836,
+      "ratio": 0.845,
+      "meshopt": true
+    },
+    "char_rogue_hooded": {
+      "file": "packs/web_fast/char_rogue_hooded.web.glb",
+      "original_bytes": 2940092,
+      "web_fast_bytes": 2486024,
+      "ratio": 0.846,
+      "meshopt": true
+    },
+    "anim_party_treasure_chest": {
+      "file": "packs/web_fast/anim_party_treasure_chest.web.glb",
+      "original_bytes": 524268,
+      "web_fast_bytes": 145292,
+      "ratio": 0.277,
+      "meshopt": true
+    },
+    "anim_hero_adventurer": {
+      "file": "packs/web_fast/anim_hero_adventurer.web.glb",
+      "original_bytes": 499836,
+      "web_fast_bytes": 175296,
+      "ratio": 0.351,
+      "meshopt": true
+    },
+    "anim_hero_racer": {
+      "file": "packs/web_fast/anim_hero_racer.web.glb",
+      "original_bytes": 499440,
+      "web_fast_bytes": 169596,
+      "ratio": 0.34,
+      "meshopt": true
+    },
+    "anim_hero_wizard": {
+      "file": "packs/web_fast/anim_hero_wizard.web.glb",
+      "original_bytes": 495684,
+      "web_fast_bytes": 171356,
+      "ratio": 0.346,
+      "meshopt": true
+    },
+    "anim_hero_knight": {
+      "file": "packs/web_fast/anim_hero_knight.web.glb",
+      "original_bytes": 494760,
+      "web_fast_bytes": 170244,
+      "ratio": 0.344,
+      "meshopt": true
+    },
+    "anim_hero_gardener": {
+      "file": "packs/web_fast/anim_hero_gardener.web.glb",
+      "original_bytes": 492176,
+      "web_fast_bytes": 167628,
+      "ratio": 0.341,
+      "meshopt": true
+    },
+    "anim_hero_chef": {
+      "file": "packs/web_fast/anim_hero_chef.web.glb",
+      "original_bytes": 491064,
+      "web_fast_bytes": 162132,
+      "ratio": 0.33,
+      "meshopt": true
+    },
+    "anim_dairy_cow": {
+      "file": "packs/web_fast/anim_dairy_cow.web.glb",
+      "original_bytes": 484324,
+      "web_fast_bytes": 161724,
+      "ratio": 0.334,
+      "meshopt": true
+    },
+    "anim_earthworm_buddy": {
+      "file": "packs/web_fast/anim_earthworm_buddy.web.glb",
+      "original_bytes": 483200,
+      "web_fast_bytes": 165844,
+      "ratio": 0.343,
+      "meshopt": true
+    },
+    "anim_friendly_spider": {
+      "file": "packs/web_fast/anim_friendly_spider.web.glb",
+      "original_bytes": 483048,
+      "web_fast_bytes": 160296,
+      "ratio": 0.332,
+      "meshopt": true
+    },
+    "anim_baby_trex": {
+      "file": "packs/web_fast/anim_baby_trex.web.glb",
+      "original_bytes": 481832,
+      "web_fast_bytes": 159296,
+      "ratio": 0.331,
+      "meshopt": true
+    },
+    "anim_red_panda": {
+      "file": "packs/web_fast/anim_red_panda.web.glb",
+      "original_bytes": 478864,
+      "web_fast_bytes": 153208,
+      "ratio": 0.32,
+      "meshopt": true
+    },
+    "anim_penguin_waddle": {
+      "file": "packs/web_fast/anim_penguin_waddle.web.glb",
+      "original_bytes": 475940,
+      "web_fast_bytes": 148992,
+      "ratio": 0.313,
+      "meshopt": true
+    },
+    "anim_cozy_lantern_sway": {
+      "file": "packs/web_fast/anim_cozy_lantern_sway.web.glb",
+      "original_bytes": 472256,
+      "web_fast_bytes": 138644,
+      "ratio": 0.294,
+      "meshopt": true
+    },
+    "anim_koala_cute": {
+      "file": "packs/web_fast/anim_koala_cute.web.glb",
+      "original_bytes": 468808,
+      "web_fast_bytes": 149052,
+      "ratio": 0.318,
+      "meshopt": true
+    },
+    "anim_plat_warp_pipe_tube": {
+      "file": "packs/web_fast/anim_plat_warp_pipe_tube.web.glb",
+      "original_bytes": 466032,
+      "web_fast_bytes": 137536,
+      "ratio": 0.295,
+      "meshopt": true
+    },
+    "anim_party_prize_wheel_spin": {
+      "file": "packs/web_fast/anim_party_prize_wheel_spin.web.glb",
+      "original_bytes": 463156,
+      "web_fast_bytes": 135248,
+      "ratio": 0.292,
+      "meshopt": true
+    },
+    "anim_rain_frog": {
+      "file": "packs/web_fast/anim_rain_frog.web.glb",
+      "original_bytes": 463016,
+      "web_fast_bytes": 154164,
+      "ratio": 0.333,
+      "meshopt": true
+    },
+    "anim_plat_spring_bounce": {
+      "file": "packs/web_fast/anim_plat_spring_bounce.web.glb",
+      "original_bytes": 459300,
+      "web_fast_bytes": 139392,
+      "ratio": 0.303,
+      "meshopt": true
+    },
+    "anim_golf_windmill_spin": {
+      "file": "packs/web_fast/anim_golf_windmill_spin.web.glb",
+      "original_bytes": 453252,
+      "web_fast_bytes": 134732,
+      "ratio": 0.297,
+      "meshopt": true
+    },
+    "animal_zebra": {
+      "file": "packs/web_fast/animal_zebra.web.glb",
+      "original_bytes": 442744,
+      "web_fast_bytes": 257952,
+      "ratio": 0.583,
+      "meshopt": true
+    },
+    "animal_cow": {
+      "file": "packs/web_fast/animal_cow.web.glb",
+      "original_bytes": 401784,
+      "web_fast_bytes": 258376,
+      "ratio": 0.643,
+      "meshopt": true
+    },
+    "animal_horse": {
+      "file": "packs/web_fast/animal_horse.web.glb",
+      "original_bytes": 365952,
+      "web_fast_bytes": 241112,
+      "ratio": 0.659,
+      "meshopt": true
+    },
+    "animal_llama": {
+      "file": "packs/web_fast/animal_llama.web.glb",
+      "original_bytes": 176288,
+      "web_fast_bytes": 96628,
+      "ratio": 0.548,
+      "meshopt": true
+    },
+    "animal_sheep": {
+      "file": "packs/web_fast/animal_sheep.web.glb",
+      "original_bytes": 168920,
+      "web_fast_bytes": 94288,
+      "ratio": 0.558,
+      "meshopt": true
+    },
+    "animal_pig": {
+      "file": "packs/web_fast/animal_pig.web.glb",
+      "original_bytes": 168732,
+      "web_fast_bytes": 95120,
+      "ratio": 0.564,
+      "meshopt": true
+    },
+    "animal_pug": {
+      "file": "packs/web_fast/animal_pug.web.glb",
+      "original_bytes": 164464,
+      "web_fast_bytes": 96540,
+      "ratio": 0.587,
+      "meshopt": true
+    },
+    "char_explorer": {
+      "file": "packs/web_fast/char_explorer.web.glb",
+      "original_bytes": 58860,
+      "web_fast_bytes": 38768,
+      "ratio": 0.659,
+      "meshopt": true
+    },
+    "prop_cozy_mansion": {
+      "file": "packs/web_fast/prop_cozy_mansion.web.glb",
+      "original_bytes": 415776,
+      "web_fast_bytes": 146584,
+      "ratio": 0.353,
+      "meshopt": true
+    },
+    "animal_hedgehog": {
+      "file": "packs/web_fast/animal_hedgehog.web.glb",
+      "original_bytes": 363536,
+      "web_fast_bytes": 136640,
+      "ratio": 0.376,
+      "meshopt": true
+    },
+    "animal_octopus": {
+      "file": "packs/web_fast/animal_octopus.web.glb",
+      "original_bytes": 355620,
+      "web_fast_bytes": 134088,
+      "ratio": 0.377,
+      "meshopt": true
+    },
+    "party_cannon_confetti": {
+      "file": "packs/web_fast/party_cannon_confetti.web.glb",
+      "original_bytes": 355492,
+      "web_fast_bytes": 135196,
+      "ratio": 0.38,
+      "meshopt": true
+    },
+    "animal_spider": {
+      "file": "packs/web_fast/animal_spider.web.glb",
+      "original_bytes": 355280,
+      "web_fast_bytes": 134472,
+      "ratio": 0.378,
+      "meshopt": true
+    },
+    "animal_chicken": {
+      "file": "packs/web_fast/animal_chicken.web.glb",
+      "original_bytes": 353340,
+      "web_fast_bytes": 130060,
+      "ratio": 0.368,
+      "meshopt": true
+    },
+    "animal_dragon_baby": {
+      "file": "packs/web_fast/animal_dragon_baby.web.glb",
+      "original_bytes": 352600,
+      "web_fast_bytes": 131052,
+      "ratio": 0.372,
+      "meshopt": true
+    },
+    "animal_axolotl": {
+      "file": "packs/web_fast/animal_axolotl.web.glb",
+      "original_bytes": 349836,
+      "web_fast_bytes": 126536,
+      "ratio": 0.362,
+      "meshopt": true
+    },
+    "prop_golf_windmill": {
+      "file": "packs/web_fast/prop_golf_windmill.web.glb",
+      "original_bytes": 349528,
+      "web_fast_bytes": 130576,
+      "ratio": 0.374,
+      "meshopt": true
+    },
+    "animal_deer": {
+      "file": "packs/web_fast/animal_deer.web.glb",
+      "original_bytes": 349460,
+      "web_fast_bytes": 123352,
+      "ratio": 0.353,
+      "meshopt": true
+    },
+    "animal_cow_pbr": {
+      "file": "packs/web_fast/animal_cow_pbr.web.glb",
+      "original_bytes": 349260,
+      "web_fast_bytes": 126184,
+      "ratio": 0.361,
+      "meshopt": true
+    }
+  }
+}

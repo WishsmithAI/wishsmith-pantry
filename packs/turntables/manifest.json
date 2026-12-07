@@ -1,0 +1,63 @@
+{
+  "schema": "wishsmith.pantry_turntables/1",
+  "codec": "av1_nvenc",
+  "count": 8,
+  "items": [
+    {
+      "id": "animal_cow",
+      "webp": "packs/turntables/animal_cow.webp",
+      "webp_bytes": 1238,
+      "av1_mp4": "packs/turntables/animal_cow_av1.mp4",
+      "av1_bytes": 29124
+    },
+    {
+      "id": "animal_horse",
+      "webp": "packs/turntables/animal_horse.webp",
+      "webp_bytes": 1042,
+      "av1_mp4": "packs/turntables/animal_horse_av1.mp4",
+      "av1_bytes": 19378
+    },
+    {
+      "id": "animal_llama",
+      "webp": "packs/turntables/animal_llama.webp",
+      "webp_bytes": 1548,
+      "av1_mp4": "packs/turntables/animal_llama_av1.mp4",
+      "av1_bytes": 24001
+    },
+    {
+      "id": "animal_pig",
+      "webp": "packs/turntables/animal_pig.webp",
+      "webp_bytes": 1340,
+      "av1_mp4": "packs/turntables/animal_pig_av1.mp4",
+      "av1_bytes": 23939
+    },
+    {
+      "id": "animal_pug",
+      "webp": "packs/turntables/animal_pug.webp",
+      "webp_bytes": 2402,
+      "av1_mp4": "packs/turntables/animal_pug_av1.mp4",
+      "av1_bytes": 27118
+    },
+    {
+      "id": "animal_sheep",
+      "webp": "packs/turntables/animal_sheep.webp",
+      "webp_bytes": 1444,
+      "av1_mp4": "packs/turntables/animal_sheep_av1.mp4",
+      "av1_bytes": 25736
+    },
+    {
+      "id": "animal_zebra",
+      "webp": "packs/turntables/animal_zebra.webp",
+      "webp_bytes": 2388,
+      "av1_mp4": "packs/turntables/animal_zebra_av1.mp4",
+      "av1_bytes": 38647
+    },
+    {
+      "id": "char_barbarian",
+      "webp": "packs/turntables/char_barbarian.webp",
+      "webp_bytes": 4258,
+      "av1_mp4": "packs/turntables/char_barbarian_av1.mp4",
+      "av1_bytes": 32202
+    }
+  ]
+}
