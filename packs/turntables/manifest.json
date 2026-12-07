@@ -1,266 +1,4509 @@
 {
-  "schema": "wishsmith.pantry_turntables/1",
+  "schema": "wishsmith.pantry_turntables/2",
   "codec": "av1_nvenc",
-  "count": 37,
+  "all_assets": true,
+  "count": 643,
   "items": [
     {
       "id": "animal_cow",
-      "webp": "packs/turntables/animal_cow.webp",
+      "webp": "animal_cow.webp",
       "webp_bytes": 1238,
-      "av1_mp4": "packs/turntables/animal_cow_av1.mp4",
+      "av1_mp4": "animal_cow_av1.mp4",
       "av1_bytes": 29124
     },
     {
       "id": "animal_horse",
-      "webp": "packs/turntables/animal_horse.webp",
+      "webp": "animal_horse.webp",
       "webp_bytes": 1042,
-      "av1_mp4": "packs/turntables/animal_horse_av1.mp4",
+      "av1_mp4": "animal_horse_av1.mp4",
       "av1_bytes": 19378
     },
     {
       "id": "animal_llama",
-      "webp": "packs/turntables/animal_llama.webp",
+      "webp": "animal_llama.webp",
       "webp_bytes": 1548,
-      "av1_mp4": "packs/turntables/animal_llama_av1.mp4",
+      "av1_mp4": "animal_llama_av1.mp4",
       "av1_bytes": 24001
     },
     {
       "id": "animal_pig",
-      "webp": "packs/turntables/animal_pig.webp",
+      "webp": "animal_pig.webp",
       "webp_bytes": 1340,
-      "av1_mp4": "packs/turntables/animal_pig_av1.mp4",
+      "av1_mp4": "animal_pig_av1.mp4",
       "av1_bytes": 23939
     },
     {
       "id": "animal_pug",
-      "webp": "packs/turntables/animal_pug.webp",
+      "webp": "animal_pug.webp",
       "webp_bytes": 2402,
-      "av1_mp4": "packs/turntables/animal_pug_av1.mp4",
+      "av1_mp4": "animal_pug_av1.mp4",
       "av1_bytes": 27118
     },
     {
       "id": "animal_sheep",
-      "webp": "packs/turntables/animal_sheep.webp",
+      "webp": "animal_sheep.webp",
       "webp_bytes": 1444,
-      "av1_mp4": "packs/turntables/animal_sheep_av1.mp4",
+      "av1_mp4": "animal_sheep_av1.mp4",
       "av1_bytes": 25736
     },
     {
       "id": "animal_zebra",
-      "webp": "packs/turntables/animal_zebra.webp",
+      "webp": "animal_zebra.webp",
       "webp_bytes": 2388,
-      "av1_mp4": "packs/turntables/animal_zebra_av1.mp4",
+      "av1_mp4": "animal_zebra_av1.mp4",
       "av1_bytes": 38647
     },
     {
       "id": "char_barbarian",
-      "webp": "packs/turntables/char_barbarian.webp",
+      "webp": "char_barbarian.webp",
       "webp_bytes": 4258,
-      "av1_mp4": "packs/turntables/char_barbarian_av1.mp4",
+      "av1_mp4": "char_barbarian_av1.mp4",
       "av1_bytes": 32202
     },
     {
       "id": "char_knight",
-      "webp": "packs/turntables/char_knight.webp",
+      "webp": "char_knight.webp",
       "webp_bytes": 4038,
-      "av1_mp4": "packs/turntables/char_knight_av1.mp4",
+      "av1_mp4": "char_knight_av1.mp4",
       "av1_bytes": 35771
     },
     {
       "id": "char_mage",
-      "webp": "packs/turntables/char_mage.webp",
+      "webp": "char_mage.webp",
       "webp_bytes": 4460,
-      "av1_mp4": "packs/turntables/char_mage_av1.mp4",
+      "av1_mp4": "char_mage_av1.mp4",
       "av1_bytes": 31147
     },
     {
       "id": "char_rogue",
-      "webp": "packs/turntables/char_rogue.webp",
+      "webp": "char_rogue.webp",
       "webp_bytes": 3562,
-      "av1_mp4": "packs/turntables/char_rogue_av1.mp4",
+      "av1_mp4": "char_rogue_av1.mp4",
       "av1_bytes": 28010
     },
     {
       "id": "char_rogue_hooded",
-      "webp": "packs/turntables/char_rogue_hooded.webp",
+      "webp": "char_rogue_hooded.webp",
       "webp_bytes": 3602,
-      "av1_mp4": "packs/turntables/char_rogue_hooded_av1.mp4",
+      "av1_mp4": "char_rogue_hooded_av1.mp4",
       "av1_bytes": 28363
     },
     {
       "id": "char_explorer",
-      "webp": "packs/turntables/char_explorer.webp",
+      "webp": "char_explorer.webp",
       "webp_bytes": 2056,
-      "av1_mp4": "packs/turntables/char_explorer_av1.mp4",
+      "av1_mp4": "char_explorer_av1.mp4",
       "av1_bytes": 20521
     },
     {
       "id": "char_skeleton_mage",
-      "webp": "packs/turntables/char_skeleton_mage.webp",
+      "webp": "char_skeleton_mage.webp",
       "webp_bytes": 4840,
-      "av1_mp4": "packs/turntables/char_skeleton_mage_av1.mp4",
+      "av1_mp4": "char_skeleton_mage_av1.mp4",
       "av1_bytes": 34044
     },
     {
       "id": "char_skeleton_minion",
-      "webp": "packs/turntables/char_skeleton_minion.webp",
+      "webp": "char_skeleton_minion.webp",
       "webp_bytes": 7118,
-      "av1_mp4": "packs/turntables/char_skeleton_minion_av1.mp4",
+      "av1_mp4": "char_skeleton_minion_av1.mp4",
       "av1_bytes": 45390
     },
     {
       "id": "char_skeleton_rogue",
-      "webp": "packs/turntables/char_skeleton_rogue.webp",
+      "webp": "char_skeleton_rogue.webp",
       "webp_bytes": 4900,
-      "av1_mp4": "packs/turntables/char_skeleton_rogue_av1.mp4",
+      "av1_mp4": "char_skeleton_rogue_av1.mp4",
       "av1_bytes": 27826
     },
     {
       "id": "char_skeleton_warrior",
-      "webp": "packs/turntables/char_skeleton_warrior.webp",
+      "webp": "char_skeleton_warrior.webp",
       "webp_bytes": 6136,
-      "av1_mp4": "packs/turntables/char_skeleton_warrior_av1.mp4",
+      "av1_mp4": "char_skeleton_warrior_av1.mp4",
       "av1_bytes": 39160
     },
     {
       "id": "anim_koala_cute",
-      "webp": "packs/turntables/anim_koala_cute.webp",
+      "webp": "anim_koala_cute.webp",
       "webp_bytes": 4222,
-      "av1_mp4": "packs/turntables/anim_koala_cute_av1.mp4",
+      "av1_mp4": "anim_koala_cute_av1.mp4",
       "av1_bytes": 29722
     },
     {
       "id": "anim_dairy_cow",
-      "webp": "packs/turntables/anim_dairy_cow.webp",
+      "webp": "anim_dairy_cow.webp",
       "webp_bytes": 4378,
-      "av1_mp4": "packs/turntables/anim_dairy_cow_av1.mp4",
+      "av1_mp4": "anim_dairy_cow_av1.mp4",
       "av1_bytes": 32465
     },
     {
       "id": "anim_rain_frog",
-      "webp": "packs/turntables/anim_rain_frog.webp",
+      "webp": "anim_rain_frog.webp",
       "webp_bytes": 5264,
-      "av1_mp4": "packs/turntables/anim_rain_frog_av1.mp4",
+      "av1_mp4": "anim_rain_frog_av1.mp4",
       "av1_bytes": 30790
     },
     {
       "id": "anim_friendly_spider",
-      "webp": "packs/turntables/anim_friendly_spider.webp",
+      "webp": "anim_friendly_spider.webp",
       "webp_bytes": 4840,
-      "av1_mp4": "packs/turntables/anim_friendly_spider_av1.mp4",
+      "av1_mp4": "anim_friendly_spider_av1.mp4",
       "av1_bytes": 28737
     },
     {
       "id": "anim_red_panda",
-      "webp": "packs/turntables/anim_red_panda.webp",
+      "webp": "anim_red_panda.webp",
       "webp_bytes": 4100,
-      "av1_mp4": "packs/turntables/anim_red_panda_av1.mp4",
+      "av1_mp4": "anim_red_panda_av1.mp4",
       "av1_bytes": 26584
     },
     {
       "id": "anim_baby_trex",
-      "webp": "packs/turntables/anim_baby_trex.webp",
+      "webp": "anim_baby_trex.webp",
       "webp_bytes": 4572,
-      "av1_mp4": "packs/turntables/anim_baby_trex_av1.mp4",
+      "av1_mp4": "anim_baby_trex_av1.mp4",
       "av1_bytes": 32670
     },
     {
       "id": "anim_penguin_waddle",
-      "webp": "packs/turntables/anim_penguin_waddle.webp",
+      "webp": "anim_penguin_waddle.webp",
       "webp_bytes": 3676,
-      "av1_mp4": "packs/turntables/anim_penguin_waddle_av1.mp4",
+      "av1_mp4": "anim_penguin_waddle_av1.mp4",
       "av1_bytes": 26597
     },
     {
       "id": "anim_earthworm_buddy",
-      "webp": "packs/turntables/anim_earthworm_buddy.webp",
+      "webp": "anim_earthworm_buddy.webp",
       "webp_bytes": 6038,
-      "av1_mp4": "packs/turntables/anim_earthworm_buddy_av1.mp4",
+      "av1_mp4": "anim_earthworm_buddy_av1.mp4",
       "av1_bytes": 35280
     },
     {
       "id": "anim_hero_adventurer",
-      "webp": "packs/turntables/anim_hero_adventurer.webp",
+      "webp": "anim_hero_adventurer.webp",
       "webp_bytes": 3980,
-      "av1_mp4": "packs/turntables/anim_hero_adventurer_av1.mp4",
+      "av1_mp4": "anim_hero_adventurer_av1.mp4",
       "av1_bytes": 30623
     },
     {
       "id": "anim_hero_knight",
-      "webp": "packs/turntables/anim_hero_knight.webp",
+      "webp": "anim_hero_knight.webp",
       "webp_bytes": 3516,
-      "av1_mp4": "packs/turntables/anim_hero_knight_av1.mp4",
+      "av1_mp4": "anim_hero_knight_av1.mp4",
       "av1_bytes": 28292
     },
     {
       "id": "anim_hero_wizard",
-      "webp": "packs/turntables/anim_hero_wizard.webp",
+      "webp": "anim_hero_wizard.webp",
       "webp_bytes": 3830,
-      "av1_mp4": "packs/turntables/anim_hero_wizard_av1.mp4",
+      "av1_mp4": "anim_hero_wizard_av1.mp4",
       "av1_bytes": 27842
     },
     {
       "id": "anim_hero_racer",
-      "webp": "packs/turntables/anim_hero_racer.webp",
+      "webp": "anim_hero_racer.webp",
       "webp_bytes": 3076,
-      "av1_mp4": "packs/turntables/anim_hero_racer_av1.mp4",
+      "av1_mp4": "anim_hero_racer_av1.mp4",
       "av1_bytes": 27269
     },
     {
       "id": "anim_hero_gardener",
-      "webp": "packs/turntables/anim_hero_gardener.webp",
+      "webp": "anim_hero_gardener.webp",
       "webp_bytes": 3566,
-      "av1_mp4": "packs/turntables/anim_hero_gardener_av1.mp4",
+      "av1_mp4": "anim_hero_gardener_av1.mp4",
       "av1_bytes": 30477
     },
     {
       "id": "anim_hero_chef",
-      "webp": "packs/turntables/anim_hero_chef.webp",
+      "webp": "anim_hero_chef.webp",
       "webp_bytes": 2956,
-      "av1_mp4": "packs/turntables/anim_hero_chef_av1.mp4",
+      "av1_mp4": "anim_hero_chef_av1.mp4",
       "av1_bytes": 28400
     },
     {
       "id": "anim_golf_windmill_spin",
-      "webp": "packs/turntables/anim_golf_windmill_spin.webp",
+      "webp": "anim_golf_windmill_spin.webp",
       "webp_bytes": 4434,
-      "av1_mp4": "packs/turntables/anim_golf_windmill_spin_av1.mp4",
+      "av1_mp4": "anim_golf_windmill_spin_av1.mp4",
       "av1_bytes": 32528
     },
     {
       "id": "anim_plat_warp_pipe_tube",
-      "webp": "packs/turntables/anim_plat_warp_pipe_tube.webp",
+      "webp": "anim_plat_warp_pipe_tube.webp",
       "webp_bytes": 4224,
-      "av1_mp4": "packs/turntables/anim_plat_warp_pipe_tube_av1.mp4",
+      "av1_mp4": "anim_plat_warp_pipe_tube_av1.mp4",
       "av1_bytes": 29230
     },
     {
       "id": "anim_plat_spring_bounce",
-      "webp": "packs/turntables/anim_plat_spring_bounce.webp",
+      "webp": "anim_plat_spring_bounce.webp",
       "webp_bytes": 4350,
-      "av1_mp4": "packs/turntables/anim_plat_spring_bounce_av1.mp4",
+      "av1_mp4": "anim_plat_spring_bounce_av1.mp4",
       "av1_bytes": 31674
     },
     {
       "id": "anim_party_treasure_chest",
-      "webp": "packs/turntables/anim_party_treasure_chest.webp",
+      "webp": "anim_party_treasure_chest.webp",
       "webp_bytes": 4854,
-      "av1_mp4": "packs/turntables/anim_party_treasure_chest_av1.mp4",
+      "av1_mp4": "anim_party_treasure_chest_av1.mp4",
       "av1_bytes": 32197
     },
     {
       "id": "anim_party_prize_wheel_spin",
-      "webp": "packs/turntables/anim_party_prize_wheel_spin.webp",
+      "webp": "anim_party_prize_wheel_spin.webp",
       "webp_bytes": 4294,
-      "av1_mp4": "packs/turntables/anim_party_prize_wheel_spin_av1.mp4",
+      "av1_mp4": "anim_party_prize_wheel_spin_av1.mp4",
       "av1_bytes": 26624
     },
     {
       "id": "anim_cozy_lantern_sway",
-      "webp": "packs/turntables/anim_cozy_lantern_sway.webp",
+      "webp": "anim_cozy_lantern_sway.webp",
       "webp_bytes": 3822,
-      "av1_mp4": "packs/turntables/anim_cozy_lantern_sway_av1.mp4",
+      "av1_mp4": "anim_cozy_lantern_sway_av1.mp4",
       "av1_bytes": 28484
+    },
+    {
+      "id": "vehicle_kart_red",
+      "webp": "vehicle_kart_red.webp",
+      "webp_bytes": 1520,
+      "av1_mp4": "vehicle_kart_red_av1.mp4",
+      "av1_bytes": 32682
+    },
+    {
+      "id": "vehicle_kart_green",
+      "webp": "vehicle_kart_green.webp",
+      "webp_bytes": 1864,
+      "av1_mp4": "vehicle_kart_green_av1.mp4",
+      "av1_bytes": 34471
+    },
+    {
+      "id": "vehicle_kart_yellow",
+      "webp": "vehicle_kart_yellow.webp",
+      "webp_bytes": 1850,
+      "av1_mp4": "vehicle_kart_yellow_av1.mp4",
+      "av1_bytes": 34612
+    },
+    {
+      "id": "vehicle_kart_purple",
+      "webp": "vehicle_kart_purple.webp",
+      "webp_bytes": 1462,
+      "av1_mp4": "vehicle_kart_purple_av1.mp4",
+      "av1_bytes": 30182
+    },
+    {
+      "id": "vehicle_motorcycle",
+      "webp": "vehicle_motorcycle.webp",
+      "webp_bytes": 1402,
+      "av1_mp4": "vehicle_motorcycle_av1.mp4",
+      "av1_bytes": 32771
+    },
+    {
+      "id": "track_finish",
+      "webp": "track_finish.webp",
+      "webp_bytes": 2408,
+      "av1_mp4": "track_finish_av1.mp4",
+      "av1_bytes": 25984
+    },
+    {
+      "id": "track_straight",
+      "webp": "track_straight.webp",
+      "webp_bytes": 1062,
+      "av1_mp4": "track_straight_av1.mp4",
+      "av1_bytes": 21303
+    },
+    {
+      "id": "track_corner",
+      "webp": "track_corner.webp",
+      "webp_bytes": 2658,
+      "av1_mp4": "track_corner_av1.mp4",
+      "av1_bytes": 31254
+    },
+    {
+      "id": "track_bump",
+      "webp": "track_bump.webp",
+      "webp_bytes": 1390,
+      "av1_mp4": "track_bump_av1.mp4",
+      "av1_bytes": 3237
+    },
+    {
+      "id": "env_racing_forest",
+      "webp": "env_racing_forest.webp",
+      "webp_bytes": 3634,
+      "av1_mp4": "env_racing_forest_av1.mp4",
+      "av1_bytes": 35523
+    },
+    {
+      "id": "prop_racing_tents",
+      "webp": "prop_racing_tents.webp",
+      "webp_bytes": 2912,
+      "av1_mp4": "prop_racing_tents_av1.mp4",
+      "av1_bytes": 36161
+    },
+    {
+      "id": "arch_cottage_a",
+      "webp": "arch_cottage_a.webp",
+      "webp_bytes": 2906,
+      "av1_mp4": "arch_cottage_a_av1.mp4",
+      "av1_bytes": 26517
+    },
+    {
+      "id": "arch_cottage_b",
+      "webp": "arch_cottage_b.webp",
+      "webp_bytes": 2748,
+      "av1_mp4": "arch_cottage_b_av1.mp4",
+      "av1_bytes": 22946
+    },
+    {
+      "id": "arch_cottage_c",
+      "webp": "arch_cottage_c.webp",
+      "webp_bytes": 2742,
+      "av1_mp4": "arch_cottage_c_av1.mp4",
+      "av1_bytes": 22897
+    },
+    {
+      "id": "arch_cottage_d",
+      "webp": "arch_cottage_d.webp",
+      "webp_bytes": 2446,
+      "av1_mp4": "arch_cottage_d_av1.mp4",
+      "av1_bytes": 24210
+    },
+    {
+      "id": "arch_workshop_garage",
+      "webp": "arch_workshop_garage.webp",
+      "webp_bytes": 1808,
+      "av1_mp4": "arch_workshop_garage_av1.mp4",
+      "av1_bytes": 20689
+    },
+    {
+      "id": "env_tree_grove",
+      "webp": "env_tree_grove.webp",
+      "webp_bytes": 2760,
+      "av1_mp4": "env_tree_grove_av1.mp4",
+      "av1_bytes": 24223
+    },
+    {
+      "id": "env_tree_tall_grove",
+      "webp": "env_tree_tall_grove.webp",
+      "webp_bytes": 3680,
+      "av1_mp4": "env_tree_tall_grove_av1.mp4",
+      "av1_bytes": 27231
+    },
+    {
+      "id": "env_grass_meadow",
+      "webp": "env_grass_meadow.webp",
+      "webp_bytes": 2196,
+      "av1_mp4": "env_grass_meadow_av1.mp4",
+      "av1_bytes": 20703
+    },
+    {
+      "id": "env_grass_tuft",
+      "webp": "env_grass_tuft.webp",
+      "webp_bytes": 1586,
+      "av1_mp4": "env_grass_tuft_av1.mp4",
+      "av1_bytes": 19429
+    },
+    {
+      "id": "env_plaza_fountain",
+      "webp": "env_plaza_fountain.webp",
+      "webp_bytes": 1532,
+      "av1_mp4": "env_plaza_fountain_av1.mp4",
+      "av1_bytes": 11923
+    },
+    {
+      "id": "env_plaza_pavement",
+      "webp": "env_plaza_pavement.webp",
+      "webp_bytes": 652,
+      "av1_mp4": "env_plaza_pavement_av1.mp4",
+      "av1_bytes": 12458
+    },
+    {
+      "id": "env_road_lightposts",
+      "webp": "env_road_lightposts.webp",
+      "webp_bytes": 2226,
+      "av1_mp4": "env_road_lightposts_av1.mp4",
+      "av1_bytes": 27270
+    },
+    {
+      "id": "env_road_straight",
+      "webp": "env_road_straight.webp",
+      "webp_bytes": 1382,
+      "av1_mp4": "env_road_straight_av1.mp4",
+      "av1_bytes": 20764
+    },
+    {
+      "id": "env_road_corner",
+      "webp": "env_road_corner.webp",
+      "webp_bytes": 1532,
+      "av1_mp4": "env_road_corner_av1.mp4",
+      "av1_bytes": 21499
+    },
+    {
+      "id": "env_cloud_sky",
+      "webp": "env_cloud_sky.webp",
+      "webp_bytes": 844,
+      "av1_mp4": "env_cloud_sky_av1.mp4",
+      "av1_bytes": 11904
+    },
+    {
+      "id": "voxel_brick",
+      "webp": "voxel_brick.webp",
+      "webp_bytes": 1018,
+      "av1_mp4": "voxel_brick_av1.mp4",
+      "av1_bytes": 19313
+    },
+    {
+      "id": "voxel_coin_block",
+      "webp": "voxel_coin_block.webp",
+      "webp_bytes": 3046,
+      "av1_mp4": "voxel_coin_block_av1.mp4",
+      "av1_bytes": 24272
+    },
+    {
+      "id": "platform_stone",
+      "webp": "platform_stone.webp",
+      "webp_bytes": 1556,
+      "av1_mp4": "platform_stone_av1.mp4",
+      "av1_bytes": 19956
+    },
+    {
+      "id": "platform_medium",
+      "webp": "platform_medium.webp",
+      "webp_bytes": 1468,
+      "av1_mp4": "platform_medium_av1.mp4",
+      "av1_bytes": 21177
+    },
+    {
+      "id": "platform_large",
+      "webp": "platform_large.webp",
+      "webp_bytes": 1288,
+      "av1_mp4": "platform_large_av1.mp4",
+      "av1_bytes": 20929
+    },
+    {
+      "id": "platform_grass_round",
+      "webp": "platform_grass_round.webp",
+      "webp_bytes": 1598,
+      "av1_mp4": "platform_grass_round_av1.mp4",
+      "av1_bytes": 4797
+    },
+    {
+      "id": "arch_wall_low",
+      "webp": "arch_wall_low.webp",
+      "webp_bytes": 1094,
+      "av1_mp4": "arch_wall_low_av1.mp4",
+      "av1_bytes": 19946
+    },
+    {
+      "id": "prop_flag_beacon",
+      "webp": "prop_flag_beacon.webp",
+      "webp_bytes": 728,
+      "av1_mp4": "prop_flag_beacon_av1.mp4",
+      "av1_bytes": 14610
+    },
+    {
+      "id": "prop_coin_gold",
+      "webp": "prop_coin_gold.webp",
+      "webp_bytes": 3210,
+      "av1_mp4": "prop_coin_gold_av1.mp4",
+      "av1_bytes": 23626
+    },
+    {
+      "id": "prop_dungeon_banner_red",
+      "webp": "prop_dungeon_banner_red.webp",
+      "webp_bytes": 1326,
+      "av1_mp4": "prop_dungeon_banner_red_av1.mp4",
+      "av1_bytes": 10437
+    },
+    {
+      "id": "prop_dungeon_banner_blue",
+      "webp": "prop_dungeon_banner_blue.webp",
+      "webp_bytes": 1248,
+      "av1_mp4": "prop_dungeon_banner_blue_av1.mp4",
+      "av1_bytes": 10265
+    },
+    {
+      "id": "prop_dungeon_shield_red",
+      "webp": "prop_dungeon_shield_red.webp",
+      "webp_bytes": 3144,
+      "av1_mp4": "prop_dungeon_shield_red_av1.mp4",
+      "av1_bytes": 21136
+    },
+    {
+      "id": "prop_dungeon_shield_blue",
+      "webp": "prop_dungeon_shield_blue.webp",
+      "webp_bytes": 2780,
+      "av1_mp4": "prop_dungeon_shield_blue_av1.mp4",
+      "av1_bytes": 20824
+    },
+    {
+      "id": "prop_barrel_large",
+      "webp": "prop_barrel_large.webp",
+      "webp_bytes": 3416,
+      "av1_mp4": "prop_barrel_large_av1.mp4",
+      "av1_bytes": 20074
+    },
+    {
+      "id": "prop_barrel_small",
+      "webp": "prop_barrel_small.webp",
+      "webp_bytes": 2964,
+      "av1_mp4": "prop_barrel_small_av1.mp4",
+      "av1_bytes": 10799
+    },
+    {
+      "id": "prop_barrel_stack",
+      "webp": "prop_barrel_stack.webp",
+      "webp_bytes": 4132,
+      "av1_mp4": "prop_barrel_stack_av1.mp4",
+      "av1_bytes": 32199
+    },
+    {
+      "id": "prop_bed_cozy",
+      "webp": "prop_bed_cozy.webp",
+      "webp_bytes": 3532,
+      "av1_mp4": "prop_bed_cozy_av1.mp4",
+      "av1_bytes": 30437
+    },
+    {
+      "id": "prop_bottle_green",
+      "webp": "prop_bottle_green.webp",
+      "webp_bytes": 1386,
+      "av1_mp4": "prop_bottle_green_av1.mp4",
+      "av1_bytes": 8913
+    },
+    {
+      "id": "prop_bottle_brown",
+      "webp": "prop_bottle_brown.webp",
+      "webp_bytes": 1866,
+      "av1_mp4": "prop_bottle_brown_av1.mp4",
+      "av1_bytes": 10823
+    },
+    {
+      "id": "prop_candle_lit",
+      "webp": "prop_candle_lit.webp",
+      "webp_bytes": 1290,
+      "av1_mp4": "prop_candle_lit_av1.mp4",
+      "av1_bytes": 9518
+    },
+    {
+      "id": "prop_candle_triple",
+      "webp": "prop_candle_triple.webp",
+      "webp_bytes": 1834,
+      "av1_mp4": "prop_candle_triple_av1.mp4",
+      "av1_bytes": 18013
+    },
+    {
+      "id": "prop_coin_stack_large",
+      "webp": "prop_coin_stack_large.webp",
+      "webp_bytes": 4700,
+      "av1_mp4": "prop_coin_stack_large_av1.mp4",
+      "av1_bytes": 32806
+    },
+    {
+      "id": "prop_crate_wood",
+      "webp": "prop_crate_wood.webp",
+      "webp_bytes": 1496,
+      "av1_mp4": "prop_crate_wood_av1.mp4",
+      "av1_bytes": 16847
+    },
+    {
+      "id": "prop_crate_small",
+      "webp": "prop_crate_small.webp",
+      "webp_bytes": 1488,
+      "av1_mp4": "prop_crate_small_av1.mp4",
+      "av1_bytes": 16917
+    },
+    {
+      "id": "prop_crate_stack",
+      "webp": "prop_crate_stack.webp",
+      "webp_bytes": 4756,
+      "av1_mp4": "prop_crate_stack_av1.mp4",
+      "av1_bytes": 32271
+    },
+    {
+      "id": "prop_key_gold",
+      "webp": "prop_key_gold.webp",
+      "webp_bytes": 1210,
+      "av1_mp4": "prop_key_gold_av1.mp4",
+      "av1_bytes": 17119
+    },
+    {
+      "id": "arch_dungeon_pillar",
+      "webp": "arch_dungeon_pillar.webp",
+      "webp_bytes": 868,
+      "av1_mp4": "arch_dungeon_pillar_av1.mp4",
+      "av1_bytes": 8949
+    },
+    {
+      "id": "arch_dungeon_column",
+      "webp": "arch_dungeon_column.webp",
+      "webp_bytes": 1052,
+      "av1_mp4": "arch_dungeon_column_av1.mp4",
+      "av1_bytes": 13167
+    },
+    {
+      "id": "prop_table_long",
+      "webp": "prop_table_long.webp",
+      "webp_bytes": 1350,
+      "av1_mp4": "prop_table_long_av1.mp4",
+      "av1_bytes": 18433
+    },
+    {
+      "id": "prop_torch_lit",
+      "webp": "prop_torch_lit.webp",
+      "webp_bytes": 1472,
+      "av1_mp4": "prop_torch_lit_av1.mp4",
+      "av1_bytes": 13842
+    },
+    {
+      "id": "prop_keg_wood",
+      "webp": "prop_keg_wood.webp",
+      "webp_bytes": 3522,
+      "av1_mp4": "prop_keg_wood_av1.mp4",
+      "av1_bytes": 31076
+    },
+    {
+      "id": "food_crate_carrots",
+      "webp": "food_crate_carrots.webp",
+      "webp_bytes": 1382,
+      "av1_mp4": "food_crate_carrots_av1.mp4",
+      "av1_bytes": 28705
+    },
+    {
+      "id": "food_crate_tomatoes",
+      "webp": "food_crate_tomatoes.webp",
+      "webp_bytes": 1516,
+      "av1_mp4": "food_crate_tomatoes_av1.mp4",
+      "av1_bytes": 29964
+    },
+    {
+      "id": "food_crate_potatoes",
+      "webp": "food_crate_potatoes.webp",
+      "webp_bytes": 1136,
+      "av1_mp4": "food_crate_potatoes_av1.mp4",
+      "av1_bytes": 27102
+    },
+    {
+      "id": "food_crate_cheese",
+      "webp": "food_crate_cheese.webp",
+      "webp_bytes": 1140,
+      "av1_mp4": "food_crate_cheese_av1.mp4",
+      "av1_bytes": 27502
+    },
+    {
+      "id": "food_crate_lettuce",
+      "webp": "food_crate_lettuce.webp",
+      "webp_bytes": 1812,
+      "av1_mp4": "food_crate_lettuce_av1.mp4",
+      "av1_bytes": 32549
+    },
+    {
+      "id": "food_crate_onions",
+      "webp": "food_crate_onions.webp",
+      "webp_bytes": 1262,
+      "av1_mp4": "food_crate_onions_av1.mp4",
+      "av1_bytes": 27225
+    },
+    {
+      "id": "food_crate_buns",
+      "webp": "food_crate_buns.webp",
+      "webp_bytes": 1132,
+      "av1_mp4": "food_crate_buns_av1.mp4",
+      "av1_bytes": 27712
+    },
+    {
+      "id": "food_crate_empty",
+      "webp": "food_crate_empty.webp",
+      "webp_bytes": 784,
+      "av1_mp4": "food_crate_empty_av1.mp4",
+      "av1_bytes": 25115
+    },
+    {
+      "id": "furn_chair_a",
+      "webp": "furn_chair_a.webp",
+      "webp_bytes": 1734,
+      "av1_mp4": "furn_chair_a_av1.mp4",
+      "av1_bytes": 28593
+    },
+    {
+      "id": "furn_chair_b",
+      "webp": "furn_chair_b.webp",
+      "webp_bytes": 1734,
+      "av1_mp4": "furn_chair_b_av1.mp4",
+      "av1_bytes": 28593
+    },
+    {
+      "id": "furn_stool",
+      "webp": "furn_stool.webp",
+      "webp_bytes": 1892,
+      "av1_mp4": "furn_stool_av1.mp4",
+      "av1_bytes": 8555
+    },
+    {
+      "id": "prop_bowl_ceramic",
+      "webp": "prop_bowl_ceramic.webp",
+      "webp_bytes": 1654,
+      "av1_mp4": "prop_bowl_ceramic_av1.mp4",
+      "av1_bytes": 5668
+    },
+    {
+      "id": "prop_cuttingboard",
+      "webp": "prop_cuttingboard.webp",
+      "webp_bytes": 878,
+      "av1_mp4": "prop_cuttingboard_av1.mp4",
+      "av1_bytes": 19873
+    },
+    {
+      "id": "prop_dishrack",
+      "webp": "prop_dishrack.webp",
+      "webp_bytes": 2580,
+      "av1_mp4": "prop_dishrack_av1.mp4",
+      "av1_bytes": 39528
+    },
+    {
+      "id": "furn_table_round",
+      "webp": "furn_table_round.webp",
+      "webp_bytes": 1858,
+      "av1_mp4": "furn_table_round_av1.mp4",
+      "av1_bytes": 7298
+    },
+    {
+      "id": "prop_stove_kitchen",
+      "webp": "prop_stove_kitchen.webp",
+      "webp_bytes": 2938,
+      "av1_mp4": "prop_stove_kitchen_av1.mp4",
+      "av1_bytes": 34729
+    },
+    {
+      "id": "arch_city_building_a",
+      "webp": "arch_city_building_a.webp",
+      "webp_bytes": 2300,
+      "av1_mp4": "arch_city_building_a_av1.mp4",
+      "av1_bytes": 25874
+    },
+    {
+      "id": "arch_city_building_b",
+      "webp": "arch_city_building_b.webp",
+      "webp_bytes": 2776,
+      "av1_mp4": "arch_city_building_b_av1.mp4",
+      "av1_bytes": 28740
+    },
+    {
+      "id": "arch_city_building_c",
+      "webp": "arch_city_building_c.webp",
+      "webp_bytes": 2346,
+      "av1_mp4": "arch_city_building_c_av1.mp4",
+      "av1_bytes": 26052
+    },
+    {
+      "id": "arch_city_building_d",
+      "webp": "arch_city_building_d.webp",
+      "webp_bytes": 2516,
+      "av1_mp4": "arch_city_building_d_av1.mp4",
+      "av1_bytes": 27468
+    },
+    {
+      "id": "arch_city_building_e",
+      "webp": "arch_city_building_e.webp",
+      "webp_bytes": 2736,
+      "av1_mp4": "arch_city_building_e_av1.mp4",
+      "av1_bytes": 30839
+    },
+    {
+      "id": "arch_city_building_f",
+      "webp": "arch_city_building_f.webp",
+      "webp_bytes": 3470,
+      "av1_mp4": "arch_city_building_f_av1.mp4",
+      "av1_bytes": 30051
+    },
+    {
+      "id": "arch_city_building_g",
+      "webp": "arch_city_building_g.webp",
+      "webp_bytes": 2776,
+      "av1_mp4": "arch_city_building_g_av1.mp4",
+      "av1_bytes": 30903
+    },
+    {
+      "id": "arch_city_building_h",
+      "webp": "arch_city_building_h.webp",
+      "webp_bytes": 2958,
+      "av1_mp4": "arch_city_building_h_av1.mp4",
+      "av1_bytes": 32613
+    },
+    {
+      "id": "prop_park_bench",
+      "webp": "prop_park_bench.webp",
+      "webp_bytes": 896,
+      "av1_mp4": "prop_park_bench_av1.mp4",
+      "av1_bytes": 18776
+    },
+    {
+      "id": "prop_city_box_a",
+      "webp": "prop_city_box_a.webp",
+      "webp_bytes": 278,
+      "av1_mp4": "prop_city_box_a_av1.mp4",
+      "av1_bytes": 9618
+    },
+    {
+      "id": "prop_city_box_b",
+      "webp": "prop_city_box_b.webp",
+      "webp_bytes": 702,
+      "av1_mp4": "prop_city_box_b_av1.mp4",
+      "av1_bytes": 15585
+    },
+    {
+      "id": "prop_firehydrant",
+      "webp": "prop_firehydrant.webp",
+      "webp_bytes": 2324,
+      "av1_mp4": "prop_firehydrant_av1.mp4",
+      "av1_bytes": 18261
+    },
+    {
+      "id": "prop_streetlight",
+      "webp": "prop_streetlight.webp",
+      "webp_bytes": 834,
+      "av1_mp4": "prop_streetlight_av1.mp4",
+      "av1_bytes": 11611
+    },
+    {
+      "id": "prop_trafficlight",
+      "webp": "prop_trafficlight.webp",
+      "webp_bytes": 1374,
+      "av1_mp4": "prop_trafficlight_av1.mp4",
+      "av1_bytes": 21471
+    },
+    {
+      "id": "prop_trash_dumpster",
+      "webp": "prop_trash_dumpster.webp",
+      "webp_bytes": 1516,
+      "av1_mp4": "prop_trash_dumpster_av1.mp4",
+      "av1_bytes": 28239
+    },
+    {
+      "id": "prop_watertower",
+      "webp": "prop_watertower.webp",
+      "webp_bytes": 2186,
+      "av1_mp4": "prop_watertower_av1.mp4",
+      "av1_bytes": 16078
+    },
+    {
+      "id": "medieval_castle_blue",
+      "webp": "medieval_castle_blue.webp",
+      "webp_bytes": 3144,
+      "av1_mp4": "medieval_castle_blue_av1.mp4",
+      "av1_bytes": 29869
+    },
+    {
+      "id": "medieval_windmill_blue",
+      "webp": "medieval_windmill_blue.webp",
+      "webp_bytes": 5362,
+      "av1_mp4": "medieval_windmill_blue_av1.mp4",
+      "av1_bytes": 38544
+    },
+    {
+      "id": "medieval_watermill_blue",
+      "webp": "medieval_watermill_blue.webp",
+      "webp_bytes": 3324,
+      "av1_mp4": "medieval_watermill_blue_av1.mp4",
+      "av1_bytes": 43412
+    },
+    {
+      "id": "medieval_tavern_blue",
+      "webp": "medieval_tavern_blue.webp",
+      "webp_bytes": 4346,
+      "av1_mp4": "medieval_tavern_blue_av1.mp4",
+      "av1_bytes": 43796
+    },
+    {
+      "id": "medieval_market_blue",
+      "webp": "medieval_market_blue.webp",
+      "webp_bytes": 4666,
+      "av1_mp4": "medieval_market_blue_av1.mp4",
+      "av1_bytes": 40519
+    },
+    {
+      "id": "medieval_blacksmith_blue",
+      "webp": "medieval_blacksmith_blue.webp",
+      "webp_bytes": 4326,
+      "av1_mp4": "medieval_blacksmith_blue_av1.mp4",
+      "av1_bytes": 37515
+    },
+    {
+      "id": "medieval_archeryrange_blue",
+      "webp": "medieval_archeryrange_blue.webp",
+      "webp_bytes": 5750,
+      "av1_mp4": "medieval_archeryrange_blue_av1.mp4",
+      "av1_bytes": 41341
+    },
+    {
+      "id": "medieval_barracks_blue",
+      "webp": "medieval_barracks_blue.webp",
+      "webp_bytes": 5676,
+      "av1_mp4": "medieval_barracks_blue_av1.mp4",
+      "av1_bytes": 40724
+    },
+    {
+      "id": "medieval_home_a_blue",
+      "webp": "medieval_home_a_blue.webp",
+      "webp_bytes": 2182,
+      "av1_mp4": "medieval_home_a_blue_av1.mp4",
+      "av1_bytes": 37694
+    },
+    {
+      "id": "medieval_home_b_blue",
+      "webp": "medieval_home_b_blue.webp",
+      "webp_bytes": 3136,
+      "av1_mp4": "medieval_home_b_blue_av1.mp4",
+      "av1_bytes": 39877
+    },
+    {
+      "id": "medieval_lumbermill_blue",
+      "webp": "medieval_lumbermill_blue.webp",
+      "webp_bytes": 5026,
+      "av1_mp4": "medieval_lumbermill_blue_av1.mp4",
+      "av1_bytes": 45010
+    },
+    {
+      "id": "medieval_mine_blue",
+      "webp": "medieval_mine_blue.webp",
+      "webp_bytes": 4016,
+      "av1_mp4": "medieval_mine_blue_av1.mp4",
+      "av1_bytes": 35414
+    },
+    {
+      "id": "medieval_tower_a_blue",
+      "webp": "medieval_tower_a_blue.webp",
+      "webp_bytes": 3290,
+      "av1_mp4": "medieval_tower_a_blue_av1.mp4",
+      "av1_bytes": 27941
+    },
+    {
+      "id": "medieval_tower_b_blue",
+      "webp": "medieval_tower_b_blue.webp",
+      "webp_bytes": 3634,
+      "av1_mp4": "medieval_tower_b_blue_av1.mp4",
+      "av1_bytes": 27218
+    },
+    {
+      "id": "medieval_tower_catapult_blue",
+      "webp": "medieval_tower_catapult_blue.webp",
+      "webp_bytes": 3570,
+      "av1_mp4": "medieval_tower_catapult_blue_av1.mp4",
+      "av1_bytes": 34877
+    },
+    {
+      "id": "medieval_well_blue",
+      "webp": "medieval_well_blue.webp",
+      "webp_bytes": 3590,
+      "av1_mp4": "medieval_well_blue_av1.mp4",
+      "av1_bytes": 38785
+    },
+    {
+      "id": "medieval_church_blue",
+      "webp": "medieval_church_blue.webp",
+      "webp_bytes": 2522,
+      "av1_mp4": "medieval_church_blue_av1.mp4",
+      "av1_bytes": 35417
+    },
+    {
+      "id": "medieval_castle_red",
+      "webp": "medieval_castle_red.webp",
+      "webp_bytes": 3144,
+      "av1_mp4": "medieval_castle_red_av1.mp4",
+      "av1_bytes": 29869
+    },
+    {
+      "id": "medieval_windmill_red",
+      "webp": "medieval_windmill_red.webp",
+      "webp_bytes": 5362,
+      "av1_mp4": "medieval_windmill_red_av1.mp4",
+      "av1_bytes": 38544
+    },
+    {
+      "id": "medieval_tavern_red",
+      "webp": "medieval_tavern_red.webp",
+      "webp_bytes": 4346,
+      "av1_mp4": "medieval_tavern_red_av1.mp4",
+      "av1_bytes": 43796
+    },
+    {
+      "id": "medieval_archeryrange_red",
+      "webp": "medieval_archeryrange_red.webp",
+      "webp_bytes": 5750,
+      "av1_mp4": "medieval_archeryrange_red_av1.mp4",
+      "av1_bytes": 41341
+    },
+    {
+      "id": "medieval_barracks_red",
+      "webp": "medieval_barracks_red.webp",
+      "webp_bytes": 5676,
+      "av1_mp4": "medieval_barracks_red_av1.mp4",
+      "av1_bytes": 40724
+    },
+    {
+      "id": "medieval_home_a_red",
+      "webp": "medieval_home_a_red.webp",
+      "webp_bytes": 2182,
+      "av1_mp4": "medieval_home_a_red_av1.mp4",
+      "av1_bytes": 37694
+    },
+    {
+      "id": "medieval_mine_red",
+      "webp": "medieval_mine_red.webp",
+      "webp_bytes": 4016,
+      "av1_mp4": "medieval_mine_red_av1.mp4",
+      "av1_bytes": 35414
+    },
+    {
+      "id": "medieval_tower_a_red",
+      "webp": "medieval_tower_a_red.webp",
+      "webp_bytes": 3290,
+      "av1_mp4": "medieval_tower_a_red_av1.mp4",
+      "av1_bytes": 27941
+    },
+    {
+      "id": "medieval_tower_catapult_red",
+      "webp": "medieval_tower_catapult_red.webp",
+      "webp_bytes": 3570,
+      "av1_mp4": "medieval_tower_catapult_red_av1.mp4",
+      "av1_bytes": 34877
+    },
+    {
+      "id": "medieval_well_red",
+      "webp": "medieval_well_red.webp",
+      "webp_bytes": 3590,
+      "av1_mp4": "medieval_well_red_av1.mp4",
+      "av1_bytes": 38785
+    },
+    {
+      "id": "medieval_castle_green",
+      "webp": "medieval_castle_green.webp",
+      "webp_bytes": 3144,
+      "av1_mp4": "medieval_castle_green_av1.mp4",
+      "av1_bytes": 29869
+    },
+    {
+      "id": "medieval_windmill_green",
+      "webp": "medieval_windmill_green.webp",
+      "webp_bytes": 5356,
+      "av1_mp4": "medieval_windmill_green_av1.mp4",
+      "av1_bytes": 38474
+    },
+    {
+      "id": "medieval_watermill_green",
+      "webp": "medieval_watermill_green.webp",
+      "webp_bytes": 3324,
+      "av1_mp4": "medieval_watermill_green_av1.mp4",
+      "av1_bytes": 43412
+    },
+    {
+      "id": "medieval_tavern_green",
+      "webp": "medieval_tavern_green.webp",
+      "webp_bytes": 4346,
+      "av1_mp4": "medieval_tavern_green_av1.mp4",
+      "av1_bytes": 43796
+    },
+    {
+      "id": "medieval_market_green",
+      "webp": "medieval_market_green.webp",
+      "webp_bytes": 4666,
+      "av1_mp4": "medieval_market_green_av1.mp4",
+      "av1_bytes": 40519
+    },
+    {
+      "id": "medieval_blacksmith_green",
+      "webp": "medieval_blacksmith_green.webp",
+      "webp_bytes": 4326,
+      "av1_mp4": "medieval_blacksmith_green_av1.mp4",
+      "av1_bytes": 37515
+    },
+    {
+      "id": "medieval_home_a_green",
+      "webp": "medieval_home_a_green.webp",
+      "webp_bytes": 2182,
+      "av1_mp4": "medieval_home_a_green_av1.mp4",
+      "av1_bytes": 37694
+    },
+    {
+      "id": "medieval_tower_a_green",
+      "webp": "medieval_tower_a_green.webp",
+      "webp_bytes": 3290,
+      "av1_mp4": "medieval_tower_a_green_av1.mp4",
+      "av1_bytes": 27941
+    },
+    {
+      "id": "medieval_tower_catapult_green",
+      "webp": "medieval_tower_catapult_green.webp",
+      "webp_bytes": 3576,
+      "av1_mp4": "medieval_tower_catapult_green_av1.mp4",
+      "av1_bytes": 34863
+    },
+    {
+      "id": "medieval_well_green",
+      "webp": "medieval_well_green.webp",
+      "webp_bytes": 3590,
+      "av1_mp4": "medieval_well_green_av1.mp4",
+      "av1_bytes": 38785
+    },
+    {
+      "id": "prop_banner_green",
+      "webp": "prop_banner_green.webp",
+      "webp_bytes": 1388,
+      "av1_mp4": "prop_banner_green_av1.mp4",
+      "av1_bytes": 10488
+    },
+    {
+      "id": "prop_banner_brown",
+      "webp": "prop_banner_brown.webp",
+      "webp_bytes": 1380,
+      "av1_mp4": "prop_banner_brown_av1.mp4",
+      "av1_bytes": 10141
+    },
+    {
+      "id": "prop_shield_green",
+      "webp": "prop_shield_green.webp",
+      "webp_bytes": 2938,
+      "av1_mp4": "prop_shield_green_av1.mp4",
+      "av1_bytes": 20878
+    },
+    {
+      "id": "prop_shield_yellow",
+      "webp": "prop_shield_yellow.webp",
+      "webp_bytes": 3148,
+      "av1_mp4": "prop_shield_yellow_av1.mp4",
+      "av1_bytes": 21588
+    },
+    {
+      "id": "prop_bed_frame",
+      "webp": "prop_bed_frame.webp",
+      "webp_bytes": 1630,
+      "av1_mp4": "prop_bed_frame_av1.mp4",
+      "av1_bytes": 21431
+    },
+    {
+      "id": "prop_bottle_labeled_green",
+      "webp": "prop_bottle_labeled_green.webp",
+      "webp_bytes": 1570,
+      "av1_mp4": "prop_bottle_labeled_green_av1.mp4",
+      "av1_bytes": 10422
+    },
+    {
+      "id": "prop_bottle_c_green",
+      "webp": "prop_bottle_c_green.webp",
+      "webp_bytes": 1922,
+      "av1_mp4": "prop_bottle_c_green_av1.mp4",
+      "av1_bytes": 11050
+    },
+    {
+      "id": "prop_candle_thin_lit",
+      "webp": "prop_candle_thin_lit.webp",
+      "webp_bytes": 1048,
+      "av1_mp4": "prop_candle_thin_lit_av1.mp4",
+      "av1_bytes": 8200
+    },
+    {
+      "id": "prop_coin_stack_small",
+      "webp": "prop_coin_stack_small.webp",
+      "webp_bytes": 3932,
+      "av1_mp4": "prop_coin_stack_small_av1.mp4",
+      "av1_bytes": 28762
+    },
+    {
+      "id": "prop_chair_dungeon",
+      "webp": "prop_chair_dungeon.webp",
+      "webp_bytes": 1916,
+      "av1_mp4": "prop_chair_dungeon_av1.mp4",
+      "av1_bytes": 22429
+    },
+    {
+      "id": "prop_table_medium",
+      "webp": "prop_table_medium.webp",
+      "webp_bytes": 1902,
+      "av1_mp4": "prop_table_medium_av1.mp4",
+      "av1_bytes": 20218
+    },
+    {
+      "id": "prop_stool_dungeon",
+      "webp": "prop_stool_dungeon.webp",
+      "webp_bytes": 1640,
+      "av1_mp4": "prop_stool_dungeon_av1.mp4",
+      "av1_bytes": 16855
+    },
+    {
+      "id": "prop_torch_mounted",
+      "webp": "prop_torch_mounted.webp",
+      "webp_bytes": 1600,
+      "av1_mp4": "prop_torch_mounted_av1.mp4",
+      "av1_bytes": 22149
+    },
+    {
+      "id": "medieval_archeryrange_yellow",
+      "webp": "medieval_archeryrange_yellow.webp",
+      "webp_bytes": 5750,
+      "av1_mp4": "medieval_archeryrange_yellow_av1.mp4",
+      "av1_bytes": 41341
+    },
+    {
+      "id": "medieval_barracks_yellow",
+      "webp": "medieval_barracks_yellow.webp",
+      "webp_bytes": 5676,
+      "av1_mp4": "medieval_barracks_yellow_av1.mp4",
+      "av1_bytes": 40724
+    },
+    {
+      "id": "medieval_blacksmith_yellow",
+      "webp": "medieval_blacksmith_yellow.webp",
+      "webp_bytes": 4326,
+      "av1_mp4": "medieval_blacksmith_yellow_av1.mp4",
+      "av1_bytes": 37515
+    },
+    {
+      "id": "medieval_castle_yellow",
+      "webp": "medieval_castle_yellow.webp",
+      "webp_bytes": 3144,
+      "av1_mp4": "medieval_castle_yellow_av1.mp4",
+      "av1_bytes": 29869
+    },
+    {
+      "id": "medieval_church_yellow",
+      "webp": "medieval_church_yellow.webp",
+      "webp_bytes": 2522,
+      "av1_mp4": "medieval_church_yellow_av1.mp4",
+      "av1_bytes": 35417
+    },
+    {
+      "id": "medieval_home_a_yellow",
+      "webp": "medieval_home_a_yellow.webp",
+      "webp_bytes": 2182,
+      "av1_mp4": "medieval_home_a_yellow_av1.mp4",
+      "av1_bytes": 37694
+    },
+    {
+      "id": "medieval_home_b_yellow",
+      "webp": "medieval_home_b_yellow.webp",
+      "webp_bytes": 3136,
+      "av1_mp4": "medieval_home_b_yellow_av1.mp4",
+      "av1_bytes": 39877
+    },
+    {
+      "id": "medieval_lumbermill_yellow",
+      "webp": "medieval_lumbermill_yellow.webp",
+      "webp_bytes": 5086,
+      "av1_mp4": "medieval_lumbermill_yellow_av1.mp4",
+      "av1_bytes": 44855
+    },
+    {
+      "id": "medieval_market_yellow",
+      "webp": "medieval_market_yellow.webp",
+      "webp_bytes": 4666,
+      "av1_mp4": "medieval_market_yellow_av1.mp4",
+      "av1_bytes": 40519
+    },
+    {
+      "id": "medieval_mine_yellow",
+      "webp": "medieval_mine_yellow.webp",
+      "webp_bytes": 4016,
+      "av1_mp4": "medieval_mine_yellow_av1.mp4",
+      "av1_bytes": 35414
+    },
+    {
+      "id": "medieval_tavern_yellow",
+      "webp": "medieval_tavern_yellow.webp",
+      "webp_bytes": 4346,
+      "av1_mp4": "medieval_tavern_yellow_av1.mp4",
+      "av1_bytes": 43796
+    },
+    {
+      "id": "medieval_tower_a_yellow",
+      "webp": "medieval_tower_a_yellow.webp",
+      "webp_bytes": 3290,
+      "av1_mp4": "medieval_tower_a_yellow_av1.mp4",
+      "av1_bytes": 27941
+    },
+    {
+      "id": "medieval_tower_b_yellow",
+      "webp": "medieval_tower_b_yellow.webp",
+      "webp_bytes": 3634,
+      "av1_mp4": "medieval_tower_b_yellow_av1.mp4",
+      "av1_bytes": 27218
+    },
+    {
+      "id": "medieval_tower_base_yellow",
+      "webp": "medieval_tower_base_yellow.webp",
+      "webp_bytes": 3102,
+      "av1_mp4": "medieval_tower_base_yellow_av1.mp4",
+      "av1_bytes": 29268
+    },
+    {
+      "id": "medieval_tower_catapult_yellow",
+      "webp": "medieval_tower_catapult_yellow.webp",
+      "webp_bytes": 3544,
+      "av1_mp4": "medieval_tower_catapult_yellow_av1.mp4",
+      "av1_bytes": 34770
+    },
+    {
+      "id": "medieval_watermill_yellow",
+      "webp": "medieval_watermill_yellow.webp",
+      "webp_bytes": 3324,
+      "av1_mp4": "medieval_watermill_yellow_av1.mp4",
+      "av1_bytes": 43412
+    },
+    {
+      "id": "medieval_well_yellow",
+      "webp": "medieval_well_yellow.webp",
+      "webp_bytes": 3590,
+      "av1_mp4": "medieval_well_yellow_av1.mp4",
+      "av1_bytes": 38785
+    },
+    {
+      "id": "medieval_windmill_yellow",
+      "webp": "medieval_windmill_yellow.webp",
+      "webp_bytes": 5356,
+      "av1_mp4": "medieval_windmill_yellow_av1.mp4",
+      "av1_bytes": 38474
+    },
+    {
+      "id": "env_hex_cloud_big",
+      "webp": "env_hex_cloud_big.webp",
+      "webp_bytes": 1468,
+      "av1_mp4": "env_hex_cloud_big_av1.mp4",
+      "av1_bytes": 17450
+    },
+    {
+      "id": "env_hex_cloud_small",
+      "webp": "env_hex_cloud_small.webp",
+      "webp_bytes": 1796,
+      "av1_mp4": "env_hex_cloud_small_av1.mp4",
+      "av1_bytes": 19035
+    },
+    {
+      "id": "env_hex_hill_a",
+      "webp": "env_hex_hill_a.webp",
+      "webp_bytes": 1660,
+      "av1_mp4": "env_hex_hill_a_av1.mp4",
+      "av1_bytes": 22698
+    },
+    {
+      "id": "env_hex_hill_b",
+      "webp": "env_hex_hill_b.webp",
+      "webp_bytes": 1640,
+      "av1_mp4": "env_hex_hill_b_av1.mp4",
+      "av1_bytes": 20627
+    },
+    {
+      "id": "env_hex_hill_c",
+      "webp": "env_hex_hill_c.webp",
+      "webp_bytes": 1608,
+      "av1_mp4": "env_hex_hill_c_av1.mp4",
+      "av1_bytes": 20654
+    },
+    {
+      "id": "env_hex_hills_a",
+      "webp": "env_hex_hills_a.webp",
+      "webp_bytes": 2754,
+      "av1_mp4": "env_hex_hills_a_av1.mp4",
+      "av1_bytes": 30603
+    },
+    {
+      "id": "env_hex_hills_a_trees",
+      "webp": "env_hex_hills_a_trees.webp",
+      "webp_bytes": 3428,
+      "av1_mp4": "env_hex_hills_a_trees_av1.mp4",
+      "av1_bytes": 35072
+    },
+    {
+      "id": "env_hex_hills_b",
+      "webp": "env_hex_hills_b.webp",
+      "webp_bytes": 2036,
+      "av1_mp4": "env_hex_hills_b_av1.mp4",
+      "av1_bytes": 25258
+    },
+    {
+      "id": "env_hex_hills_b_trees",
+      "webp": "env_hex_hills_b_trees.webp",
+      "webp_bytes": 3186,
+      "av1_mp4": "env_hex_hills_b_trees_av1.mp4",
+      "av1_bytes": 33856
+    },
+    {
+      "id": "env_hex_hills_c",
+      "webp": "env_hex_hills_c.webp",
+      "webp_bytes": 2266,
+      "av1_mp4": "env_hex_hills_c_av1.mp4",
+      "av1_bytes": 27405
+    },
+    {
+      "id": "env_hex_hills_c_trees",
+      "webp": "env_hex_hills_c_trees.webp",
+      "webp_bytes": 4064,
+      "av1_mp4": "env_hex_hills_c_trees_av1.mp4",
+      "av1_bytes": 35559
+    },
+    {
+      "id": "env_hex_mountain_a",
+      "webp": "env_hex_mountain_a.webp",
+      "webp_bytes": 2146,
+      "av1_mp4": "env_hex_mountain_a_av1.mp4",
+      "av1_bytes": 26218
+    },
+    {
+      "id": "env_hex_mountain_a_grass",
+      "webp": "env_hex_mountain_a_grass.webp",
+      "webp_bytes": 2578,
+      "av1_mp4": "env_hex_mountain_a_grass_av1.mp4",
+      "av1_bytes": 28457
+    },
+    {
+      "id": "env_hex_mountain_a_trees",
+      "webp": "env_hex_mountain_a_trees.webp",
+      "webp_bytes": 3782,
+      "av1_mp4": "env_hex_mountain_a_trees_av1.mp4",
+      "av1_bytes": 33956
+    },
+    {
+      "id": "env_hex_mountain_b",
+      "webp": "env_hex_mountain_b.webp",
+      "webp_bytes": 2350,
+      "av1_mp4": "env_hex_mountain_b_av1.mp4",
+      "av1_bytes": 26611
+    },
+    {
+      "id": "env_hex_mountain_b_grass",
+      "webp": "env_hex_mountain_b_grass.webp",
+      "webp_bytes": 3022,
+      "av1_mp4": "env_hex_mountain_b_grass_av1.mp4",
+      "av1_bytes": 29578
+    },
+    {
+      "id": "env_hex_mountain_b_trees",
+      "webp": "env_hex_mountain_b_trees.webp",
+      "webp_bytes": 3642,
+      "av1_mp4": "env_hex_mountain_b_trees_av1.mp4",
+      "av1_bytes": 32914
+    },
+    {
+      "id": "env_hex_mountain_c",
+      "webp": "env_hex_mountain_c.webp",
+      "webp_bytes": 2502,
+      "av1_mp4": "env_hex_mountain_c_av1.mp4",
+      "av1_bytes": 29634
+    },
+    {
+      "id": "medieval_archeryrange_green",
+      "webp": "medieval_archeryrange_green.webp",
+      "webp_bytes": 5750,
+      "av1_mp4": "medieval_archeryrange_green_av1.mp4",
+      "av1_bytes": 41341
+    },
+    {
+      "id": "medieval_barracks_green",
+      "webp": "medieval_barracks_green.webp",
+      "webp_bytes": 5676,
+      "av1_mp4": "medieval_barracks_green_av1.mp4",
+      "av1_bytes": 40724
+    },
+    {
+      "id": "medieval_church_green",
+      "webp": "medieval_church_green.webp",
+      "webp_bytes": 2522,
+      "av1_mp4": "medieval_church_green_av1.mp4",
+      "av1_bytes": 35417
+    },
+    {
+      "id": "medieval_home_b_green",
+      "webp": "medieval_home_b_green.webp",
+      "webp_bytes": 3136,
+      "av1_mp4": "medieval_home_b_green_av1.mp4",
+      "av1_bytes": 39877
+    },
+    {
+      "id": "medieval_lumbermill_green",
+      "webp": "medieval_lumbermill_green.webp",
+      "webp_bytes": 5082,
+      "av1_mp4": "medieval_lumbermill_green_av1.mp4",
+      "av1_bytes": 45056
+    },
+    {
+      "id": "medieval_mine_green",
+      "webp": "medieval_mine_green.webp",
+      "webp_bytes": 4016,
+      "av1_mp4": "medieval_mine_green_av1.mp4",
+      "av1_bytes": 35414
+    },
+    {
+      "id": "medieval_tower_b_green",
+      "webp": "medieval_tower_b_green.webp",
+      "webp_bytes": 3634,
+      "av1_mp4": "medieval_tower_b_green_av1.mp4",
+      "av1_bytes": 27218
+    },
+    {
+      "id": "medieval_blacksmith_red",
+      "webp": "medieval_blacksmith_red.webp",
+      "webp_bytes": 4326,
+      "av1_mp4": "medieval_blacksmith_red_av1.mp4",
+      "av1_bytes": 37515
+    },
+    {
+      "id": "medieval_church_red",
+      "webp": "medieval_church_red.webp",
+      "webp_bytes": 2522,
+      "av1_mp4": "medieval_church_red_av1.mp4",
+      "av1_bytes": 35417
+    },
+    {
+      "id": "medieval_home_b_red",
+      "webp": "medieval_home_b_red.webp",
+      "webp_bytes": 3136,
+      "av1_mp4": "medieval_home_b_red_av1.mp4",
+      "av1_bytes": 39877
+    },
+    {
+      "id": "medieval_lumbermill_red",
+      "webp": "medieval_lumbermill_red.webp",
+      "webp_bytes": 5040,
+      "av1_mp4": "medieval_lumbermill_red_av1.mp4",
+      "av1_bytes": 44919
+    },
+    {
+      "id": "medieval_market_red",
+      "webp": "medieval_market_red.webp",
+      "webp_bytes": 4666,
+      "av1_mp4": "medieval_market_red_av1.mp4",
+      "av1_bytes": 40519
+    },
+    {
+      "id": "medieval_tower_b_red",
+      "webp": "medieval_tower_b_red.webp",
+      "webp_bytes": 3634,
+      "av1_mp4": "medieval_tower_b_red_av1.mp4",
+      "av1_bytes": 27218
+    },
+    {
+      "id": "medieval_watermill_red",
+      "webp": "medieval_watermill_red.webp",
+      "webp_bytes": 3324,
+      "av1_mp4": "medieval_watermill_red_av1.mp4",
+      "av1_bytes": 43412
+    },
+    {
+      "id": "env_hex_rock_single_a",
+      "webp": "env_hex_rock_single_a.webp",
+      "webp_bytes": 1128,
+      "av1_mp4": "env_hex_rock_single_a_av1.mp4",
+      "av1_bytes": 19101
+    },
+    {
+      "id": "env_hex_rock_single_b",
+      "webp": "env_hex_rock_single_b.webp",
+      "webp_bytes": 1480,
+      "av1_mp4": "env_hex_rock_single_b_av1.mp4",
+      "av1_bytes": 21895
+    },
+    {
+      "id": "env_hex_rock_single_c",
+      "webp": "env_hex_rock_single_c.webp",
+      "webp_bytes": 1904,
+      "av1_mp4": "env_hex_rock_single_c_av1.mp4",
+      "av1_bytes": 20777
+    },
+    {
+      "id": "env_hex_rock_single_d",
+      "webp": "env_hex_rock_single_d.webp",
+      "webp_bytes": 1358,
+      "av1_mp4": "env_hex_rock_single_d_av1.mp4",
+      "av1_bytes": 22194
+    },
+    {
+      "id": "env_hex_rock_single_e",
+      "webp": "env_hex_rock_single_e.webp",
+      "webp_bytes": 1828,
+      "av1_mp4": "env_hex_rock_single_e_av1.mp4",
+      "av1_bytes": 23957
+    },
+    {
+      "id": "env_hex_tree_single_a",
+      "webp": "env_hex_tree_single_a.webp",
+      "webp_bytes": 1470,
+      "av1_mp4": "env_hex_tree_single_a_av1.mp4",
+      "av1_bytes": 17542
+    },
+    {
+      "id": "env_hex_tree_single_a_cut",
+      "webp": "env_hex_tree_single_a_cut.webp",
+      "webp_bytes": 930,
+      "av1_mp4": "env_hex_tree_single_a_cut_av1.mp4",
+      "av1_bytes": 14215
+    },
+    {
+      "id": "env_hex_tree_single_b",
+      "webp": "env_hex_tree_single_b.webp",
+      "webp_bytes": 1830,
+      "av1_mp4": "env_hex_tree_single_b_av1.mp4",
+      "av1_bytes": 12811
+    },
+    {
+      "id": "env_hex_tree_single_b_cut",
+      "webp": "env_hex_tree_single_b_cut.webp",
+      "webp_bytes": 1136,
+      "av1_mp4": "env_hex_tree_single_b_cut_av1.mp4",
+      "av1_bytes": 9157
+    },
+    {
+      "id": "env_hex_trees_a_cut",
+      "webp": "env_hex_trees_a_cut.webp",
+      "webp_bytes": 2306,
+      "av1_mp4": "env_hex_trees_a_cut_av1.mp4",
+      "av1_bytes": 30036
+    },
+    {
+      "id": "env_hex_trees_a_large",
+      "webp": "env_hex_trees_a_large.webp",
+      "webp_bytes": 4266,
+      "av1_mp4": "env_hex_trees_a_large_av1.mp4",
+      "av1_bytes": 37820
+    },
+    {
+      "id": "env_hex_trees_a_medium",
+      "webp": "env_hex_trees_a_medium.webp",
+      "webp_bytes": 4126,
+      "av1_mp4": "env_hex_trees_a_medium_av1.mp4",
+      "av1_bytes": 36230
+    },
+    {
+      "id": "env_hex_trees_a_small",
+      "webp": "env_hex_trees_a_small.webp",
+      "webp_bytes": 3682,
+      "av1_mp4": "env_hex_trees_a_small_av1.mp4",
+      "av1_bytes": 36245
+    },
+    {
+      "id": "env_hex_trees_b_cut",
+      "webp": "env_hex_trees_b_cut.webp",
+      "webp_bytes": 1432,
+      "av1_mp4": "env_hex_trees_b_cut_av1.mp4",
+      "av1_bytes": 21011
+    },
+    {
+      "id": "env_hex_trees_b_large",
+      "webp": "env_hex_trees_b_large.webp",
+      "webp_bytes": 3608,
+      "av1_mp4": "env_hex_trees_b_large_av1.mp4",
+      "av1_bytes": 32235
+    },
+    {
+      "id": "env_hex_trees_b_medium",
+      "webp": "env_hex_trees_b_medium.webp",
+      "webp_bytes": 3490,
+      "av1_mp4": "env_hex_trees_b_medium_av1.mp4",
+      "av1_bytes": 31187
+    },
+    {
+      "id": "env_hex_trees_b_small",
+      "webp": "env_hex_trees_b_small.webp",
+      "webp_bytes": 2996,
+      "av1_mp4": "env_hex_trees_b_small_av1.mp4",
+      "av1_bytes": 26660
+    },
+    {
+      "id": "prop_hex_barrel",
+      "webp": "prop_hex_barrel.webp",
+      "webp_bytes": 2740,
+      "av1_mp4": "prop_hex_barrel_av1.mp4",
+      "av1_bytes": 12258
+    },
+    {
+      "id": "prop_hex_bucket_arrows",
+      "webp": "prop_hex_bucket_arrows.webp",
+      "webp_bytes": 3290,
+      "av1_mp4": "prop_hex_bucket_arrows_av1.mp4",
+      "av1_bytes": 29659
+    },
+    {
+      "id": "prop_hex_bucket_empty",
+      "webp": "prop_hex_bucket_empty.webp",
+      "webp_bytes": 2180,
+      "av1_mp4": "prop_hex_bucket_empty_av1.mp4",
+      "av1_bytes": 8795
+    },
+    {
+      "id": "prop_hex_bucket_water",
+      "webp": "prop_hex_bucket_water.webp",
+      "webp_bytes": 2002,
+      "av1_mp4": "prop_hex_bucket_water_av1.mp4",
+      "av1_bytes": 8488
+    },
+    {
+      "id": "prop_hex_crate_a_big",
+      "webp": "prop_hex_crate_a_big.webp",
+      "webp_bytes": 734,
+      "av1_mp4": "prop_hex_crate_a_big_av1.mp4",
+      "av1_bytes": 14638
+    },
+    {
+      "id": "prop_hex_crate_a_small",
+      "webp": "prop_hex_crate_a_small.webp",
+      "webp_bytes": 756,
+      "av1_mp4": "prop_hex_crate_a_small_av1.mp4",
+      "av1_bytes": 15163
+    },
+    {
+      "id": "prop_hex_crate_b_big",
+      "webp": "prop_hex_crate_b_big.webp",
+      "webp_bytes": 734,
+      "av1_mp4": "prop_hex_crate_b_big_av1.mp4",
+      "av1_bytes": 14638
+    },
+    {
+      "id": "prop_hex_crate_b_small",
+      "webp": "prop_hex_crate_b_small.webp",
+      "webp_bytes": 756,
+      "av1_mp4": "prop_hex_crate_b_small_av1.mp4",
+      "av1_bytes": 15163
+    },
+    {
+      "id": "prop_hex_crate_long_a",
+      "webp": "prop_hex_crate_long_a.webp",
+      "webp_bytes": 1222,
+      "av1_mp4": "prop_hex_crate_long_a_av1.mp4",
+      "av1_bytes": 24688
+    },
+    {
+      "id": "prop_hex_crate_long_b",
+      "webp": "prop_hex_crate_long_b.webp",
+      "webp_bytes": 1222,
+      "av1_mp4": "prop_hex_crate_long_b_av1.mp4",
+      "av1_bytes": 24688
+    },
+    {
+      "id": "prop_hex_crate_long_c",
+      "webp": "prop_hex_crate_long_c.webp",
+      "webp_bytes": 1294,
+      "av1_mp4": "prop_hex_crate_long_c_av1.mp4",
+      "av1_bytes": 25781
+    },
+    {
+      "id": "prop_hex_crate_long_empty",
+      "webp": "prop_hex_crate_long_empty.webp",
+      "webp_bytes": 898,
+      "av1_mp4": "prop_hex_crate_long_empty_av1.mp4",
+      "av1_bytes": 23598
+    },
+    {
+      "id": "prop_hex_crate_open",
+      "webp": "prop_hex_crate_open.webp",
+      "webp_bytes": 1436,
+      "av1_mp4": "prop_hex_crate_open_av1.mp4",
+      "av1_bytes": 29488
+    },
+    {
+      "id": "prop_hex_flag_blue",
+      "webp": "prop_hex_flag_blue.webp",
+      "webp_bytes": 430,
+      "av1_mp4": "prop_hex_flag_blue_av1.mp4",
+      "av1_bytes": 20325
+    },
+    {
+      "id": "prop_hex_flag_green",
+      "webp": "prop_hex_flag_green.webp",
+      "webp_bytes": 430,
+      "av1_mp4": "prop_hex_flag_green_av1.mp4",
+      "av1_bytes": 20325
+    },
+    {
+      "id": "prop_hex_flag_red",
+      "webp": "prop_hex_flag_red.webp",
+      "webp_bytes": 430,
+      "av1_mp4": "prop_hex_flag_red_av1.mp4",
+      "av1_bytes": 20325
+    },
+    {
+      "id": "prop_hex_flag_yellow",
+      "webp": "prop_hex_flag_yellow.webp",
+      "webp_bytes": 430,
+      "av1_mp4": "prop_hex_flag_yellow_av1.mp4",
+      "av1_bytes": 20325
+    },
+    {
+      "id": "prop_hex_ladder",
+      "webp": "prop_hex_ladder.webp",
+      "webp_bytes": 1782,
+      "av1_mp4": "prop_hex_ladder_av1.mp4",
+      "av1_bytes": 22561
+    },
+    {
+      "id": "prop_hex_pallet",
+      "webp": "prop_hex_pallet.webp",
+      "webp_bytes": 1014,
+      "av1_mp4": "prop_hex_pallet_av1.mp4",
+      "av1_bytes": 25238
+    },
+    {
+      "id": "prop_hex_resource_lumber",
+      "webp": "prop_hex_resource_lumber.webp",
+      "webp_bytes": 962,
+      "av1_mp4": "prop_hex_resource_lumber_av1.mp4",
+      "av1_bytes": 25655
+    },
+    {
+      "id": "prop_hex_resource_stone",
+      "webp": "prop_hex_resource_stone.webp",
+      "webp_bytes": 2126,
+      "av1_mp4": "prop_hex_resource_stone_av1.mp4",
+      "av1_bytes": 26800
+    },
+    {
+      "id": "prop_hex_sack",
+      "webp": "prop_hex_sack.webp",
+      "webp_bytes": 1080,
+      "av1_mp4": "prop_hex_sack_av1.mp4",
+      "av1_bytes": 21330
+    },
+    {
+      "id": "prop_hex_target",
+      "webp": "prop_hex_target.webp",
+      "webp_bytes": 2098,
+      "av1_mp4": "prop_hex_target_av1.mp4",
+      "av1_bytes": 26886
+    },
+    {
+      "id": "dng_crates_stacked",
+      "webp": "dng_crates_stacked.webp",
+      "webp_bytes": 4056,
+      "av1_mp4": "dng_crates_stacked_av1.mp4",
+      "av1_bytes": 33231
+    },
+    {
+      "id": "dng_floor_grate_big",
+      "webp": "dng_floor_grate_big.webp",
+      "webp_bytes": 1968,
+      "av1_mp4": "dng_floor_grate_big_av1.mp4",
+      "av1_bytes": 20256
+    },
+    {
+      "id": "dng_floor_grate_big_open",
+      "webp": "dng_floor_grate_big_open.webp",
+      "webp_bytes": 1838,
+      "av1_mp4": "dng_floor_grate_big_open_av1.mp4",
+      "av1_bytes": 19222
+    },
+    {
+      "id": "dng_floor_grate_xl",
+      "webp": "dng_floor_grate_xl.webp",
+      "webp_bytes": 2078,
+      "av1_mp4": "dng_floor_grate_xl_av1.mp4",
+      "av1_bytes": 22679
+    },
+    {
+      "id": "dng_floor_grate_xl_open",
+      "webp": "dng_floor_grate_xl_open.webp",
+      "webp_bytes": 2032,
+      "av1_mp4": "dng_floor_grate_xl_open_av1.mp4",
+      "av1_bytes": 22033
+    },
+    {
+      "id": "dng_floor_grate",
+      "webp": "dng_floor_grate.webp",
+      "webp_bytes": 1068,
+      "av1_mp4": "dng_floor_grate_av1.mp4",
+      "av1_bytes": 22377
+    },
+    {
+      "id": "dng_floor_grate_open",
+      "webp": "dng_floor_grate_open.webp",
+      "webp_bytes": 1054,
+      "av1_mp4": "dng_floor_grate_open_av1.mp4",
+      "av1_bytes": 21249
+    },
+    {
+      "id": "dng_floor_large",
+      "webp": "dng_floor_large.webp",
+      "webp_bytes": 882,
+      "av1_mp4": "dng_floor_large_av1.mp4",
+      "av1_bytes": 14381
+    },
+    {
+      "id": "dng_floor_large_rocks",
+      "webp": "dng_floor_large_rocks.webp",
+      "webp_bytes": 1322,
+      "av1_mp4": "dng_floor_large_rocks_av1.mp4",
+      "av1_bytes": 21583
+    },
+    {
+      "id": "dng_floor_small",
+      "webp": "dng_floor_small.webp",
+      "webp_bytes": 768,
+      "av1_mp4": "dng_floor_small_av1.mp4",
+      "av1_bytes": 13434
+    },
+    {
+      "id": "dng_floor_small_broken_a",
+      "webp": "dng_floor_small_broken_a.webp",
+      "webp_bytes": 934,
+      "av1_mp4": "dng_floor_small_broken_a_av1.mp4",
+      "av1_bytes": 14403
+    },
+    {
+      "id": "dng_floor_small_broken_b",
+      "webp": "dng_floor_small_broken_b.webp",
+      "webp_bytes": 862,
+      "av1_mp4": "dng_floor_small_broken_b_av1.mp4",
+      "av1_bytes": 14043
+    },
+    {
+      "id": "dng_floor_small_corner",
+      "webp": "dng_floor_small_corner.webp",
+      "webp_bytes": 858,
+      "av1_mp4": "dng_floor_small_corner_av1.mp4",
+      "av1_bytes": 14648
+    },
+    {
+      "id": "dng_floor_small_deco",
+      "webp": "dng_floor_small_deco.webp",
+      "webp_bytes": 1636,
+      "av1_mp4": "dng_floor_small_deco_av1.mp4",
+      "av1_bytes": 24291
+    },
+    {
+      "id": "dng_floor_weeds_a",
+      "webp": "dng_floor_weeds_a.webp",
+      "webp_bytes": 1668,
+      "av1_mp4": "dng_floor_weeds_a_av1.mp4",
+      "av1_bytes": 23842
+    },
+    {
+      "id": "dng_floor_weeds_b",
+      "webp": "dng_floor_weeds_b.webp",
+      "webp_bytes": 1350,
+      "av1_mp4": "dng_floor_weeds_b_av1.mp4",
+      "av1_bytes": 21297
+    },
+    {
+      "id": "dng_keg_decorated",
+      "webp": "dng_keg_decorated.webp",
+      "webp_bytes": 3780,
+      "av1_mp4": "dng_keg_decorated_av1.mp4",
+      "av1_bytes": 31862
+    },
+    {
+      "id": "dng_shelf_large",
+      "webp": "dng_shelf_large.webp",
+      "webp_bytes": 764,
+      "av1_mp4": "dng_shelf_large_av1.mp4",
+      "av1_bytes": 14015
+    },
+    {
+      "id": "dng_shelf_small",
+      "webp": "dng_shelf_small.webp",
+      "webp_bytes": 756,
+      "av1_mp4": "dng_shelf_small_av1.mp4",
+      "av1_bytes": 13811
+    },
+    {
+      "id": "dng_shelf_candles",
+      "webp": "dng_shelf_candles.webp",
+      "webp_bytes": 2078,
+      "av1_mp4": "dng_shelf_candles_av1.mp4",
+      "av1_bytes": 21852
+    },
+    {
+      "id": "dng_stairs",
+      "webp": "dng_stairs.webp",
+      "webp_bytes": 2282,
+      "av1_mp4": "dng_stairs_av1.mp4",
+      "av1_bytes": 25277
+    },
+    {
+      "id": "dng_stairs_narrow",
+      "webp": "dng_stairs_narrow.webp",
+      "webp_bytes": 1952,
+      "av1_mp4": "dng_stairs_narrow_av1.mp4",
+      "av1_bytes": 24370
+    },
+    {
+      "id": "dng_stairs_wall_left",
+      "webp": "dng_stairs_wall_left.webp",
+      "webp_bytes": 1804,
+      "av1_mp4": "dng_stairs_wall_left_av1.mp4",
+      "av1_bytes": 25970
+    },
+    {
+      "id": "dng_stairs_wall_right",
+      "webp": "dng_stairs_wall_right.webp",
+      "webp_bytes": 1710,
+      "av1_mp4": "dng_stairs_wall_right_av1.mp4",
+      "av1_bytes": 25028
+    },
+    {
+      "id": "dng_stairs_walled",
+      "webp": "dng_stairs_walled.webp",
+      "webp_bytes": 1772,
+      "av1_mp4": "dng_stairs_walled_av1.mp4",
+      "av1_bytes": 24310
+    },
+    {
+      "id": "dng_stairs_wide",
+      "webp": "dng_stairs_wide.webp",
+      "webp_bytes": 1816,
+      "av1_mp4": "dng_stairs_wide_av1.mp4",
+      "av1_bytes": 24609
+    },
+    {
+      "id": "dng_stairs_wood",
+      "webp": "dng_stairs_wood.webp",
+      "webp_bytes": 1438,
+      "av1_mp4": "dng_stairs_wood_av1.mp4",
+      "av1_bytes": 24162
+    },
+    {
+      "id": "dng_stairs_wood_deco",
+      "webp": "dng_stairs_wood_deco.webp",
+      "webp_bytes": 1436,
+      "av1_mp4": "dng_stairs_wood_deco_av1.mp4",
+      "av1_bytes": 30793
+    },
+    {
+      "id": "dng_table_long_broken",
+      "webp": "dng_table_long_broken.webp",
+      "webp_bytes": 1622,
+      "av1_mp4": "dng_table_long_broken_av1.mp4",
+      "av1_bytes": 25433
+    },
+    {
+      "id": "dng_table_long_deco_a",
+      "webp": "dng_table_long_deco_a.webp",
+      "webp_bytes": 2730,
+      "av1_mp4": "dng_table_long_deco_a_av1.mp4",
+      "av1_bytes": 29063
+    },
+    {
+      "id": "dng_table_long_deco_c",
+      "webp": "dng_table_long_deco_c.webp",
+      "webp_bytes": 4150,
+      "av1_mp4": "dng_table_long_deco_c_av1.mp4",
+      "av1_bytes": 38725
+    },
+    {
+      "id": "dng_table_long_cloth",
+      "webp": "dng_table_long_cloth.webp",
+      "webp_bytes": 1580,
+      "av1_mp4": "dng_table_long_cloth_av1.mp4",
+      "av1_bytes": 22006
+    },
+    {
+      "id": "dng_table_med_deco_a",
+      "webp": "dng_table_med_deco_a.webp",
+      "webp_bytes": 3928,
+      "av1_mp4": "dng_table_med_deco_a_av1.mp4",
+      "av1_bytes": 30508
+    },
+    {
+      "id": "dng_table_med_cloth",
+      "webp": "dng_table_med_cloth.webp",
+      "webp_bytes": 2170,
+      "av1_mp4": "dng_table_med_cloth_av1.mp4",
+      "av1_bytes": 23232
+    },
+    {
+      "id": "dng_banner_pat_a_blue",
+      "webp": "dng_banner_pat_a_blue.webp",
+      "webp_bytes": 1312,
+      "av1_mp4": "dng_banner_pat_a_blue_av1.mp4",
+      "av1_bytes": 11963
+    },
+    {
+      "id": "dng_banner_pat_a_green",
+      "webp": "dng_banner_pat_a_green.webp",
+      "webp_bytes": 1406,
+      "av1_mp4": "dng_banner_pat_a_green_av1.mp4",
+      "av1_bytes": 12362
+    },
+    {
+      "id": "dng_banner_pat_a_red",
+      "webp": "dng_banner_pat_a_red.webp",
+      "webp_bytes": 1426,
+      "av1_mp4": "dng_banner_pat_a_red_av1.mp4",
+      "av1_bytes": 12825
+    },
+    {
+      "id": "dng_banner_pat_a_yellow",
+      "webp": "dng_banner_pat_a_yellow.webp",
+      "webp_bytes": 1438,
+      "av1_mp4": "dng_banner_pat_a_yellow_av1.mp4",
+      "av1_bytes": 12904
+    },
+    {
+      "id": "dng_banner_pat_b_blue",
+      "webp": "dng_banner_pat_b_blue.webp",
+      "webp_bytes": 1184,
+      "av1_mp4": "dng_banner_pat_b_blue_av1.mp4",
+      "av1_bytes": 11328
+    },
+    {
+      "id": "dng_banner_pat_b_green",
+      "webp": "dng_banner_pat_b_green.webp",
+      "webp_bytes": 1236,
+      "av1_mp4": "dng_banner_pat_b_green_av1.mp4",
+      "av1_bytes": 11410
+    },
+    {
+      "id": "dng_banner_pat_b_red",
+      "webp": "dng_banner_pat_b_red.webp",
+      "webp_bytes": 1274,
+      "av1_mp4": "dng_banner_pat_b_red_av1.mp4",
+      "av1_bytes": 11438
+    },
+    {
+      "id": "dng_banner_pat_b_yellow",
+      "webp": "dng_banner_pat_b_yellow.webp",
+      "webp_bytes": 1332,
+      "av1_mp4": "dng_banner_pat_b_yellow_av1.mp4",
+      "av1_bytes": 11937
+    },
+    {
+      "id": "dng_banner_pat_c_blue",
+      "webp": "dng_banner_pat_c_blue.webp",
+      "webp_bytes": 1292,
+      "av1_mp4": "dng_banner_pat_c_blue_av1.mp4",
+      "av1_bytes": 11393
+    },
+    {
+      "id": "dng_banner_pat_c_green",
+      "webp": "dng_banner_pat_c_green.webp",
+      "webp_bytes": 1352,
+      "av1_mp4": "dng_banner_pat_c_green_av1.mp4",
+      "av1_bytes": 11554
+    },
+    {
+      "id": "dng_banner_pat_c_red",
+      "webp": "dng_banner_pat_c_red.webp",
+      "webp_bytes": 1368,
+      "av1_mp4": "dng_banner_pat_c_red_av1.mp4",
+      "av1_bytes": 11721
+    },
+    {
+      "id": "dng_banner_pat_c_yellow",
+      "webp": "dng_banner_pat_c_yellow.webp",
+      "webp_bytes": 1396,
+      "av1_mp4": "dng_banner_pat_c_yellow_av1.mp4",
+      "av1_bytes": 12217
+    },
+    {
+      "id": "dng_banner_shield_brown",
+      "webp": "dng_banner_shield_brown.webp",
+      "webp_bytes": 3058,
+      "av1_mp4": "dng_banner_shield_brown_av1.mp4",
+      "av1_bytes": 20982
+    },
+    {
+      "id": "dng_banner_shield_white",
+      "webp": "dng_banner_shield_white.webp",
+      "webp_bytes": 2756,
+      "av1_mp4": "dng_banner_shield_white_av1.mp4",
+      "av1_bytes": 21385
+    },
+    {
+      "id": "dng_barrier_column",
+      "webp": "dng_barrier_column.webp",
+      "webp_bytes": 940,
+      "av1_mp4": "dng_barrier_column_av1.mp4",
+      "av1_bytes": 18561
+    },
+    {
+      "id": "dng_bed_floor",
+      "webp": "dng_bed_floor.webp",
+      "webp_bytes": 1188,
+      "av1_mp4": "dng_bed_floor_av1.mp4",
+      "av1_bytes": 20166
+    },
+    {
+      "id": "dng_bottle_a_brown",
+      "webp": "dng_bottle_a_brown.webp",
+      "webp_bytes": 1548,
+      "av1_mp4": "dng_bottle_a_brown_av1.mp4",
+      "av1_bytes": 9313
+    },
+    {
+      "id": "dng_bottle_a_lab_brown",
+      "webp": "dng_bottle_a_lab_brown.webp",
+      "webp_bytes": 1756,
+      "av1_mp4": "dng_bottle_a_lab_brown_av1.mp4",
+      "av1_bytes": 10988
+    },
+    {
+      "id": "dng_bottle_b_green",
+      "webp": "dng_bottle_b_green.webp",
+      "webp_bytes": 1662,
+      "av1_mp4": "dng_bottle_b_green_av1.mp4",
+      "av1_bytes": 10260
+    },
+    {
+      "id": "dng_bottle_c_brown",
+      "webp": "dng_bottle_c_brown.webp",
+      "webp_bytes": 2250,
+      "av1_mp4": "dng_bottle_c_brown_av1.mp4",
+      "av1_bytes": 11711
+    },
+    {
+      "id": "dng_candle_plain",
+      "webp": "dng_candle_plain.webp",
+      "webp_bytes": 1142,
+      "av1_mp4": "dng_candle_plain_av1.mp4",
+      "av1_bytes": 8572
+    },
+    {
+      "id": "dng_candle_melted",
+      "webp": "dng_candle_melted.webp",
+      "webp_bytes": 1284,
+      "av1_mp4": "dng_candle_melted_av1.mp4",
+      "av1_bytes": 14995
+    },
+    {
+      "id": "dng_candle_thin",
+      "webp": "dng_candle_thin.webp",
+      "webp_bytes": 850,
+      "av1_mp4": "dng_candle_thin_av1.mp4",
+      "av1_bytes": 6969
+    },
+    {
+      "id": "dng_barrel_large_deco",
+      "webp": "dng_barrel_large_deco.webp",
+      "webp_bytes": 3752,
+      "av1_mp4": "dng_barrel_large_deco_av1.mp4",
+      "av1_bytes": 22802
+    },
+    {
+      "id": "dng_table_med_broken",
+      "webp": "dng_table_med_broken.webp",
+      "webp_bytes": 2330,
+      "av1_mp4": "dng_table_med_broken_av1.mp4",
+      "av1_bytes": 24665
+    },
+    {
+      "id": "dng_table_cloth_deco",
+      "webp": "dng_table_cloth_deco.webp",
+      "webp_bytes": 2892,
+      "av1_mp4": "dng_table_cloth_deco_av1.mp4",
+      "av1_bytes": 31396
+    },
+    {
+      "id": "space_rover_1",
+      "webp": "space_rover_1.webp",
+      "webp_bytes": 1526,
+      "av1_mp4": "space_rover_1_av1.mp4",
+      "av1_bytes": 26415
+    },
+    {
+      "id": "space_rover_2",
+      "webp": "space_rover_2.webp",
+      "webp_bytes": 1214,
+      "av1_mp4": "space_rover_2_av1.mp4",
+      "av1_bytes": 25310
+    },
+    {
+      "id": "space_rover_round",
+      "webp": "space_rover_round.webp",
+      "webp_bytes": 1356,
+      "av1_mp4": "space_rover_round_av1.mp4",
+      "av1_bytes": 20630
+    },
+    {
+      "id": "space_spaceship_barbarathebee",
+      "webp": "space_spaceship_barbarathebee.webp",
+      "webp_bytes": 2814,
+      "av1_mp4": "space_spaceship_barbarathebee_av1.mp4",
+      "av1_bytes": 32471
+    },
+    {
+      "id": "space_spaceship_fernandotheflamingo",
+      "webp": "space_spaceship_fernandotheflamingo.webp",
+      "webp_bytes": 1388,
+      "av1_mp4": "space_spaceship_fernandotheflamingo_av1.mp4",
+      "av1_bytes": 23797
+    },
+    {
+      "id": "space_spaceship_finnthefrog",
+      "webp": "space_spaceship_finnthefrog.webp",
+      "webp_bytes": 2086,
+      "av1_mp4": "space_spaceship_finnthefrog_av1.mp4",
+      "av1_bytes": 25436
+    },
+    {
+      "id": "space_spaceship_raetheredpanda",
+      "webp": "space_spaceship_raetheredpanda.webp",
+      "webp_bytes": 1284,
+      "av1_mp4": "space_spaceship_raetheredpanda_av1.mp4",
+      "av1_bytes": 24158
+    },
+    {
+      "id": "space_env_base_large",
+      "webp": "space_env_base_large.webp",
+      "webp_bytes": 2580,
+      "av1_mp4": "space_env_base_large_av1.mp4",
+      "av1_bytes": 14713
+    },
+    {
+      "id": "space_env_building_l",
+      "webp": "space_env_building_l.webp",
+      "webp_bytes": 2682,
+      "av1_mp4": "space_env_building_l_av1.mp4",
+      "av1_bytes": 26837
+    },
+    {
+      "id": "space_env_bush_1",
+      "webp": "space_env_bush_1.webp",
+      "webp_bytes": 3064,
+      "av1_mp4": "space_env_bush_1_av1.mp4",
+      "av1_bytes": 25369
+    },
+    {
+      "id": "space_env_bush_2",
+      "webp": "space_env_bush_2.webp",
+      "webp_bytes": 2876,
+      "av1_mp4": "space_env_bush_2_av1.mp4",
+      "av1_bytes": 24703
+    },
+    {
+      "id": "space_env_connector",
+      "webp": "space_env_connector.webp",
+      "webp_bytes": 1014,
+      "av1_mp4": "space_env_connector_av1.mp4",
+      "av1_bytes": 20687
+    },
+    {
+      "id": "space_env_geodesicdome",
+      "webp": "space_env_geodesicdome.webp",
+      "webp_bytes": 3858,
+      "av1_mp4": "space_env_geodesicdome_av1.mp4",
+      "av1_bytes": 27281
+    },
+    {
+      "id": "space_env_grass_1",
+      "webp": "space_env_grass_1.webp",
+      "webp_bytes": 3406,
+      "av1_mp4": "space_env_grass_1_av1.mp4",
+      "av1_bytes": 30188
+    },
+    {
+      "id": "space_env_grass_2",
+      "webp": "space_env_grass_2.webp",
+      "webp_bytes": 1602,
+      "av1_mp4": "space_env_grass_2_av1.mp4",
+      "av1_bytes": 21688
+    },
+    {
+      "id": "space_env_house_cylinder",
+      "webp": "space_env_house_cylinder.webp",
+      "webp_bytes": 1762,
+      "av1_mp4": "space_env_house_cylinder_av1.mp4",
+      "av1_bytes": 9641
+    },
+    {
+      "id": "space_env_house_door",
+      "webp": "space_env_house_door.webp",
+      "webp_bytes": 1232,
+      "av1_mp4": "space_env_house_door_av1.mp4",
+      "av1_bytes": 13746
+    },
+    {
+      "id": "space_env_house_long",
+      "webp": "space_env_house_long.webp",
+      "webp_bytes": 1832,
+      "av1_mp4": "space_env_house_long_av1.mp4",
+      "av1_bytes": 23818
+    },
+    {
+      "id": "space_env_house_open",
+      "webp": "space_env_house_open.webp",
+      "webp_bytes": 2786,
+      "av1_mp4": "space_env_house_open_av1.mp4",
+      "av1_bytes": 21291
+    },
+    {
+      "id": "space_env_house_single",
+      "webp": "space_env_house_single.webp",
+      "webp_bytes": 2814,
+      "av1_mp4": "space_env_house_single_av1.mp4",
+      "av1_bytes": 16699
+    },
+    {
+      "id": "space_env_metalsupport",
+      "webp": "space_env_metalsupport.webp",
+      "webp_bytes": 298,
+      "av1_mp4": "space_env_metalsupport_av1.mp4",
+      "av1_bytes": 19196
+    },
+    {
+      "id": "space_env_planet_1",
+      "webp": "space_env_planet_1.webp",
+      "webp_bytes": 2176,
+      "av1_mp4": "space_env_planet_1_av1.mp4",
+      "av1_bytes": 19257
+    },
+    {
+      "id": "space_env_planet_10",
+      "webp": "space_env_planet_10.webp",
+      "webp_bytes": 3568,
+      "av1_mp4": "space_env_planet_10_av1.mp4",
+      "av1_bytes": 24854
+    },
+    {
+      "id": "nat_birchtree_1",
+      "webp": "nat_birchtree_1.webp",
+      "webp_bytes": 4174,
+      "av1_mp4": "nat_birchtree_1_av1.mp4",
+      "av1_bytes": 37756
+    },
+    {
+      "id": "nat_birchtree_2",
+      "webp": "nat_birchtree_2.webp",
+      "webp_bytes": 3510,
+      "av1_mp4": "nat_birchtree_2_av1.mp4",
+      "av1_bytes": 36552
+    },
+    {
+      "id": "nat_birchtree_3",
+      "webp": "nat_birchtree_3.webp",
+      "webp_bytes": 4608,
+      "av1_mp4": "nat_birchtree_3_av1.mp4",
+      "av1_bytes": 39377
+    },
+    {
+      "id": "nat_birchtree_4",
+      "webp": "nat_birchtree_4.webp",
+      "webp_bytes": 4062,
+      "av1_mp4": "nat_birchtree_4_av1.mp4",
+      "av1_bytes": 37463
+    },
+    {
+      "id": "nat_birchtree_5",
+      "webp": "nat_birchtree_5.webp",
+      "webp_bytes": 3812,
+      "av1_mp4": "nat_birchtree_5_av1.mp4",
+      "av1_bytes": 41222
+    },
+    {
+      "id": "nat_bush",
+      "webp": "nat_bush.webp",
+      "webp_bytes": 2594,
+      "av1_mp4": "nat_bush_av1.mp4",
+      "av1_bytes": 26539
+    },
+    {
+      "id": "nat_bush_flowers",
+      "webp": "nat_bush_flowers.webp",
+      "webp_bytes": 3070,
+      "av1_mp4": "nat_bush_flowers_av1.mp4",
+      "av1_bytes": 33042
+    },
+    {
+      "id": "nat_bush_large",
+      "webp": "nat_bush_large.webp",
+      "webp_bytes": 2210,
+      "av1_mp4": "nat_bush_large_av1.mp4",
+      "av1_bytes": 27053
+    },
+    {
+      "id": "nat_bush_large_flowers",
+      "webp": "nat_bush_large_flowers.webp",
+      "webp_bytes": 3004,
+      "av1_mp4": "nat_bush_large_flowers_av1.mp4",
+      "av1_bytes": 31820
+    },
+    {
+      "id": "nat_bush_small",
+      "webp": "nat_bush_small.webp",
+      "webp_bytes": 1632,
+      "av1_mp4": "nat_bush_small_av1.mp4",
+      "av1_bytes": 22632
+    },
+    {
+      "id": "nat_bush_small_flowers",
+      "webp": "nat_bush_small_flowers.webp",
+      "webp_bytes": 2260,
+      "av1_mp4": "nat_bush_small_flowers_av1.mp4",
+      "av1_bytes": 27280
+    },
+    {
+      "id": "nat_deadtree_1",
+      "webp": "nat_deadtree_1.webp",
+      "webp_bytes": 2360,
+      "av1_mp4": "nat_deadtree_1_av1.mp4",
+      "av1_bytes": 24642
+    },
+    {
+      "id": "nat_deadtree_2",
+      "webp": "nat_deadtree_2.webp",
+      "webp_bytes": 3030,
+      "av1_mp4": "nat_deadtree_2_av1.mp4",
+      "av1_bytes": 27329
+    },
+    {
+      "id": "nat_deadtree_3",
+      "webp": "nat_deadtree_3.webp",
+      "webp_bytes": 3484,
+      "av1_mp4": "nat_deadtree_3_av1.mp4",
+      "av1_bytes": 30082
+    },
+    {
+      "id": "nat_deadtree_4",
+      "webp": "nat_deadtree_4.webp",
+      "webp_bytes": 3294,
+      "av1_mp4": "nat_deadtree_4_av1.mp4",
+      "av1_bytes": 28822
+    },
+    {
+      "id": "nat_deadtree_5",
+      "webp": "nat_deadtree_5.webp",
+      "webp_bytes": 2240,
+      "av1_mp4": "nat_deadtree_5_av1.mp4",
+      "av1_bytes": 24195
+    },
+    {
+      "id": "nat_flower_1",
+      "webp": "nat_flower_1.webp",
+      "webp_bytes": 1956,
+      "av1_mp4": "nat_flower_1_av1.mp4",
+      "av1_bytes": 26832
+    },
+    {
+      "id": "nat_flower_1_clump",
+      "webp": "nat_flower_1_clump.webp",
+      "webp_bytes": 3982,
+      "av1_mp4": "nat_flower_1_clump_av1.mp4",
+      "av1_bytes": 40477
+    },
+    {
+      "id": "nat_flower_2",
+      "webp": "nat_flower_2.webp",
+      "webp_bytes": 1090,
+      "av1_mp4": "nat_flower_2_av1.mp4",
+      "av1_bytes": 13928
+    },
+    {
+      "id": "nat_flower_2_clump",
+      "webp": "nat_flower_2_clump.webp",
+      "webp_bytes": 2616,
+      "av1_mp4": "nat_flower_2_clump_av1.mp4",
+      "av1_bytes": 25591
+    },
+    {
+      "id": "nat_flower_3_clump",
+      "webp": "nat_flower_3_clump.webp",
+      "webp_bytes": 2616,
+      "av1_mp4": "nat_flower_3_clump_av1.mp4",
+      "av1_bytes": 25591
+    },
+    {
+      "id": "nat_flower_4_clump",
+      "webp": "nat_flower_4_clump.webp",
+      "webp_bytes": 2616,
+      "av1_mp4": "nat_flower_4_clump_av1.mp4",
+      "av1_bytes": 25591
+    },
+    {
+      "id": "nat_flower_5_clump",
+      "webp": "nat_flower_5_clump.webp",
+      "webp_bytes": 2616,
+      "av1_mp4": "nat_flower_5_clump_av1.mp4",
+      "av1_bytes": 25591
+    },
+    {
+      "id": "nat_grass_large",
+      "webp": "nat_grass_large.webp",
+      "webp_bytes": 4970,
+      "av1_mp4": "nat_grass_large_av1.mp4",
+      "av1_bytes": 27204
+    },
+    {
+      "id": "nat_grass_large_extruded",
+      "webp": "nat_grass_large_extruded.webp",
+      "webp_bytes": 4932,
+      "av1_mp4": "nat_grass_large_extruded_av1.mp4",
+      "av1_bytes": 33510
+    },
+    {
+      "id": "furn_q_bed",
+      "webp": "furn_q_bed.webp",
+      "webp_bytes": 1278,
+      "av1_mp4": "furn_q_bed_av1.mp4",
+      "av1_bytes": 21135
+    },
+    {
+      "id": "furn_q_bedking",
+      "webp": "furn_q_bedking.webp",
+      "webp_bytes": 1264,
+      "av1_mp4": "furn_q_bedking_av1.mp4",
+      "av1_bytes": 20742
+    },
+    {
+      "id": "furn_q_bookcase",
+      "webp": "furn_q_bookcase.webp",
+      "webp_bytes": 736,
+      "av1_mp4": "furn_q_bookcase_av1.mp4",
+      "av1_bytes": 16516
+    },
+    {
+      "id": "furn_q_bookcasebooks",
+      "webp": "furn_q_bookcasebooks.webp",
+      "webp_bytes": 736,
+      "av1_mp4": "furn_q_bookcasebooks_av1.mp4",
+      "av1_bytes": 19763
+    },
+    {
+      "id": "furn_q_bookcaselarge",
+      "webp": "furn_q_bookcaselarge.webp",
+      "webp_bytes": 736,
+      "av1_mp4": "furn_q_bookcaselarge_av1.mp4",
+      "av1_bytes": 19040
+    },
+    {
+      "id": "furn_q_bookcaselargebooks",
+      "webp": "furn_q_bookcaselargebooks.webp",
+      "webp_bytes": 736,
+      "av1_mp4": "furn_q_bookcaselargebooks_av1.mp4",
+      "av1_bytes": 30155
+    },
+    {
+      "id": "furn_q_chair",
+      "webp": "furn_q_chair.webp",
+      "webp_bytes": 820,
+      "av1_mp4": "furn_q_chair_av1.mp4",
+      "av1_bytes": 14499
+    },
+    {
+      "id": "furn_q_chaircushioned",
+      "webp": "furn_q_chaircushioned.webp",
+      "webp_bytes": 902,
+      "av1_mp4": "furn_q_chaircushioned_av1.mp4",
+      "av1_bytes": 15978
+    },
+    {
+      "id": "furn_q_chairhandle",
+      "webp": "furn_q_chairhandle.webp",
+      "webp_bytes": 1244,
+      "av1_mp4": "furn_q_chairhandle_av1.mp4",
+      "av1_bytes": 19422
+    },
+    {
+      "id": "furn_q_closet",
+      "webp": "furn_q_closet.webp",
+      "webp_bytes": 772,
+      "av1_mp4": "furn_q_closet_av1.mp4",
+      "av1_bytes": 16305
+    },
+    {
+      "id": "furn_q_closet2",
+      "webp": "furn_q_closet2.webp",
+      "webp_bytes": 962,
+      "av1_mp4": "furn_q_closet2_av1.mp4",
+      "av1_bytes": 18825
+    },
+    {
+      "id": "furn_q_coffeetable",
+      "webp": "furn_q_coffeetable.webp",
+      "webp_bytes": 768,
+      "av1_mp4": "furn_q_coffeetable_av1.mp4",
+      "av1_bytes": 13970
+    },
+    {
+      "id": "furn_q_coffeetable2",
+      "webp": "furn_q_coffeetable2.webp",
+      "webp_bytes": 952,
+      "av1_mp4": "furn_q_coffeetable2_av1.mp4",
+      "av1_bytes": 18434
+    },
+    {
+      "id": "furn_q_lamp",
+      "webp": "furn_q_lamp.webp",
+      "webp_bytes": 740,
+      "av1_mp4": "furn_q_lamp_av1.mp4",
+      "av1_bytes": 6671
+    },
+    {
+      "id": "furn_q_lamp2",
+      "webp": "furn_q_lamp2.webp",
+      "webp_bytes": 740,
+      "av1_mp4": "furn_q_lamp2_av1.mp4",
+      "av1_bytes": 6671
+    },
+    {
+      "id": "furn_q_plant",
+      "webp": "furn_q_plant.webp",
+      "webp_bytes": 1122,
+      "av1_mp4": "furn_q_plant_av1.mp4",
+      "av1_bytes": 19224
+    },
+    {
+      "id": "furn_q_sofa",
+      "webp": "furn_q_sofa.webp",
+      "webp_bytes": 1020,
+      "av1_mp4": "furn_q_sofa_av1.mp4",
+      "av1_bytes": 21430
+    },
+    {
+      "id": "furn_q_sofadouble",
+      "webp": "furn_q_sofadouble.webp",
+      "webp_bytes": 856,
+      "av1_mp4": "furn_q_sofadouble_av1.mp4",
+      "av1_bytes": 21852
+    },
+    {
+      "id": "furn_q_sofalong",
+      "webp": "furn_q_sofalong.webp",
+      "webp_bytes": 822,
+      "av1_mp4": "furn_q_sofalong_av1.mp4",
+      "av1_bytes": 21947
+    },
+    {
+      "id": "furn_q_stool",
+      "webp": "furn_q_stool.webp",
+      "webp_bytes": 1514,
+      "av1_mp4": "furn_q_stool_av1.mp4",
+      "av1_bytes": 18389
+    },
+    {
+      "id": "furn_q_table",
+      "webp": "furn_q_table.webp",
+      "webp_bytes": 1004,
+      "av1_mp4": "furn_q_table_av1.mp4",
+      "av1_bytes": 12979
+    },
+    {
+      "id": "furn_q_vase",
+      "webp": "furn_q_vase.webp",
+      "webp_bytes": 1754,
+      "av1_mp4": "furn_q_vase_av1.mp4",
+      "av1_bytes": 7256
+    },
+    {
+      "id": "furn_q_vase2",
+      "webp": "furn_q_vase2.webp",
+      "webp_bytes": 1788,
+      "av1_mp4": "furn_q_vase2_av1.mp4",
+      "av1_bytes": 7519
+    },
+    {
+      "id": "street_sign_noparking",
+      "webp": "street_sign_noparking.webp",
+      "webp_bytes": 404,
+      "av1_mp4": "street_sign_noparking_av1.mp4",
+      "av1_bytes": 12825
+    },
+    {
+      "id": "street_sign_stop",
+      "webp": "street_sign_stop.webp",
+      "webp_bytes": 384,
+      "av1_mp4": "street_sign_stop_av1.mp4",
+      "av1_bytes": 13054
+    },
+    {
+      "id": "street_sign_triangle",
+      "webp": "street_sign_triangle.webp",
+      "webp_bytes": 430,
+      "av1_mp4": "street_sign_triangle_av1.mp4",
+      "av1_bytes": 12312
+    },
+    {
+      "id": "street_street_3way",
+      "webp": "street_street_3way.webp",
+      "webp_bytes": 1790,
+      "av1_mp4": "street_street_3way_av1.mp4",
+      "av1_bytes": 25311
+    },
+    {
+      "id": "street_street_3way_2",
+      "webp": "street_street_3way_2.webp",
+      "webp_bytes": 980,
+      "av1_mp4": "street_street_3way_2_av1.mp4",
+      "av1_bytes": 19562
+    },
+    {
+      "id": "street_street_4way",
+      "webp": "street_street_4way.webp",
+      "webp_bytes": 1896,
+      "av1_mp4": "street_street_4way_av1.mp4",
+      "av1_bytes": 26467
+    },
+    {
+      "id": "street_street_4way_2",
+      "webp": "street_street_4way_2.webp",
+      "webp_bytes": 1012,
+      "av1_mp4": "street_street_4way_2_av1.mp4",
+      "av1_bytes": 19299
+    },
+    {
+      "id": "street_street_bridge",
+      "webp": "street_street_bridge.webp",
+      "webp_bytes": 1428,
+      "av1_mp4": "street_street_bridge_av1.mp4",
+      "av1_bytes": 29026
+    },
+    {
+      "id": "street_street_bridge_ramp",
+      "webp": "street_street_bridge_ramp.webp",
+      "webp_bytes": 1980,
+      "av1_mp4": "street_street_bridge_ramp_av1.mp4",
+      "av1_bytes": 29858
+    },
+    {
+      "id": "street_street_bridge_underpass",
+      "webp": "street_street_bridge_underpass.webp",
+      "webp_bytes": 1568,
+      "av1_mp4": "street_street_bridge_underpass_av1.mp4",
+      "av1_bytes": 31104
+    },
+    {
+      "id": "street_street_bridge_water",
+      "webp": "street_street_bridge_water.webp",
+      "webp_bytes": 1702,
+      "av1_mp4": "street_street_bridge_water_av1.mp4",
+      "av1_bytes": 30242
+    },
+    {
+      "id": "street_street_bridge_waterramp",
+      "webp": "street_street_bridge_waterramp.webp",
+      "webp_bytes": 1686,
+      "av1_mp4": "street_street_bridge_waterramp_av1.mp4",
+      "av1_bytes": 31281
+    },
+    {
+      "id": "street_street_curve",
+      "webp": "street_street_curve.webp",
+      "webp_bytes": 1188,
+      "av1_mp4": "street_street_curve_av1.mp4",
+      "av1_bytes": 21135
+    },
+    {
+      "id": "street_street_deadend",
+      "webp": "street_street_deadend.webp",
+      "webp_bytes": 722,
+      "av1_mp4": "street_street_deadend_av1.mp4",
+      "av1_bytes": 20198
+    },
+    {
+      "id": "street_street_elevated",
+      "webp": "street_street_elevated.webp",
+      "webp_bytes": 692,
+      "av1_mp4": "street_street_elevated_av1.mp4",
+      "av1_bytes": 21871
+    },
+    {
+      "id": "street_street_elevated_ramp",
+      "webp": "street_street_elevated_ramp.webp",
+      "webp_bytes": 958,
+      "av1_mp4": "street_street_elevated_ramp_av1.mp4",
+      "av1_bytes": 24969
+    },
+    {
+      "id": "street_street_empty",
+      "webp": "street_street_empty.webp",
+      "webp_bytes": 562,
+      "av1_mp4": "street_street_empty_av1.mp4",
+      "av1_bytes": 13053
+    },
+    {
+      "id": "street_street_empty_water",
+      "webp": "street_street_empty_water.webp",
+      "webp_bytes": 674,
+      "av1_mp4": "street_street_empty_water_av1.mp4",
+      "av1_bytes": 13201
+    },
+    {
+      "id": "street_street_straight",
+      "webp": "street_street_straight.webp",
+      "webp_bytes": 754,
+      "av1_mp4": "street_street_straight_av1.mp4",
+      "av1_bytes": 22611
+    },
+    {
+      "id": "street_streetlight_double",
+      "webp": "street_streetlight_double.webp",
+      "webp_bytes": 630,
+      "av1_mp4": "street_streetlight_double_av1.mp4",
+      "av1_bytes": 8512
+    },
+    {
+      "id": "street_streetlight_single",
+      "webp": "street_streetlight_single.webp",
+      "webp_bytes": 646,
+      "av1_mp4": "street_streetlight_single_av1.mp4",
+      "av1_bytes": 2896
+    },
+    {
+      "id": "street_streetlight_triple",
+      "webp": "street_streetlight_triple.webp",
+      "webp_bytes": 808,
+      "av1_mp4": "street_streetlight_triple_av1.mp4",
+      "av1_bytes": 9801
+    },
+    {
+      "id": "street_trafficlight",
+      "webp": "street_trafficlight.webp",
+      "webp_bytes": 658,
+      "av1_mp4": "street_trafficlight_av1.mp4",
+      "av1_bytes": 11018
+    },
+    {
+      "id": "street_trafficlight_2",
+      "webp": "street_trafficlight_2.webp",
+      "webp_bytes": 596,
+      "av1_mp4": "street_trafficlight_2_av1.mp4",
+      "av1_bytes": 14009
+    },
+    {
+      "id": "mega_birch_1",
+      "webp": "mega_birch_1.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_birch_1_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_birch_2",
+      "webp": "mega_birch_2.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_birch_2_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_birch_3",
+      "webp": "mega_birch_3.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_birch_3_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_birch_4",
+      "webp": "mega_birch_4.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_birch_4_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_birch_5",
+      "webp": "mega_birch_5.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_birch_5_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_bush_common",
+      "webp": "mega_bush_common.webp",
+      "webp_bytes": 3956,
+      "av1_mp4": "mega_bush_common_av1.mp4",
+      "av1_bytes": 37919
+    },
+    {
+      "id": "mega_bush_common_flowers",
+      "webp": "mega_bush_common_flowers.webp",
+      "webp_bytes": 5344,
+      "av1_mp4": "mega_bush_common_flowers_av1.mp4",
+      "av1_bytes": 42715
+    },
+    {
+      "id": "mega_bush_large",
+      "webp": "mega_bush_large.webp",
+      "webp_bytes": 4374,
+      "av1_mp4": "mega_bush_large_av1.mp4",
+      "av1_bytes": 40223
+    },
+    {
+      "id": "mega_bush_large_flowers",
+      "webp": "mega_bush_large_flowers.webp",
+      "webp_bytes": 5312,
+      "av1_mp4": "mega_bush_large_flowers_av1.mp4",
+      "av1_bytes": 43184
+    },
+    {
+      "id": "mega_bush_long_1",
+      "webp": "mega_bush_long_1.webp",
+      "webp_bytes": 2894,
+      "av1_mp4": "mega_bush_long_1_av1.mp4",
+      "av1_bytes": 34079
+    },
+    {
+      "id": "mega_bush_long_2",
+      "webp": "mega_bush_long_2.webp",
+      "webp_bytes": 2978,
+      "av1_mp4": "mega_bush_long_2_av1.mp4",
+      "av1_bytes": 33591
+    },
+    {
+      "id": "mega_cherryblossom_1",
+      "webp": "mega_cherryblossom_1.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_cherryblossom_1_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_cherryblossom_2",
+      "webp": "mega_cherryblossom_2.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_cherryblossom_2_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_cherryblossom_3",
+      "webp": "mega_cherryblossom_3.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_cherryblossom_3_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_cherryblossom_4",
+      "webp": "mega_cherryblossom_4.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_cherryblossom_4_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_cherryblossom_5",
+      "webp": "mega_cherryblossom_5.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_cherryblossom_5_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_clover_1",
+      "webp": "mega_clover_1.webp",
+      "webp_bytes": 2864,
+      "av1_mp4": "mega_clover_1_av1.mp4",
+      "av1_bytes": 31665
+    },
+    {
+      "id": "mega_clover_2",
+      "webp": "mega_clover_2.webp",
+      "webp_bytes": 3856,
+      "av1_mp4": "mega_clover_2_av1.mp4",
+      "av1_bytes": 37535
+    },
+    {
+      "id": "mega_commontree_1",
+      "webp": "mega_commontree_1.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_commontree_1_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_commontree_2",
+      "webp": "mega_commontree_2.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_commontree_2_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_commontree_3",
+      "webp": "mega_commontree_3.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_commontree_3_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_commontree_4",
+      "webp": "mega_commontree_4.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_commontree_4_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_commontree_5",
+      "webp": "mega_commontree_5.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_commontree_5_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_deadtree_1",
+      "webp": "mega_deadtree_1.webp",
+      "webp_bytes": 5168,
+      "av1_mp4": "mega_deadtree_1_av1.mp4",
+      "av1_bytes": 47772
+    },
+    {
+      "id": "mega_deadtree_2",
+      "webp": "mega_deadtree_2.webp",
+      "webp_bytes": 4574,
+      "av1_mp4": "mega_deadtree_2_av1.mp4",
+      "av1_bytes": 44522
+    },
+    {
+      "id": "mega_deadtree_3",
+      "webp": "mega_deadtree_3.webp",
+      "webp_bytes": 3304,
+      "av1_mp4": "mega_deadtree_3_av1.mp4",
+      "av1_bytes": 36556
+    },
+    {
+      "id": "mega_deadtree_4",
+      "webp": "mega_deadtree_4.webp",
+      "webp_bytes": 4374,
+      "av1_mp4": "mega_deadtree_4_av1.mp4",
+      "av1_bytes": 41111
+    },
+    {
+      "id": "mega_deadtree_5",
+      "webp": "mega_deadtree_5.webp",
+      "webp_bytes": 3756,
+      "av1_mp4": "mega_deadtree_5_av1.mp4",
+      "av1_bytes": 37744
+    },
+    {
+      "id": "mega_fern_1",
+      "webp": "mega_fern_1.webp",
+      "webp_bytes": 1788,
+      "av1_mp4": "mega_fern_1_av1.mp4",
+      "av1_bytes": 23954
+    },
+    {
+      "id": "mega_fern_2",
+      "webp": "mega_fern_2.webp",
+      "webp_bytes": 2720,
+      "av1_mp4": "mega_fern_2_av1.mp4",
+      "av1_bytes": 28372
+    },
+    {
+      "id": "mega_flower_1_group",
+      "webp": "mega_flower_1_group.webp",
+      "webp_bytes": 5852,
+      "av1_mp4": "mega_flower_1_group_av1.mp4",
+      "av1_bytes": 50413
+    },
+    {
+      "id": "mega_flower_1_single",
+      "webp": "mega_flower_1_single.webp",
+      "webp_bytes": 1344,
+      "av1_mp4": "mega_flower_1_single_av1.mp4",
+      "av1_bytes": 20053
+    },
+    {
+      "id": "mega_flower_2_group",
+      "webp": "mega_flower_2_group.webp",
+      "webp_bytes": 6396,
+      "av1_mp4": "mega_flower_2_group_av1.mp4",
+      "av1_bytes": 49123
+    },
+    {
+      "id": "mega_flower_2_single",
+      "webp": "mega_flower_2_single.webp",
+      "webp_bytes": 2710,
+      "av1_mp4": "mega_flower_2_single_av1.mp4",
+      "av1_bytes": 32531
+    },
+    {
+      "id": "mega_flower_3_group",
+      "webp": "mega_flower_3_group.webp",
+      "webp_bytes": 4346,
+      "av1_mp4": "mega_flower_3_group_av1.mp4",
+      "av1_bytes": 41477
+    },
+    {
+      "id": "mega_flower_3_single",
+      "webp": "mega_flower_3_single.webp",
+      "webp_bytes": 2042,
+      "av1_mp4": "mega_flower_3_single_av1.mp4",
+      "av1_bytes": 28189
+    },
+    {
+      "id": "mega_flower_4_group",
+      "webp": "mega_flower_4_group.webp",
+      "webp_bytes": 5502,
+      "av1_mp4": "mega_flower_4_group_av1.mp4",
+      "av1_bytes": 47827
+    },
+    {
+      "id": "mega_flower_4_single",
+      "webp": "mega_flower_4_single.webp",
+      "webp_bytes": 2742,
+      "av1_mp4": "mega_flower_4_single_av1.mp4",
+      "av1_bytes": 32760
+    },
+    {
+      "id": "mega_flower_6",
+      "webp": "mega_flower_6.webp",
+      "webp_bytes": 1518,
+      "av1_mp4": "mega_flower_6_av1.mp4",
+      "av1_bytes": 24198
+    },
+    {
+      "id": "mega_flower_6_2",
+      "webp": "mega_flower_6_2.webp",
+      "webp_bytes": 2150,
+      "av1_mp4": "mega_flower_6_2_av1.mp4",
+      "av1_bytes": 25617
+    },
+    {
+      "id": "mega_flower_7_group",
+      "webp": "mega_flower_7_group.webp",
+      "webp_bytes": 6962,
+      "av1_mp4": "mega_flower_7_group_av1.mp4",
+      "av1_bytes": 53965
+    },
+    {
+      "id": "mega_flower_7_single",
+      "webp": "mega_flower_7_single.webp",
+      "webp_bytes": 3128,
+      "av1_mp4": "mega_flower_7_single_av1.mp4",
+      "av1_bytes": 32124
+    },
+    {
+      "id": "mega_giantpine_1",
+      "webp": "mega_giantpine_1.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_giantpine_1_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_giantpine_2",
+      "webp": "mega_giantpine_2.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_giantpine_2_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_giantpine_3",
+      "webp": "mega_giantpine_3.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_giantpine_3_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_giantpine_4",
+      "webp": "mega_giantpine_4.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_giantpine_4_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_giantpine_5",
+      "webp": "mega_giantpine_5.webp",
+      "webp_bytes": 186,
+      "av1_mp4": "mega_giantpine_5_av1.mp4",
+      "av1_bytes": 1596
+    },
+    {
+      "id": "mega_grass_common_short",
+      "webp": "mega_grass_common_short.webp",
+      "webp_bytes": 2550,
+      "av1_mp4": "mega_grass_common_short_av1.mp4",
+      "av1_bytes": 29845
+    },
+    {
+      "id": "mega_grass_common_tall",
+      "webp": "mega_grass_common_tall.webp",
+      "webp_bytes": 2870,
+      "av1_mp4": "mega_grass_common_tall_av1.mp4",
+      "av1_bytes": 37013
+    },
+    {
+      "id": "mega_grass_wheat",
+      "webp": "mega_grass_wheat.webp",
+      "webp_bytes": 6162,
+      "av1_mp4": "mega_grass_wheat_av1.mp4",
+      "av1_bytes": 46337
+    },
+    {
+      "id": "mega_grass_wide_short",
+      "webp": "mega_grass_wide_short.webp",
+      "webp_bytes": 3064,
+      "av1_mp4": "mega_grass_wide_short_av1.mp4",
+      "av1_bytes": 34805
+    },
+    {
+      "id": "mega_grass_wide_tall",
+      "webp": "mega_grass_wide_tall.webp",
+      "webp_bytes": 4126,
+      "av1_mp4": "mega_grass_wide_tall_av1.mp4",
+      "av1_bytes": 34033
+    },
+    {
+      "id": "mega_grass_wispy_short",
+      "webp": "mega_grass_wispy_short.webp",
+      "webp_bytes": 3680,
+      "av1_mp4": "mega_grass_wispy_short_av1.mp4",
+      "av1_bytes": 40764
+    },
+    {
+      "id": "mega_grass_wispy_tall",
+      "webp": "mega_grass_wispy_tall.webp",
+      "webp_bytes": 4810,
+      "av1_mp4": "mega_grass_wispy_tall_av1.mp4",
+      "av1_bytes": 45808
+    },
+    {
+      "id": "mega_mushroom_common",
+      "webp": "mega_mushroom_common.webp",
+      "webp_bytes": 2150,
+      "av1_mp4": "mega_mushroom_common_av1.mp4",
+      "av1_bytes": 30131
+    },
+    {
+      "id": "mega_mushroom_laetiporus",
+      "webp": "mega_mushroom_laetiporus.webp",
+      "webp_bytes": 3170,
+      "av1_mp4": "mega_mushroom_laetiporus_av1.mp4",
+      "av1_bytes": 33375
+    },
+    {
+      "id": "mega_mushroom_oyster",
+      "webp": "mega_mushroom_oyster.webp",
+      "webp_bytes": 3322,
+      "av1_mp4": "mega_mushroom_oyster_av1.mp4",
+      "av1_bytes": 32822
+    },
+    {
+      "id": "mega_mushroom_redcap",
+      "webp": "mega_mushroom_redcap.webp",
+      "webp_bytes": 2858,
+      "av1_mp4": "mega_mushroom_redcap_av1.mp4",
+      "av1_bytes": 28345
+    },
+    {
+      "id": "mega_pebble_round_1",
+      "webp": "mega_pebble_round_1.webp",
+      "webp_bytes": 1368,
+      "av1_mp4": "mega_pebble_round_1_av1.mp4",
+      "av1_bytes": 19267
+    },
+    {
+      "id": "mega_pebble_round_2",
+      "webp": "mega_pebble_round_2.webp",
+      "webp_bytes": 1324,
+      "av1_mp4": "mega_pebble_round_2_av1.mp4",
+      "av1_bytes": 19567
+    },
+    {
+      "id": "dng_pillar_deco",
+      "webp": "dng_pillar_deco.webp",
+      "webp_bytes": 2582,
+      "av1_mp4": "dng_pillar_deco_av1.mp4",
+      "av1_bytes": 18582
+    },
+    {
+      "id": "dng_sword_shield",
+      "webp": "dng_sword_shield.webp",
+      "webp_bytes": 2820,
+      "av1_mp4": "dng_sword_shield_av1.mp4",
+      "av1_bytes": 22092
+    },
+    {
+      "id": "dng_sword_shield_broken",
+      "webp": "dng_sword_shield_broken.webp",
+      "webp_bytes": 2550,
+      "av1_mp4": "dng_sword_shield_broken_av1.mp4",
+      "av1_bytes": 20621
+    },
+    {
+      "id": "dng_sword_shield_gold",
+      "webp": "dng_sword_shield_gold.webp",
+      "webp_bytes": 4076,
+      "av1_mp4": "dng_sword_shield_gold_av1.mp4",
+      "av1_bytes": 25731
+    },
+    {
+      "id": "dng_torch_unlit",
+      "webp": "dng_torch_unlit.webp",
+      "webp_bytes": 1240,
+      "av1_mp4": "dng_torch_unlit_av1.mp4",
+      "av1_bytes": 12890
+    },
+    {
+      "id": "dng_wall_tsplit",
+      "webp": "dng_wall_tsplit.webp",
+      "webp_bytes": 1812,
+      "av1_mp4": "dng_wall_tsplit_av1.mp4",
+      "av1_bytes": 23975
+    },
+    {
+      "id": "dng_wall_tsplit_sloped",
+      "webp": "dng_wall_tsplit_sloped.webp",
+      "webp_bytes": 1834,
+      "av1_mp4": "dng_wall_tsplit_sloped_av1.mp4",
+      "av1_bytes": 24275
+    },
+    {
+      "id": "dng_wall_arched",
+      "webp": "dng_wall_arched.webp",
+      "webp_bytes": 2426,
+      "av1_mp4": "dng_wall_arched_av1.mp4",
+      "av1_bytes": 24141
+    },
+    {
+      "id": "dng_wall_arched_gated",
+      "webp": "dng_wall_arched_gated.webp",
+      "webp_bytes": 2768,
+      "av1_mp4": "dng_wall_arched_gated_av1.mp4",
+      "av1_bytes": 25876
+    },
+    {
+      "id": "dng_wall_arched_gated_scaf",
+      "webp": "dng_wall_arched_gated_scaf.webp",
+      "webp_bytes": 3698,
+      "av1_mp4": "dng_wall_arched_gated_scaf_av1.mp4",
+      "av1_bytes": 26443
+    },
+    {
+      "id": "dng_wall_arched_open",
+      "webp": "dng_wall_arched_open.webp",
+      "webp_bytes": 1978,
+      "av1_mp4": "dng_wall_arched_open_av1.mp4",
+      "av1_bytes": 23643
+    },
+    {
+      "id": "dng_wall_broken",
+      "webp": "dng_wall_broken.webp",
+      "webp_bytes": 2650,
+      "av1_mp4": "dng_wall_broken_av1.mp4",
+      "av1_bytes": 25483
+    },
+    {
+      "id": "dng_wall_corner",
+      "webp": "dng_wall_corner.webp",
+      "webp_bytes": 1356,
+      "av1_mp4": "dng_wall_corner_av1.mp4",
+      "av1_bytes": 20980
+    },
+    {
+      "id": "dng_wall_corner_gated",
+      "webp": "dng_wall_corner_gated.webp",
+      "webp_bytes": 1766,
+      "av1_mp4": "dng_wall_corner_gated_av1.mp4",
+      "av1_bytes": 25693
+    },
+    {
+      "id": "dng_wall_corner_scaf",
+      "webp": "dng_wall_corner_scaf.webp",
+      "webp_bytes": 1886,
+      "av1_mp4": "dng_wall_corner_scaf_av1.mp4",
+      "av1_bytes": 24135
+    },
+    {
+      "id": "dng_wall_corner_small",
+      "webp": "dng_wall_corner_small.webp",
+      "webp_bytes": 858,
+      "av1_mp4": "dng_wall_corner_small_av1.mp4",
+      "av1_bytes": 16816
+    },
+    {
+      "id": "dng_wall_cracked",
+      "webp": "dng_wall_cracked.webp",
+      "webp_bytes": 2794,
+      "av1_mp4": "dng_wall_cracked_av1.mp4",
+      "av1_bytes": 25959
+    },
+    {
+      "id": "dng_wall_crossing",
+      "webp": "dng_wall_crossing.webp",
+      "webp_bytes": 1854,
+      "av1_mp4": "dng_wall_crossing_av1.mp4",
+      "av1_bytes": 18296
+    },
+    {
+      "id": "dng_wall_doorway",
+      "webp": "dng_wall_doorway.webp",
+      "webp_bytes": 2778,
+      "av1_mp4": "dng_wall_doorway_av1.mp4",
+      "av1_bytes": 24466
+    },
+    {
+      "id": "dng_wall_doorway_tsplit",
+      "webp": "dng_wall_doorway_tsplit.webp",
+      "webp_bytes": 1668,
+      "av1_mp4": "dng_wall_doorway_tsplit_av1.mp4",
+      "av1_bytes": 22694
+    },
+    {
+      "id": "dng_wall_doorway_scaf",
+      "webp": "dng_wall_doorway_scaf.webp",
+      "webp_bytes": 3782,
+      "av1_mp4": "dng_wall_doorway_scaf_av1.mp4",
+      "av1_bytes": 26519
+    },
+    {
+      "id": "dng_wall_doorway_sides",
+      "webp": "dng_wall_doorway_sides.webp",
+      "webp_bytes": 1904,
+      "av1_mp4": "dng_wall_doorway_sides_av1.mp4",
+      "av1_bytes": 24552
+    },
+    {
+      "id": "dng_wall_endcap",
+      "webp": "dng_wall_endcap.webp",
+      "webp_bytes": 916,
+      "av1_mp4": "dng_wall_endcap_av1.mp4",
+      "av1_bytes": 15042
+    },
+    {
+      "id": "dng_wall_gated",
+      "webp": "dng_wall_gated.webp",
+      "webp_bytes": 2928,
+      "av1_mp4": "dng_wall_gated_av1.mp4",
+      "av1_bytes": 25954
+    },
+    {
+      "id": "dng_wall_half",
+      "webp": "dng_wall_half.webp",
+      "webp_bytes": 1162,
+      "av1_mp4": "dng_wall_half_av1.mp4",
+      "av1_bytes": 16657
+    },
+    {
+      "id": "dng_wall_half_endcap",
+      "webp": "dng_wall_half_endcap.webp",
+      "webp_bytes": 1108,
+      "av1_mp4": "dng_wall_half_endcap_av1.mp4",
+      "av1_bytes": 17576
+    },
+    {
+      "id": "dng_wall_half_sloped",
+      "webp": "dng_wall_half_sloped.webp",
+      "webp_bytes": 1180,
+      "av1_mp4": "dng_wall_half_sloped_av1.mp4",
+      "av1_bytes": 17383
+    },
+    {
+      "id": "dng_wall_open_scaf",
+      "webp": "dng_wall_open_scaf.webp",
+      "webp_bytes": 1832,
+      "av1_mp4": "dng_wall_open_scaf_av1.mp4",
+      "av1_bytes": 16705
+    },
+    {
+      "id": "dng_wall_pillar",
+      "webp": "dng_wall_pillar.webp",
+      "webp_bytes": 1996,
+      "av1_mp4": "dng_wall_pillar_av1.mp4",
+      "av1_bytes": 21905
+    },
+    {
+      "id": "dng_wall_scaf",
+      "webp": "dng_wall_scaf.webp",
+      "webp_bytes": 2898,
+      "av1_mp4": "dng_wall_scaf_av1.mp4",
+      "av1_bytes": 24426
+    },
+    {
+      "id": "dng_wall_shelves",
+      "webp": "dng_wall_shelves.webp",
+      "webp_bytes": 3618,
+      "av1_mp4": "dng_wall_shelves_av1.mp4",
+      "av1_bytes": 27158
+    },
+    {
+      "id": "dng_wall_sloped",
+      "webp": "dng_wall_sloped.webp",
+      "webp_bytes": 1660,
+      "av1_mp4": "dng_wall_sloped_av1.mp4",
+      "av1_bytes": 20703
+    },
+    {
+      "id": "dng_wall_win_closed",
+      "webp": "dng_wall_win_closed.webp",
+      "webp_bytes": 2616,
+      "av1_mp4": "dng_wall_win_closed_av1.mp4",
+      "av1_bytes": 24559
+    },
+    {
+      "id": "dng_wall_win_closed_scaf",
+      "webp": "dng_wall_win_closed_scaf.webp",
+      "webp_bytes": 3706,
+      "av1_mp4": "dng_wall_win_closed_scaf_av1.mp4",
+      "av1_bytes": 26582
+    },
+    {
+      "id": "dng_wall_win_open",
+      "webp": "dng_wall_win_open.webp",
+      "webp_bytes": 2412,
+      "av1_mp4": "dng_wall_win_open_av1.mp4",
+      "av1_bytes": 24141
+    },
+    {
+      "id": "dng_wall_win_open_scaf",
+      "webp": "dng_wall_win_open_scaf.webp",
+      "webp_bytes": 3512,
+      "av1_mp4": "dng_wall_win_open_scaf_av1.mp4",
+      "av1_bytes": 26116
+    },
+    {
+      "id": "dng_floor_spikes",
+      "webp": "dng_floor_spikes.webp",
+      "webp_bytes": 2568,
+      "av1_mp4": "dng_floor_spikes_av1.mp4",
+      "av1_bytes": 23918
+    },
+    {
+      "id": "dng_banner_pat_a_brown",
+      "webp": "dng_banner_pat_a_brown.webp",
+      "webp_bytes": 1418,
+      "av1_mp4": "dng_banner_pat_a_brown_av1.mp4",
+      "av1_bytes": 12356
+    },
+    {
+      "id": "dng_banner_pat_a_white",
+      "webp": "dng_banner_pat_a_white.webp",
+      "webp_bytes": 1214,
+      "av1_mp4": "dng_banner_pat_a_white_av1.mp4",
+      "av1_bytes": 11488
+    },
+    {
+      "id": "dng_banner_pat_b_brown",
+      "webp": "dng_banner_pat_b_brown.webp",
+      "webp_bytes": 1242,
+      "av1_mp4": "dng_banner_pat_b_brown_av1.mp4",
+      "av1_bytes": 11347
+    },
+    {
+      "id": "dng_banner_pat_b_white",
+      "webp": "dng_banner_pat_b_white.webp",
+      "webp_bytes": 1120,
+      "av1_mp4": "dng_banner_pat_b_white_av1.mp4",
+      "av1_bytes": 10501
+    },
+    {
+      "id": "dng_banner_pat_c_white",
+      "webp": "dng_banner_pat_c_white.webp",
+      "webp_bytes": 1154,
+      "av1_mp4": "dng_banner_pat_c_white_av1.mp4",
+      "av1_bytes": 10783
+    },
+    {
+      "id": "animal_axolotl",
+      "webp": "animal_axolotl.webp",
+      "webp_bytes": 4960,
+      "av1_mp4": "animal_axolotl_av1.mp4",
+      "av1_bytes": 33078
+    },
+    {
+      "id": "animal_capybara",
+      "webp": "animal_capybara.webp",
+      "webp_bytes": 4150,
+      "av1_mp4": "animal_capybara_av1.mp4",
+      "av1_bytes": 31044
+    },
+    {
+      "id": "animal_cow_pbr",
+      "webp": "animal_cow_pbr.webp",
+      "webp_bytes": 4800,
+      "av1_mp4": "animal_cow_pbr_av1.mp4",
+      "av1_bytes": 32776
+    },
+    {
+      "id": "animal_koala",
+      "webp": "animal_koala.webp",
+      "webp_bytes": 4848,
+      "av1_mp4": "animal_koala_av1.mp4",
+      "av1_bytes": 34032
+    },
+    {
+      "id": "animal_owl",
+      "webp": "animal_owl.webp",
+      "webp_bytes": 4882,
+      "av1_mp4": "animal_owl_av1.mp4",
+      "av1_bytes": 33232
+    },
+    {
+      "id": "animal_penguin",
+      "webp": "animal_penguin.webp",
+      "webp_bytes": 3288,
+      "av1_mp4": "animal_penguin_av1.mp4",
+      "av1_bytes": 31205
+    },
+    {
+      "id": "animal_rain_frog",
+      "webp": "animal_rain_frog.webp",
+      "webp_bytes": 5652,
+      "av1_mp4": "animal_rain_frog_av1.mp4",
+      "av1_bytes": 33815
+    },
+    {
+      "id": "animal_red_panda",
+      "webp": "animal_red_panda.webp",
+      "webp_bytes": 3970,
+      "av1_mp4": "animal_red_panda_av1.mp4",
+      "av1_bytes": 30623
+    },
+    {
+      "id": "prop_golf_windmill",
+      "webp": "prop_golf_windmill.webp",
+      "webp_bytes": 5598,
+      "av1_mp4": "prop_golf_windmill_av1.mp4",
+      "av1_bytes": 34669
+    },
+    {
+      "id": "animal_bee",
+      "webp": "animal_bee.webp",
+      "webp_bytes": 4214,
+      "av1_mp4": "animal_bee_av1.mp4",
+      "av1_bytes": 33697
+    },
+    {
+      "id": "animal_chicken",
+      "webp": "animal_chicken.webp",
+      "webp_bytes": 4530,
+      "av1_mp4": "animal_chicken_av1.mp4",
+      "av1_bytes": 33662
+    },
+    {
+      "id": "animal_deer",
+      "webp": "animal_deer.webp",
+      "webp_bytes": 3560,
+      "av1_mp4": "animal_deer_av1.mp4",
+      "av1_bytes": 30920
+    },
+    {
+      "id": "animal_dragon_baby",
+      "webp": "animal_dragon_baby.webp",
+      "webp_bytes": 5908,
+      "av1_mp4": "animal_dragon_baby_av1.mp4",
+      "av1_bytes": 38330
+    },
+    {
+      "id": "animal_earthworm",
+      "webp": "animal_earthworm.webp",
+      "webp_bytes": 3658,
+      "av1_mp4": "animal_earthworm_av1.mp4",
+      "av1_bytes": 31805
+    },
+    {
+      "id": "animal_fox",
+      "webp": "animal_fox.webp",
+      "webp_bytes": 4338,
+      "av1_mp4": "animal_fox_av1.mp4",
+      "av1_bytes": 32980
+    },
+    {
+      "id": "animal_octopus",
+      "webp": "animal_octopus.webp",
+      "webp_bytes": 6550,
+      "av1_mp4": "animal_octopus_av1.mp4",
+      "av1_bytes": 41318
+    },
+    {
+      "id": "animal_sheep_pbr",
+      "webp": "animal_sheep_pbr.webp",
+      "webp_bytes": 4426,
+      "av1_mp4": "animal_sheep_pbr_av1.mp4",
+      "av1_bytes": 34862
+    },
+    {
+      "id": "animal_spider",
+      "webp": "animal_spider.webp",
+      "webp_bytes": 4362,
+      "av1_mp4": "animal_spider_av1.mp4",
+      "av1_bytes": 36789
+    },
+    {
+      "id": "prop_cozy_mansion",
+      "webp": "prop_cozy_mansion.webp",
+      "webp_bytes": 6248,
+      "av1_mp4": "prop_cozy_mansion_av1.mp4",
+      "av1_bytes": 36281
+    },
+    {
+      "id": "vehicle_kart_racer",
+      "webp": "vehicle_kart_racer.webp",
+      "webp_bytes": 2996,
+      "av1_mp4": "vehicle_kart_racer_av1.mp4",
+      "av1_bytes": 34507
+    },
+    {
+      "id": "animal_bunny",
+      "webp": "animal_bunny.webp",
+      "webp_bytes": 4556,
+      "av1_mp4": "animal_bunny_av1.mp4",
+      "av1_bytes": 31518
+    },
+    {
+      "id": "animal_cat_calico",
+      "webp": "animal_cat_calico.webp",
+      "webp_bytes": 4914,
+      "av1_mp4": "animal_cat_calico_av1.mp4",
+      "av1_bytes": 34487
+    },
+    {
+      "id": "animal_corgi",
+      "webp": "animal_corgi.webp",
+      "webp_bytes": 4128,
+      "av1_mp4": "animal_corgi_av1.mp4",
+      "av1_bytes": 30628
+    },
+    {
+      "id": "animal_duckling",
+      "webp": "animal_duckling.webp",
+      "webp_bytes": 3818,
+      "av1_mp4": "animal_duckling_av1.mp4",
+      "av1_bytes": 34424
+    },
+    {
+      "id": "animal_flamingo",
+      "webp": "animal_flamingo.webp",
+      "webp_bytes": 2838,
+      "av1_mp4": "animal_flamingo_av1.mp4",
+      "av1_bytes": 26470
+    },
+    {
+      "id": "animal_hedgehog",
+      "webp": "animal_hedgehog.webp",
+      "webp_bytes": 4104,
+      "av1_mp4": "animal_hedgehog_av1.mp4",
+      "av1_bytes": 38881
+    },
+    {
+      "id": "animal_otter",
+      "webp": "animal_otter.webp",
+      "webp_bytes": 3504,
+      "av1_mp4": "animal_otter_av1.mp4",
+      "av1_bytes": 29486
+    },
+    {
+      "id": "animal_panda_giant",
+      "webp": "animal_panda_giant.webp",
+      "webp_bytes": 4224,
+      "av1_mp4": "animal_panda_giant_av1.mp4",
+      "av1_bytes": 31933
+    },
+    {
+      "id": "animal_sloth",
+      "webp": "animal_sloth.webp",
+      "webp_bytes": 4238,
+      "av1_mp4": "animal_sloth_av1.mp4",
+      "av1_bytes": 31289
+    },
+    {
+      "id": "animal_turtle",
+      "webp": "animal_turtle.webp",
+      "webp_bytes": 4798,
+      "av1_mp4": "animal_turtle_av1.mp4",
+      "av1_bytes": 33796
+    },
+    {
+      "id": "animal_butterfly",
+      "webp": "animal_butterfly.webp",
+      "webp_bytes": 4222,
+      "av1_mp4": "animal_butterfly_av1.mp4",
+      "av1_bytes": 28325
+    },
+    {
+      "id": "animal_dolphin",
+      "webp": "animal_dolphin.webp",
+      "webp_bytes": 3002,
+      "av1_mp4": "animal_dolphin_av1.mp4",
+      "av1_bytes": 30673
+    },
+    {
+      "id": "animal_ladybug",
+      "webp": "animal_ladybug.webp",
+      "webp_bytes": 5282,
+      "av1_mp4": "animal_ladybug_av1.mp4",
+      "av1_bytes": 33845
+    },
+    {
+      "id": "animal_squirrel",
+      "webp": "animal_squirrel.webp",
+      "webp_bytes": 4566,
+      "av1_mp4": "animal_squirrel_av1.mp4",
+      "av1_bytes": 33592
+    },
+    {
+      "id": "animal_unicorn_baby",
+      "webp": "animal_unicorn_baby.webp",
+      "webp_bytes": 4322,
+      "av1_mp4": "animal_unicorn_baby_av1.mp4",
+      "av1_bytes": 35540
+    },
+    {
+      "id": "animal_whale_baby",
+      "webp": "animal_whale_baby.webp",
+      "webp_bytes": 2654,
+      "av1_mp4": "animal_whale_baby_av1.mp4",
+      "av1_bytes": 27124
+    },
+    {
+      "id": "prop_hot_air_balloon",
+      "webp": "prop_hot_air_balloon.webp",
+      "webp_bytes": 4278,
+      "av1_mp4": "prop_hot_air_balloon_av1.mp4",
+      "av1_bytes": 30265
+    },
+    {
+      "id": "prop_lighthouse_coastal",
+      "webp": "prop_lighthouse_coastal.webp",
+      "webp_bytes": 3666,
+      "av1_mp4": "prop_lighthouse_coastal_av1.mp4",
+      "av1_bytes": 30088
+    },
+    {
+      "id": "prop_pirate_ship",
+      "webp": "prop_pirate_ship.webp",
+      "webp_bytes": 4848,
+      "av1_mp4": "prop_pirate_ship_av1.mp4",
+      "av1_bytes": 32926
+    },
+    {
+      "id": "prop_treehouse_cozy",
+      "webp": "prop_treehouse_cozy.webp",
+      "webp_bytes": 6276,
+      "av1_mp4": "prop_treehouse_cozy_av1.mp4",
+      "av1_bytes": 38287
+    },
+    {
+      "id": "animal_bear_grizzly",
+      "webp": "animal_bear_grizzly.webp",
+      "webp_bytes": 4866,
+      "av1_mp4": "animal_bear_grizzly_av1.mp4",
+      "av1_bytes": 33229
+    },
+    {
+      "id": "animal_clownfish",
+      "webp": "animal_clownfish.webp",
+      "webp_bytes": 5024,
+      "av1_mp4": "animal_clownfish_av1.mp4",
+      "av1_bytes": 36405
+    },
+    {
+      "id": "animal_crab_reef",
+      "webp": "animal_crab_reef.webp",
+      "webp_bytes": 7158,
+      "av1_mp4": "animal_crab_reef_av1.mp4",
+      "av1_bytes": 38968
+    },
+    {
+      "id": "animal_elephant_calf",
+      "webp": "animal_elephant_calf.webp",
+      "webp_bytes": 4796,
+      "av1_mp4": "animal_elephant_calf_av1.mp4",
+      "av1_bytes": 33621
+    },
+    {
+      "id": "animal_giraffe_calf",
+      "webp": "animal_giraffe_calf.webp",
+      "webp_bytes": 3372,
+      "av1_mp4": "animal_giraffe_calf_av1.mp4",
+      "av1_bytes": 30618
+    },
+    {
+      "id": "animal_goat_mountain",
+      "webp": "animal_goat_mountain.webp",
+      "webp_bytes": 4248,
+      "av1_mp4": "animal_goat_mountain_av1.mp4",
+      "av1_bytes": 34018
+    },
+    {
+      "id": "animal_horse_pony",
+      "webp": "animal_horse_pony.webp",
+      "webp_bytes": 3864,
+      "av1_mp4": "animal_horse_pony_av1.mp4",
+      "av1_bytes": 33743
+    },
+    {
+      "id": "animal_lion_cub",
+      "webp": "animal_lion_cub.webp",
+      "webp_bytes": 4252,
+      "av1_mp4": "animal_lion_cub_av1.mp4",
+      "av1_bytes": 33829
+    },
+    {
+      "id": "animal_parrot_macaw",
+      "webp": "animal_parrot_macaw.webp",
+      "webp_bytes": 4252,
+      "av1_mp4": "animal_parrot_macaw_av1.mp4",
+      "av1_bytes": 29112
+    },
+    {
+      "id": "animal_pig_cozy",
+      "webp": "animal_pig_cozy.webp",
+      "webp_bytes": 4352,
+      "av1_mp4": "animal_pig_cozy_av1.mp4",
+      "av1_bytes": 30922
+    },
+    {
+      "id": "animal_raccoon",
+      "webp": "animal_raccoon.webp",
+      "webp_bytes": 3938,
+      "av1_mp4": "animal_raccoon_av1.mp4",
+      "av1_bytes": 32202
+    },
+    {
+      "id": "animal_seahorse",
+      "webp": "animal_seahorse.webp",
+      "webp_bytes": 3720,
+      "av1_mp4": "animal_seahorse_av1.mp4",
+      "av1_bytes": 30666
+    },
+    {
+      "id": "animal_snail_garden",
+      "webp": "animal_snail_garden.webp",
+      "webp_bytes": 5818,
+      "av1_mp4": "animal_snail_garden_av1.mp4",
+      "av1_bytes": 33643
+    },
+    {
+      "id": "animal_toucan",
+      "webp": "animal_toucan.webp",
+      "webp_bytes": 2848,
+      "av1_mp4": "animal_toucan_av1.mp4",
+      "av1_bytes": 27186
+    },
+    {
+      "id": "animal_wolf_pup",
+      "webp": "animal_wolf_pup.webp",
+      "webp_bytes": 4208,
+      "av1_mp4": "animal_wolf_pup_av1.mp4",
+      "av1_bytes": 32997
+    },
+    {
+      "id": "dino_ankylosaurus",
+      "webp": "dino_ankylosaurus.webp",
+      "webp_bytes": 5138,
+      "av1_mp4": "dino_ankylosaurus_av1.mp4",
+      "av1_bytes": 37539
+    },
+    {
+      "id": "dino_brachiosaurus",
+      "webp": "dino_brachiosaurus.webp",
+      "webp_bytes": 2916,
+      "av1_mp4": "dino_brachiosaurus_av1.mp4",
+      "av1_bytes": 29038
+    },
+    {
+      "id": "dino_stegosaurus",
+      "webp": "dino_stegosaurus.webp",
+      "webp_bytes": 5970,
+      "av1_mp4": "dino_stegosaurus_av1.mp4",
+      "av1_bytes": 37368
+    },
+    {
+      "id": "dino_trex_baby",
+      "webp": "dino_trex_baby.webp",
+      "webp_bytes": 4140,
+      "av1_mp4": "dino_trex_baby_av1.mp4",
+      "av1_bytes": 32339
+    },
+    {
+      "id": "dino_triceratops",
+      "webp": "dino_triceratops.webp",
+      "webp_bytes": 5376,
+      "av1_mp4": "dino_triceratops_av1.mp4",
+      "av1_bytes": 36155
+    },
+    {
+      "id": "creature_forest_sprite",
+      "webp": "creature_forest_sprite.webp",
+      "webp_bytes": 4902,
+      "av1_mp4": "creature_forest_sprite_av1.mp4",
+      "av1_bytes": 35908
+    },
+    {
+      "id": "creature_golem_mossy",
+      "webp": "creature_golem_mossy.webp",
+      "webp_bytes": 5364,
+      "av1_mp4": "creature_golem_mossy_av1.mp4",
+      "av1_bytes": 36199
+    },
+    {
+      "id": "creature_griffin_cub",
+      "webp": "creature_griffin_cub.webp",
+      "webp_bytes": 6194,
+      "av1_mp4": "creature_griffin_cub_av1.mp4",
+      "av1_bytes": 36689
+    },
+    {
+      "id": "creature_phoenix_chick",
+      "webp": "creature_phoenix_chick.webp",
+      "webp_bytes": 4894,
+      "av1_mp4": "creature_phoenix_chick_av1.mp4",
+      "av1_bytes": 38045
+    },
+    {
+      "id": "creature_slime_crystal",
+      "webp": "creature_slime_crystal.webp",
+      "webp_bytes": 4392,
+      "av1_mp4": "creature_slime_crystal_av1.mp4",
+      "av1_bytes": 35682
+    },
+    {
+      "id": "landmark_bakery_cottage",
+      "webp": "landmark_bakery_cottage.webp",
+      "webp_bytes": 6040,
+      "av1_mp4": "landmark_bakery_cottage_av1.mp4",
+      "av1_bytes": 33891
+    },
+    {
+      "id": "landmark_castle_keep",
+      "webp": "landmark_castle_keep.webp",
+      "webp_bytes": 4168,
+      "av1_mp4": "landmark_castle_keep_av1.mp4",
+      "av1_bytes": 34057
+    },
+    {
+      "id": "landmark_magic_portal",
+      "webp": "landmark_magic_portal.webp",
+      "webp_bytes": 5284,
+      "av1_mp4": "landmark_magic_portal_av1.mp4",
+      "av1_bytes": 31886
+    },
+    {
+      "id": "landmark_market_stall",
+      "webp": "landmark_market_stall.webp",
+      "webp_bytes": 5892,
+      "av1_mp4": "landmark_market_stall_av1.mp4",
+      "av1_bytes": 39588
+    },
+    {
+      "id": "landmark_wishing_well",
+      "webp": "landmark_wishing_well.webp",
+      "webp_bytes": 4660,
+      "av1_mp4": "landmark_wishing_well_av1.mp4",
+      "av1_bytes": 34438
+    },
+    {
+      "id": "landmark_wooden_bridge",
+      "webp": "landmark_wooden_bridge.webp",
+      "webp_bytes": 3884,
+      "av1_mp4": "landmark_wooden_bridge_av1.mp4",
+      "av1_bytes": 33618
+    },
+    {
+      "id": "prop_campfire_cozy",
+      "webp": "prop_campfire_cozy.webp",
+      "webp_bytes": 4294,
+      "av1_mp4": "prop_campfire_cozy_av1.mp4",
+      "av1_bytes": 35918
+    },
+    {
+      "id": "prop_treasure_chest",
+      "webp": "prop_treasure_chest.webp",
+      "webp_bytes": 4654,
+      "av1_mp4": "prop_treasure_chest_av1.mp4",
+      "av1_bytes": 31968
+    },
+    {
+      "id": "vehicle_airship_cozy",
+      "webp": "vehicle_airship_cozy.webp",
+      "webp_bytes": 3630,
+      "av1_mp4": "vehicle_airship_cozy_av1.mp4",
+      "av1_bytes": 32921
+    },
+    {
+      "id": "vehicle_biplane_red",
+      "webp": "vehicle_biplane_red.webp",
+      "webp_bytes": 4898,
+      "av1_mp4": "vehicle_biplane_red_av1.mp4",
+      "av1_bytes": 36746
+    },
+    {
+      "id": "vehicle_rocket_retro",
+      "webp": "vehicle_rocket_retro.webp",
+      "webp_bytes": 3494,
+      "av1_mp4": "vehicle_rocket_retro_av1.mp4",
+      "av1_bytes": 31775
+    },
+    {
+      "id": "vehicle_sailboat_island",
+      "webp": "vehicle_sailboat_island.webp",
+      "webp_bytes": 3704,
+      "av1_mp4": "vehicle_sailboat_island_av1.mp4",
+      "av1_bytes": 30555
+    },
+    {
+      "id": "vehicle_submarine_yellow",
+      "webp": "vehicle_submarine_yellow.webp",
+      "webp_bytes": 4250,
+      "av1_mp4": "vehicle_submarine_yellow_av1.mp4",
+      "av1_bytes": 31358
+    },
+    {
+      "id": "vehicle_tractor_farm",
+      "webp": "vehicle_tractor_farm.webp",
+      "webp_bytes": 3504,
+      "av1_mp4": "vehicle_tractor_farm_av1.mp4",
+      "av1_bytes": 32964
+    },
+    {
+      "id": "vehicle_train_locomotive",
+      "webp": "vehicle_train_locomotive.webp",
+      "webp_bytes": 4750,
+      "av1_mp4": "vehicle_train_locomotive_av1.mp4",
+      "av1_bytes": 36501
+    },
+    {
+      "id": "human_adventurer_boy",
+      "webp": "human_adventurer_boy.webp",
+      "webp_bytes": 3852,
+      "av1_mp4": "human_adventurer_boy_av1.mp4",
+      "av1_bytes": 29987
+    },
+    {
+      "id": "human_adventurer_girl",
+      "webp": "human_adventurer_girl.webp",
+      "webp_bytes": 4890,
+      "av1_mp4": "human_adventurer_girl_av1.mp4",
+      "av1_bytes": 34048
+    },
+    {
+      "id": "human_archer_ranger",
+      "webp": "human_archer_ranger.webp",
+      "webp_bytes": 5644,
+      "av1_mp4": "human_archer_ranger_av1.mp4",
+      "av1_bytes": 34016
+    },
+    {
+      "id": "human_astronaut_kid",
+      "webp": "human_astronaut_kid.webp",
+      "webp_bytes": 3962,
+      "av1_mp4": "human_astronaut_kid_av1.mp4",
+      "av1_bytes": 29822
+    },
+    {
+      "id": "human_baker_chef",
+      "webp": "human_baker_chef.webp",
+      "webp_bytes": 4170,
+      "av1_mp4": "human_baker_chef_av1.mp4",
+      "av1_bytes": 29265
+    },
+    {
+      "id": "human_blacksmith",
+      "webp": "human_blacksmith.webp",
+      "webp_bytes": 3782,
+      "av1_mp4": "human_blacksmith_av1.mp4",
+      "av1_bytes": 28850
+    },
+    {
+      "id": "human_diver_reef",
+      "webp": "human_diver_reef.webp",
+      "webp_bytes": 4144,
+      "av1_mp4": "human_diver_reef_av1.mp4",
+      "av1_bytes": 31740
+    },
+    {
+      "id": "human_explorer_safari",
+      "webp": "human_explorer_safari.webp",
+      "webp_bytes": 4482,
+      "av1_mp4": "human_explorer_safari_av1.mp4",
+      "av1_bytes": 31811
+    },
+    {
+      "id": "human_farmer_sunny",
+      "webp": "human_farmer_sunny.webp",
+      "webp_bytes": 3604,
+      "av1_mp4": "human_farmer_sunny_av1.mp4",
+      "av1_bytes": 29876
+    },
+    {
+      "id": "human_fisherman_harbor",
+      "webp": "human_fisherman_harbor.webp",
+      "webp_bytes": 3948,
+      "av1_mp4": "human_fisherman_harbor_av1.mp4",
+      "av1_bytes": 28457
+    },
+    {
+      "id": "human_gardener_botanist",
+      "webp": "human_gardener_botanist.webp",
+      "webp_bytes": 3712,
+      "av1_mp4": "human_gardener_botanist_av1.mp4",
+      "av1_bytes": 32595
+    },
+    {
+      "id": "human_grandma_storyteller",
+      "webp": "human_grandma_storyteller.webp",
+      "webp_bytes": 3492,
+      "av1_mp4": "human_grandma_storyteller_av1.mp4",
+      "av1_bytes": 29283
+    },
+    {
+      "id": "human_kart_racer",
+      "webp": "human_kart_racer.webp",
+      "webp_bytes": 4402,
+      "av1_mp4": "human_kart_racer_av1.mp4",
+      "av1_bytes": 30633
+    },
+    {
+      "id": "human_knight_cozy",
+      "webp": "human_knight_cozy.webp",
+      "webp_bytes": 3998,
+      "av1_mp4": "human_knight_cozy_av1.mp4",
+      "av1_bytes": 32650
+    },
+    {
+      "id": "human_merchant_shopkeeper",
+      "webp": "human_merchant_shopkeeper.webp",
+      "webp_bytes": 3858,
+      "av1_mp4": "human_merchant_shopkeeper_av1.mp4",
+      "av1_bytes": 28999
+    },
+    {
+      "id": "human_musician_bard",
+      "webp": "human_musician_bard.webp",
+      "webp_bytes": 3864,
+      "av1_mp4": "human_musician_bard_av1.mp4",
+      "av1_bytes": 32774
+    },
+    {
+      "id": "human_pirate_captain",
+      "webp": "human_pirate_captain.webp",
+      "webp_bytes": 3916,
+      "av1_mp4": "human_pirate_captain_av1.mp4",
+      "av1_bytes": 28428
+    },
+    {
+      "id": "human_princess_royal",
+      "webp": "human_princess_royal.webp",
+      "webp_bytes": 4424,
+      "av1_mp4": "human_princess_royal_av1.mp4",
+      "av1_bytes": 33482
+    },
+    {
+      "id": "human_scientist_inventor",
+      "webp": "human_scientist_inventor.webp",
+      "webp_bytes": 3614,
+      "av1_mp4": "human_scientist_inventor_av1.mp4",
+      "av1_bytes": 30364
+    },
+    {
+      "id": "human_wizard_sage",
+      "webp": "human_wizard_sage.webp",
+      "webp_bytes": 4470,
+      "av1_mp4": "human_wizard_sage_av1.mp4",
+      "av1_bytes": 30771
+    },
+    {
+      "id": "golf_castle_arch",
+      "webp": "golf_castle_arch.webp",
+      "webp_bytes": 4280,
+      "av1_mp4": "golf_castle_arch_av1.mp4",
+      "av1_bytes": 35215
+    },
+    {
+      "id": "golf_flag_hole",
+      "webp": "golf_flag_hole.webp",
+      "webp_bytes": 2292,
+      "av1_mp4": "golf_flag_hole_av1.mp4",
+      "av1_bytes": 27779
+    },
+    {
+      "id": "golf_lighthouse_obstacle",
+      "webp": "golf_lighthouse_obstacle.webp",
+      "webp_bytes": 3238,
+      "av1_mp4": "golf_lighthouse_obstacle_av1.mp4",
+      "av1_bytes": 30794
+    },
+    {
+      "id": "golf_loop_ramp",
+      "webp": "golf_loop_ramp.webp",
+      "webp_bytes": 2604,
+      "av1_mp4": "golf_loop_ramp_av1.mp4",
+      "av1_bytes": 26997
+    },
+    {
+      "id": "golf_windmill_red",
+      "webp": "golf_windmill_red.webp",
+      "webp_bytes": 4660,
+      "av1_mp4": "golf_windmill_red_av1.mp4",
+      "av1_bytes": 34207
+    },
+    {
+      "id": "plat_bouncy_mushroom",
+      "webp": "plat_bouncy_mushroom.webp",
+      "webp_bytes": 4638,
+      "av1_mp4": "plat_bouncy_mushroom_av1.mp4",
+      "av1_bytes": 31613
+    },
+    {
+      "id": "plat_floating_island",
+      "webp": "plat_floating_island.webp",
+      "webp_bytes": 3542,
+      "av1_mp4": "plat_floating_island_av1.mp4",
+      "av1_bytes": 35350
+    },
+    {
+      "id": "plat_goal_flagpole",
+      "webp": "plat_goal_flagpole.webp",
+      "webp_bytes": 3278,
+      "av1_mp4": "plat_goal_flagpole_av1.mp4",
+      "av1_bytes": 29810
+    },
+    {
+      "id": "plat_question_block",
+      "webp": "plat_question_block.webp",
+      "webp_bytes": 4924,
+      "av1_mp4": "plat_question_block_av1.mp4",
+      "av1_bytes": 29777
+    },
+    {
+      "id": "plat_spring_bumper",
+      "webp": "plat_spring_bumper.webp",
+      "webp_bytes": 3250,
+      "av1_mp4": "plat_spring_bumper_av1.mp4",
+      "av1_bytes": 30669
+    },
+    {
+      "id": "plat_star_coin",
+      "webp": "plat_star_coin.webp",
+      "webp_bytes": 5794,
+      "av1_mp4": "plat_star_coin_av1.mp4",
+      "av1_bytes": 34094
+    },
+    {
+      "id": "plat_warp_pipe_green",
+      "webp": "plat_warp_pipe_green.webp",
+      "webp_bytes": 4486,
+      "av1_mp4": "plat_warp_pipe_green_av1.mp4",
+      "av1_bytes": 35403
+    },
+    {
+      "id": "party_balloon_arch",
+      "webp": "party_balloon_arch.webp",
+      "webp_bytes": 5704,
+      "av1_mp4": "party_balloon_arch_av1.mp4",
+      "av1_bytes": 44486
+    },
+    {
+      "id": "party_cannon_confetti",
+      "webp": "party_cannon_confetti.webp",
+      "webp_bytes": 5650,
+      "av1_mp4": "party_cannon_confetti_av1.mp4",
+      "av1_bytes": 37607
+    },
+    {
+      "id": "party_dice_block",
+      "webp": "party_dice_block.webp",
+      "webp_bytes": 5332,
+      "av1_mp4": "party_dice_block_av1.mp4",
+      "av1_bytes": 30005
+    },
+    {
+      "id": "party_gift_box",
+      "webp": "party_gift_box.webp",
+      "webp_bytes": 4860,
+      "av1_mp4": "party_gift_box_av1.mp4",
+      "av1_bytes": 32680
+    },
+    {
+      "id": "party_podium_winners",
+      "webp": "party_podium_winners.webp",
+      "webp_bytes": 2686,
+      "av1_mp4": "party_podium_winners_av1.mp4",
+      "av1_bytes": 27647
+    },
+    {
+      "id": "party_prize_wheel",
+      "webp": "party_prize_wheel.webp",
+      "webp_bytes": 3940,
+      "av1_mp4": "party_prize_wheel_av1.mp4",
+      "av1_bytes": 27476
+    },
+    {
+      "id": "party_trophy_cup",
+      "webp": "party_trophy_cup.webp",
+      "webp_bytes": 4760,
+      "av1_mp4": "party_trophy_cup_av1.mp4",
+      "av1_bytes": 33058
+    },
+    {
+      "id": "race_boost_pad",
+      "webp": "race_boost_pad.webp",
+      "webp_bytes": 1860,
+      "av1_mp4": "race_boost_pad_av1.mp4",
+      "av1_bytes": 23454
     }
   ]
 }

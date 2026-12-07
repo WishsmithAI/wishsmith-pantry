@@ -82,12 +82,54 @@ window.checkRenderer = () => {
 };
 </script></body></html>`;
 
-export async function renderAv1Turntables({ count = 10 } = {}) {
+export async function renderAv1Turntables({ count = 10, all = false } = {}) {
+  const outDir = all ? resolve(PANTRY_ROOT, '..', '_foundry_runtime', 'pantry_turntables_643') : OUT_DIR;
   mkdirSync(OUT_DIR, { recursive: true });
+  mkdirSync(outDir, { recursive: true });
   const cat = JSON.parse(readFileSync(join(PANTRY_ROOT, 'catalog.json'), 'utf8'));
-  const targets = (cat.assets || [])
-    .filter((a) => (a.embedded_animations?.length || 0) > 0 || a.rigged)
-    .slice(0, count);
+  const targets = all
+    ? (cat.assets || [])
+    : (cat.assets || []).filter((a) => (a.embedded_animations?.length || 0) > 0 || a.rigged).slice(0, count);
+
+  const todo = [];
+  const manifest = [];
+  for (const asset of targets) {
+    const outWebp = join(outDir, `${asset.id}.webp`);
+    const outMp4 = join(outDir, `${asset.id}_av1.mp4`);
+    const existingFlagWebp = join(OUT_DIR, `${asset.id}.webp`);
+    const existingFlagMp4 = join(OUT_DIR, `${asset.id}_av1.mp4`);
+    if (existsSync(outWebp) && existsSync(outMp4)) {
+      manifest.push({
+        id: asset.id,
+        webp: all ? `${asset.id}.webp` : `packs/turntables/${asset.id}.webp`,
+        webp_bytes: readFileSync(outWebp).length,
+        av1_mp4: all ? `${asset.id}_av1.mp4` : `packs/turntables/${asset.id}_av1.mp4`,
+        av1_bytes: readFileSync(outMp4).length,
+      });
+    } else if (all && existsSync(existingFlagWebp) && existsSync(existingFlagMp4)) {
+      writeFileSync(outWebp, readFileSync(existingFlagWebp));
+      writeFileSync(outMp4, readFileSync(existingFlagMp4));
+      manifest.push({
+        id: asset.id,
+        webp: `${asset.id}.webp`,
+        webp_bytes: readFileSync(outWebp).length,
+        av1_mp4: `${asset.id}_av1.mp4`,
+        av1_bytes: readFileSync(outMp4).length,
+      });
+    } else {
+      todo.push(asset);
+    }
+  }
+  if (todo.length === 0) {
+    writeFileSync(join(OUT_DIR, 'manifest.json'), JSON.stringify({
+      schema: 'wishsmith.pantry_turntables/2',
+      codec: 'av1_nvenc',
+      all_assets: all,
+      count: manifest.length,
+      items: manifest,
+    }, null, 2) + '\n', 'utf8');
+    return manifest;
+  }
 
   const lease = await acquireGpuLease('ModeC_VulkanWebGL', 'av1-turntables');
   const ud = mkdtempSync(join(tmpdir(), 'ws-av1-'));
@@ -119,7 +161,6 @@ export async function renderAv1Turntables({ count = 10 } = {}) {
   ], { stdio: 'ignore' });
   registerChildPid(chrome.pid, 'av1-turntables');
 
-  const manifest = [];
   try {
     let wsUrl = null;
     for (let i = 0; i < 40; i++) {
@@ -154,7 +195,7 @@ export async function renderAv1Turntables({ count = 10 } = {}) {
     }
     assertHardwareRtx5050Renderer(rendererStr);
 
-    for (const asset of targets) {
+    for (const asset of todo) {
       await send('Runtime.evaluate', { expression: `window.loadModel('/${asset.glb_path}')`, awaitPromise: true, returnByValue: true });
       const nFrames = 24;
       for (let f = 0; f < nFrames; f++) {
@@ -162,8 +203,8 @@ export async function renderAv1Turntables({ count = 10 } = {}) {
         const shot = await send('Page.captureScreenshot', { format: 'png' });
         writeFileSync(join(framesTmp, `f_${String(f).padStart(3, '0')}.png`), Buffer.from(shot.data, 'base64'));
       }
-      const webpOut = join(OUT_DIR, `${asset.id}.webp`);
-      const mp4Out = join(OUT_DIR, `${asset.id}_av1.mp4`);
+      const webpOut = join(outDir, `${asset.id}.webp`);
+      const mp4Out = join(outDir, `${asset.id}_av1.mp4`);
       // Emit 256x256 WebP thumb
       execFileSync(FFMPEG, ['-y', '-i', join(framesTmp, 'f_000.png'), '-c:v', 'libwebp', '-quality', '82', webpOut], { stdio: 'pipe' });
       // Emit hardware RTX 5050 AV1 NVENC turntable MP4 (~40KB target)
@@ -173,9 +214,9 @@ export async function renderAv1Turntables({ count = 10 } = {}) {
       ], { stdio: 'pipe' });
       manifest.push({
         id: asset.id,
-        webp: `packs/turntables/${asset.id}.webp`,
+        webp: all ? `${asset.id}.webp` : `packs/turntables/${asset.id}.webp`,
         webp_bytes: readFileSync(webpOut).length,
-        av1_mp4: `packs/turntables/${asset.id}_av1.mp4`,
+        av1_mp4: all ? `${asset.id}_av1.mp4` : `packs/turntables/${asset.id}_av1.mp4`,
         av1_bytes: readFileSync(mp4Out).length,
       });
     }
@@ -188,8 +229,9 @@ export async function renderAv1Turntables({ count = 10 } = {}) {
   }
 
   writeFileSync(join(OUT_DIR, 'manifest.json'), JSON.stringify({
-    schema: 'wishsmith.pantry_turntables/1',
+    schema: 'wishsmith.pantry_turntables/2',
     codec: 'av1_nvenc',
+    all_assets: all,
     count: manifest.length,
     items: manifest,
   }, null, 2) + '\n', 'utf8');
@@ -197,8 +239,9 @@ export async function renderAv1Turntables({ count = 10 } = {}) {
 }
 
 if (process.argv[1]?.endsWith('render_av1_turntables.mjs')) {
+  const all = process.argv.includes('--all');
   const nIdx = process.argv.indexOf('--count');
   const count = nIdx !== -1 ? Number(process.argv[nIdx + 1] || 10) : 10;
-  const items = await renderAv1Turntables({ count });
-  console.log('AV1_TURNTABLES_OK', JSON.stringify({ count: items.length, items }));
+  const items = await renderAv1Turntables({ count, all });
+  console.log('AV1_TURNTABLES_OK', JSON.stringify({ count: items.length, all, sample: items.slice(0, 3) }));
 }
