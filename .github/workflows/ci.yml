@@ -29,3 +29,5 @@ jobs:
           node ./scripts/verify_arcade_clip_crossmanifest.mjs
           node ./scripts/provenance_check.mjs
           node -e "const c=JSON.parse(require('fs').readFileSync('catalog.json','utf8')); if(c.schema!=='wishsmith.pantry_catalog/1'||c.assets.length<643) process.exit(1); console.log('CATALOG_OK', c.assets.length);"
+      - name: Verify DCO & Clean-Room Contributor Gate
+        run: node ./scripts/verify_dco_and_cleanroom.mjs
