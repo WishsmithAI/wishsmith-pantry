@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Wishsmith Pantry — Lean 4-Tool Stdio JSON-RPC 2.0 MCP Server (Zero Dependencies).
  * Tools (<= 4 budget):

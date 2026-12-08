@@ -1,4 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Builds `< 5 ms` zero-dep binary Pantry catalog index (`catalog_index.bin`)
  * across all 643 Smart GLB assets + packs + web_fast offsets.

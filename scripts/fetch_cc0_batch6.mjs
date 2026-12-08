@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Fetch & stage Batch 6 genuine CC0-1.0 Quaternius Space, Stylized Nature & Cozy Furniture models (+71 assets -> 377 total!):
  *  - 7 Quaternius Ultimate Space Kit Vehicles (Spaceships + Rovers)

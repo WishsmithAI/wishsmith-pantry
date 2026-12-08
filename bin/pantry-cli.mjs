@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Wishsmith Pantry CLI (`node bin/pantry-cli.mjs <search|info|add|range|stream> ...`)
  * Lets developers or AI agents search verified zero-Draco CC0/MIT .glb assets,

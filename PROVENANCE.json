@@ -1,0 +1,82 @@
+{
+  "schema": "wishsmith.provenance/2",
+  "spdx_license": "MIT OR CC0-1.0",
+  "copyright_holder": "Nathan Chandler (Wishsmith Multimedia Commons)",
+  "prior_art_cmi_claim": {
+    "copyright_notice": "Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)",
+    "foundry_positioning": "Wishsmith General Open Multimedia & Creative Commons Foundry (The Linux + Blender of Interactive Multimedia)",
+    "verticals_6": [
+      "1_living_literature_bilingual_storybooks_300dpi_print",
+      "2_3d_visual_art_smart_glbs_organic_shaders",
+      "3_physical_modeling_audio_procedural_music_cleanroom_voice",
+      "4_virtual_cinema_deterministic_replay_film_metastream",
+      "5_adaptive_homeschool_stem_clinical_simulations",
+      "6_cocreative_3d_worlds_and_games"
+    ],
+    "repository": "WishsmithAI/wishsmith-pantry",
+    "licensing_tiers": {
+      "tier1_core_runtime_compiler_verifiers": "MIT OR Apache-2.0",
+      "tier2_creator_export_templates_and_assets": "MIT OR CC0-1.0",
+      "tier3_technical_disclosures_tr01_tr09": "CC-BY-4.0"
+    },
+    "statutory_notices": [
+      "35 U.S.C. 102(a)(1) Global Patent-Blocking Defensive Prior-Art Publication",
+      "17 U.S.C. 102 Original Authorship & 17 U.S.C. 1202 (DMCA 1202) Copyright Management Information",
+      "Apache-2.0 Section 3 Defensive Patent Grant & Patent-Litigation Termination Shield"
+    ],
+    "immutable_anchors": {
+      "v14_gold_q8_0_sha256": "7276e041e44fbb8696a5f0335eb0aaa24ddc63ffcfece8050a884f32a268a1c2",
+      "bench_summary_v14_sha256": "6ee1758f0a070e71dae14050820bdc395702db5362421a3b2a1b2b02b64a3820",
+      "bench_vault_lock_sha256": "441f2c4eb10290b7f05f12265401d63de8cc4a06d6515ee06f0adfb385589628"
+    },
+    "manifest_file_sha256": {
+      ".github/workflows/ci.yml": "36dd97e3ce7dda2aa0d0db2286a6d78245d33af54d2a3a84b59025623c938ef7",
+      ".zenodo.json": "ea90352663c98ceaf1604087d2eac922a02205d747e04bd92a020ce56bb79036",
+      "bin/pantry-cli.mjs": "197543d90ecb40d435af03539dd5b15850e683b7cac882cc2f919ea9d954083b",
+      "bin/pantry-mcp.mjs": "9693c007c3ed58dda32a40a3294c1e35b35d2d162417be500a4923880940148b",
+      "catalog.json": "7fea1087b4e0573c56b0d2cc93c1e1242beb140d5f649c66b52460dec6954b17",
+      "CITATION.cff": "f2ae7bb2e7caf0e457ec6751358450e87eb959864514b38cb2575526fa7c6c96",
+      "clip_audit_report.json": "95f30f10580f09a2c794d9cf4e20f0a1302497177eee44d35e86497118b4559c",
+      "forge_queue.json": "3830b370604982d821f36d9a5c55caaa176180a382c4d88055fbbd01136659eb",
+      "forge_queue_batch2.json": "f23c29d67989fcdf112e37f0ff1263ab43da68fbd54fd1efe68e635290341ad7",
+      "licenses.yaml": "61cc7794f40a17a786113283711311a6ab5f779ae280719fb77ce18e7cbc8f93",
+      "materials.json": "9fae395e980c9dcab600739018a145e23d23caf9ae668c43495db9414b4a330d",
+      "package.json": "8561fd381c769fbbf951f7a279b4ac770dca9aa0a642538cc79cfacfedd4c353",
+      "packs/pack_manifest.json": "dbc24b384bf281d2f523792cca3225da5b2635fbf8946cbaa3a33ca6a00a7362",
+      "packs/turntables/manifest.json": "4b2825c2dc153ea5354eaa1b66262a436f98914ba8cee4fed4dbe2cc5f0a39e3",
+      "packs/web_fast/manifest.json": "1e6dc96097f707613b68e046bf1e8a5257b729d29772740f4b0b07b9ec1c1368",
+      "scripts/audit_glb_clips.mjs": "1f4a9b03f9009cf4136ada36203ef4ab04f1e9b28babba801faa2852dd536a2d",
+      "scripts/build_binary_index.mjs": "f6ec80922e7483aca1dd550d2de849779ef1fb1d6beac082ca7d7bbcf92421e0",
+      "scripts/build_catalog_html.mjs": "07e87e69a56594f5a521bbf35fabe0cba223337890879aa4c750933f198a098a",
+      "scripts/build_pantry.mjs": "486f12bb37013e829ca956c5bd3cf2175e853e4a6fd2278159946faf10840908",
+      "scripts/build_pantry_packs.mjs": "8cf82895f0961808d1d0ccf762a0b2bd78b7c187b42ac42f09145e9dccbfa450",
+      "scripts/build_web_fast_tier.mjs": "2756e59da5837155bf27624b56d555c16a3e7ae6fe9ef4d49a6a9f25b0a9fecd",
+      "scripts/fetch_cc0_batch1.mjs": "9840b6916f73c3f0e7a88f14bcc467aac3e4447b7353cf5662e4f51c105f8276",
+      "scripts/fetch_cc0_batch2.mjs": "6edea0174617e7567f6c17070fe46406ac1b5ac37164c49fbf0512846ce0457e",
+      "scripts/fetch_cc0_batch3.mjs": "cecaaf64216f6a2a7496b8a251372305548845928c3feb811d6dacafdaff48b7",
+      "scripts/fetch_cc0_batch4.mjs": "0c4124a1afa5d8b953d69910526e7eda0ad32b7249ee69c8ca7a68e89c9ae683",
+      "scripts/fetch_cc0_batch5.mjs": "9ff59dd4f30a121deb56ab04c444d26d0a19df008d347d9832d0d8bf982b1a4d",
+      "scripts/fetch_cc0_batch6.mjs": "16d786e4e83288147f65d77da4fa6ec8339e4d34e0b0f27ab0e59be1609cebe8",
+      "scripts/fetch_cc0_batch7.mjs": "c166e927d99b4a06f5a951364c7fa1697687967824ee4d226cfebeb9f5b8d6e6",
+      "scripts/fetch_polyhaven_pbr.mjs": "f5923fcccc344369b5aea5288e24d49d750a59297c56821a91a2ea5a4474590a",
+      "scripts/ingest_batches_5_6_7.mjs": "11a5c948249145c206fcf321ca3427050db7194f155f8b00d20e7a78474667cf",
+      "scripts/ingest_forged_batch.mjs": "7ff2f6bf3647b860225e2a04dc15ecc314b20a1dbc71303a96cf7197d30a2b0a",
+      "scripts/ingest_forge_drops.mjs": "fbbfa42bf9f389c148807ef4313643347b087191c60ad9d78da3a6cdc857c0f6",
+      "scripts/normalize_glb.py": "feeadc21da13d54b4c784090dac29a048cc40d7aec2b8c5e2c7fc57a922756a6",
+      "scripts/patch_godot_webp.mjs": "48f88b5104d6d52e1a03da8b886375dfd46da5d7430479819feaabab10705524",
+      "scripts/provenance_check.mjs": "478cd35d38b91fd33b638b1ed894a40264f4dcb528e607696a2a0914bcf3e546",
+      "scripts/read_binary_index.mjs": "72cfb9ff053561c3b3132764c70a5573861cee4587cfda85606c0a81a62a0de1",
+      "scripts/render_av1_turntables.mjs": "b6b403eac83c576679bdb4670f3cc3764e3fed297e8a03239cc7b1cab742f50d",
+      "scripts/stamp_smart_glb.mjs": "2767ad17c9dce40d9131f662f84d5b146cb628e84baa064e72fb041211d9c976",
+      "scripts/verify_arcade_clip_crossmanifest.mjs": "05ba86b2bfb6c23984ab3c22d28f4e70c5a048a1997c011c00d00cb190aa0d48",
+      "scripts/verify_godot_glbs.mjs": "55ce0aeb7148a315ec66ed33854e08c0266f65551afca22c1824f771005c70bd",
+      "scripts/verify_pantry_v220.mjs": "04ae2f07bb1ee26ab5e2914370b39d8f4a380052102ca2609944c2598dbe5d51"
+    }
+  },
+  "ed25519_attestation": {
+    "algorithm": "Ed25519",
+    "claim_sha256": "50ca7b8fdee4759c2fe2c92c244cb9014cc9eb0e05f273bfb01e1f2c80b29f34",
+    "public_key_spki_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA06Ow4umu8yGs59xPqRSHzUkjS+q1tCsxL6BbowDrERI=\n-----END PUBLIC KEY-----",
+    "signature_hex": "90e5b05133da669c037c7dafaab6f2b83e7d5b38c2e08b97e2af436a2b3875034cba3d3c16a3b2c4bc40a88187a0fa34d8c77507427a0817e71a96ba0946c40c"
+  }
+}

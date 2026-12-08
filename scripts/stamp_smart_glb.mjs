@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Dual-Physics Smart GLB Stamper for Wishsmith Pantry (zero-dep, idempotent).
  * Stamps KHR_physics_rigid_bodies + KHR_implicit_shapes + OMI_physics_body + OMI_physics_shape

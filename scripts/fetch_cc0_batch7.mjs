@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Fetch & stage Batch 7 genuine CC0-1.0 3D models (+126 assets -> 503 total!):
  *  - 24 Quaternius Street Pack (bridges, roads, curves, streetlights, traffic lights, signs)

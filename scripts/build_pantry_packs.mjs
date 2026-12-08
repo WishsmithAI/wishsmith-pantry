@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Bundle all 643 verified Smart GLBs into 8 immutable 16-byte-aligned range-readable binary packs
  * (`packs/pantry_pack_01.bin` .. `packs/pantry_pack_08.bin`) + `packs/pack_manifest.json`.

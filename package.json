@@ -2,7 +2,7 @@
   "name": "@wishsmith/pantry",
   "version": "2.3.0",
   "description": "643 verified CC0-1.0 & MIT Dual-Physics Smart GLB 3D game assets (37 binary-audited animated, 36 rigged), 16 CC0 PBR materials, 3 HDRIs, 8 HTTP Range-206 CDN packs, Live 3D Animation Studio, Range-206 CLI Streamer, and 4-tool stdio MCP server.",
-  "license": "MIT",
+  "license": "MIT OR CC0-1.0",
   "type": "module",
   "bin": {
     "wishsmith-pantry": "./bin/pantry-cli.mjs",
@@ -35,5 +35,6 @@
   },
   "engines": {
     "node": ">=20.0.0"
-  }
+  },
+  "author": "Nathan Chandler (Wishsmith Multimedia Commons)"
 }

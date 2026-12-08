@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Fetch & stage Batch 1 genuine CC0-1.0 3D models into raw/ for Blender normalization:
  *  - 7 Quaternius Animated Farm Animals (CC0-1.0): cow, horse, llama, pig, pug, sheep, zebra

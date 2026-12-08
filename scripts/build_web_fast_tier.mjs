@@ -1,4 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Emits Meshopt-compressed Web sidecar `.web.glb` assets under `packs/web_fast/`
  * while leaving all canonical 643 `assets/*.glb` files 100% untouched & Godot 4.4.1 safe.

@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Wishsmith Pantry — Interactive 360° 3D <model-viewer> Studio Catalog Generator
  * Rebuilds CATALOG.html from catalog.json with:

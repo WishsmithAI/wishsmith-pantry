@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * fetch_polyhaven_pbr.mjs
  * Downloads a curated, lightweight CC0-1.0 1K PBR Material & Sky HDRI pack from Poly Haven's

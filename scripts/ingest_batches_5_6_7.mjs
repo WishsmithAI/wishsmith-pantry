@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Ingest Batches 5, 6, and 7 (60 Forged MIT PBR GLBs, including 20 rigged/animated Batch 7 assets)
  * into Wishsmith Pantry catalog.json -> 643/643 assets.

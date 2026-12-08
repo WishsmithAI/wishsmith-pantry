@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// SPDX-License-Identifier: MIT
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Wishsmith Pantry x Arcade Cross-Manifest Animation Clip Verifier (`scripts/verify_arcade_clip_crossmanifest.mjs`)
  * Verifies across all 643 Smart GLBs in `wishsmith-pantry/catalog.json` and all 150 games (300 Web+Godot builds)

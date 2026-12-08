@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Wishsmith Pantry — Automated Colab GPU Forge Drop Ingestor
  * Scans WISHSMITH_FORGE_DROPS (default: .wishsmith-cache/bus/drops/pantry/) for newly minted

@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Verifies stamped Pantry Smart GLBs natively inside Godot 4.4.1 (and opt-in Godot 4.7.2)
  * using GLTFDocument.append_from_file() + generate_scene() on all 20 Batch 7 rigged/animated GLBs

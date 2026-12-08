@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * patch_godot_webp.mjs
  * Scans all .glb files in wishsmith-pantry/assets/ and patches Blender 5.2+

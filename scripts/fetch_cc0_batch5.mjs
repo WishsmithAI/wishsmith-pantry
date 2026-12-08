@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Fetch & stage Batch 5 genuine CC0-1.0 3D models into raw/ for Blender normalization (+100 assets -> 306 total!):
  *  - 40 KayKit Medieval Hexagon Nature (rocks, trees, tree clusters) & Props (flags, barrels, buckets, crates, ladder, target, sack, resources)

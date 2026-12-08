@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Fetch & stage Batch 3 genuine CC0-1.0 3D models into raw/ for Blender normalization (+50 assets -> 156+ total):
  *  - 30 KayKit Medieval Hexagon Pack buildings (castles, windmills, watermills, towers, catapults, taverns, markets, wells, blacksmiths, bridges)

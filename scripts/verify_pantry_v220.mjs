@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Verification suite for Wishsmith Pantry v2.2.0 Range-206 CLI & MCP server.
  * Zero external dependencies. Uses os.tmpdir() and cleans up temporary files.

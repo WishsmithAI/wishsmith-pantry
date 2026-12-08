@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Build wishsmith-pantry:
  *  1. Runs Blender 5.2 Headless normalization + studio thumbnail render on every staged asset

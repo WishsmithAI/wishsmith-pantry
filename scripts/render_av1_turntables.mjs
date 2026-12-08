@@ -1,4 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Renders 256x256 WebP thumbnails + crisp ~40KB 360-degree `av1_nvenc` MP4 turntables
  * for flagship Pantry Smart GLBs using RTX 5050 Vulkan WebGL2 + FFmpeg AV1 NVENC.

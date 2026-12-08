@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Fetch & stage Batch 4 genuine CC0-1.0 3D models into raw/ for Blender normalization (+50 assets -> 206 total):
  *  - 18 KayKit Medieval Hexagon Yellow buildings

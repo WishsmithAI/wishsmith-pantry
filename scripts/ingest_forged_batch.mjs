@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+// SPDX-License-Identifier: MIT OR Apache-2.0
 /**
  * Directly ingest pre-verified MIT PBR Colab GPU Forge drops (preserving Cycles 512x512 WebP textures & thumbnails)
  * into Wishsmith Pantry, rebuild catalog.json & CATALOG.html, and audit with wishsmith pantry-check.
