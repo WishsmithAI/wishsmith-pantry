@@ -31,6 +31,7 @@
     },
     "manifest_file_sha256": {
       ".github/workflows/ci.yml": "36dd97e3ce7dda2aa0d0db2286a6d78245d33af54d2a3a84b59025623c938ef7",
+      ".github/workflows/prior_art_stamp.yml": "68889cd2df848d388096f56ead6350f23782265861f3e89d61caa314bceac5f8",
       ".zenodo.json": "ea90352663c98ceaf1604087d2eac922a02205d747e04bd92a020ce56bb79036",
       "bin/pantry-cli.mjs": "197543d90ecb40d435af03539dd5b15850e683b7cac882cc2f919ea9d954083b",
       "bin/pantry-mcp.mjs": "9693c007c3ed58dda32a40a3294c1e35b35d2d162417be500a4923880940148b",
@@ -75,8 +76,8 @@
   },
   "ed25519_attestation": {
     "algorithm": "Ed25519",
-    "claim_sha256": "50ca7b8fdee4759c2fe2c92c244cb9014cc9eb0e05f273bfb01e1f2c80b29f34",
+    "claim_sha256": "d6c8c676ae16edb9cbfba45965fe3a7dc089e9a19366f5c9c56a86de07adbe45",
     "public_key_spki_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA06Ow4umu8yGs59xPqRSHzUkjS+q1tCsxL6BbowDrERI=\n-----END PUBLIC KEY-----",
-    "signature_hex": "90e5b05133da669c037c7dafaab6f2b83e7d5b38c2e08b97e2af436a2b3875034cba3d3c16a3b2c4bc40a88187a0fa34d8c77507427a0817e71a96ba0946c40c"
+    "signature_hex": "eccf5011a1465c53b2e5a6c4d72d9a730d873b08596f6d6c9fceec6961c239e982fcd5d8f7fe073820352805ffb4447dafef7d998c4413219a93e46b9105810b"
   }
 }
