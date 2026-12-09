@@ -1,14 +1,16 @@
-# SPDX-FileCopyrightText: Copyright (c) 2026 Nathan Chandler (Wishsmith Multimedia Commons)
+# SPDX-FileCopyrightText: Copyright (c) 2026 Wishsmith AI
 # SPDX-License-Identifier: MIT OR Apache-2.0
 """
 Wishsmith Pantry — Headless Blender Normalization & Studio Thumbnail Pipeline.
 Usage:
   blender --background --python scripts/normalize_glb.py -- <input.(glb|gltf|fbx)> <output.glb> <thumb.png> [max_tris=2500] [target_height_m=0]
 
-Enforces Godot 4.4 compatibility:
+Enforces Godot 4.4–4.7.2 compatibility:
   - ZERO Draco mesh compression (export_draco_mesh_compression_enable=False)
   - ZERO mesh quantization
-  - Embedded WebP textures
+  - Embedded WebP textures (avoids Blender 5.3.0 JPEG 0xFFE2 ICC_PROFILE seq=0 crash godot#126124)
+  - Strictly positive node scales (scale.x > 0 && scale.y > 0 && scale.z > 0)
+  - Clean-room asset.copyright ("Copyright (c) 2026 Wishsmith AI")
   - Feet grounded strictly at y=0.0 (Blender z=0.0)
   - Triangle budget <= max_tris (default 2500)
 """
@@ -108,6 +110,16 @@ def normalize_scene(max_tris, target_h):
         r.location += shift
     bpy.context.view_layer.update()
 
+    # Enforce strictly positive node scales (godot#126151)
+    for obj in bpy.context.scene.objects:
+        if obj.scale.x <= 0.0 or obj.scale.y <= 0.0 or obj.scale.z <= 0.0:
+            obj.scale = (
+                abs(obj.scale.x) if abs(obj.scale.x) > 1e-6 else 1.0,
+                abs(obj.scale.y) if abs(obj.scale.y) > 1e-6 else 1.0,
+                abs(obj.scale.z) if abs(obj.scale.z) > 1e-6 else 1.0,
+            )
+    bpy.context.view_layer.update()
+
     # For non-armature static meshes, bake transform into vertices so glTF accessor minY == 0.0
     has_armature = any(o.type == "ARMATURE" for o in bpy.context.scene.objects)
     if not has_armature:
@@ -139,7 +151,7 @@ def normalize_scene(max_tris, target_h):
 
 def export_glb(out_glb):
     os.makedirs(os.path.dirname(out_glb), exist_ok=True)
-    # CRITICAL GODOT 4.4 RULE: NEVER enable Draco compression or quantization!
+    # CRITICAL GODOT 4.4-4.7 RULE: NEVER enable Draco compression or quantization!
     kwargs = dict(
         filepath=out_glb,
         export_format="GLB",
@@ -147,11 +159,14 @@ def export_glb(out_glb):
         export_apply=False,
         export_animations=True,
         export_draco_mesh_compression_enable=False,
+        export_copyright="Copyright (c) 2026 Wishsmith AI",
     )
-    # Try WebP embedded textures first; fall back to AUTO if Blender version differs
+    # Try WebP embedded textures first (avoids Blender 5.3.0 JPEG 0xFFE2 ICC seq=0 crash godot#126124);
+    # fall back to AUTO if Blender version differs.
     try:
         bpy.ops.export_scene.gltf(**kwargs, export_image_format="WEBP")
     except TypeError:
+        kwargs.pop("export_copyright", None)
         bpy.ops.export_scene.gltf(**kwargs, export_image_format="AUTO")
 
 def render_thumbnail(thumb_png, min_v, max_v):
